@@ -7668,5 +7668,28 @@
     "discoveredAt": "2026-11-21T22:29:36.840Z",
     "status": "upcoming",
     "lastVerifiedAt": "2026-11-21T22:29:36.840Z"
+  },
+  {
+    "id": "cournot",
+    "name": "Cournot",
+    "symbol": "TBD",
+    "category": "AI",
+    "expectedTge": "Funding Stage",
+    "narrativeStrength": 55,
+    "confidence": 60,
+    "lifecycleStatus": "candidate",
+    "dataSource": "https://decrypt.co/384036/cournot-raises-5m-to-build-ai-native-oracle-for-verifiable-intelligence",
+    "signals": [
+      {
+        "type": "funding",
+        "sourceType": "news",
+        "url": "https://decrypt.co/384036/cournot-raises-5m-to-build-ai-native-oracle-for-verifiable-intelligence",
+        "title": "Cournot Raises $5M to Build AI-Native Oracle for Verifiable Intelligence",
+        "observedAt": "2026-03-30T00:00:00.000Z"
+      }
+    ],
+    "discoveredAt": "2026-11-28T23:01:14.136Z",
+    "status": "upcoming",
+    "lastVerifiedAt": "2026-11-28T23:01:14.136Z"
   }
 ]
