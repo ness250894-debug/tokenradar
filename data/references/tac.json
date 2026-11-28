@@ -3,25 +3,18 @@
   "tokenName": "TAC",
   "articles": [
     {
+      "title": "Bybit’s $1.4 billion hack postmortem is ready. You won’t get to see it.",
+      "link": "https://www.coindesk.com/business/2026/11/28/bybit-s-usd1-4-billion-hack-postmortem-is-ready-you-won-t-get-to-see-it",
+      "pubDate": "Sat, 28 Nov 2026 14:00:00 +0000",
+      "source": "CoinDesk",
+      "snippet": "Bybit’s public account still rests on preliminary 2025 forensic reports. Chief Technology Officer Rockman Zhang said more detail could help attackers like those who hit Binance."
+    },
+    {
       "title": "Standard Chartered's Zodia Custody suffers data breach, exposing client information",
       "link": "https://www.coindesk.com/tech/2026/11/26/standard-chartered-s-zodia-custody-suffers-data-breach-exposing-client-information",
       "pubDate": "Thu, 26 Nov 2026 12:38:51 +0000",
       "source": "CoinDesk",
       "snippet": "The breach exposed client and employee contact information at Standard Chartered's crypto custodian, which said no unauthorized transactions took place."
-    },
-    {
-      "title": "Zcash developers want to phase out older privacy system as a precaution against future attacks",
-      "link": "https://www.coindesk.com/tech/2026/11/26/zcash-developers-want-users-to-move-usd300-million-out-of-an-older-privacy-system",
-      "pubDate": "Thu, 26 Nov 2026 07:09:25 +0000",
-      "source": "CoinDesk",
-      "snippet": "Zakura is pushing to stop new payments into Sapling sooner, citing the possibility that AI-assisted discoveries could weaken the math protecting it."
-    },
-    {
-      "title": "Vitalik Buterin calls for verifiable chips as hardware wallet threats evolve",
-      "link": "https://cointelegraph.com/news/vitalik-buterin-verifiable-chips-hardware-wallet-threats-evolve?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "pubDate": "Thu, 26 Nov 2026 12:13:59 +0000",
-      "source": "CoinTelegraph",
-      "snippet": "Buterin warned that future attacks could use lookalike chips with hidden malicious functions, making hardware tampering harder to detect."
     },
     {
       "title": "Standard Chartered&#39;s Zodia Custody Says Hackers Accessed Client Contact Details",
@@ -36,7 +29,14 @@
       "pubDate": "Wed, 25 Nov 2026 21:16:02 +0000",
       "source": "Decrypt",
       "snippet": "An attacker compromised an employee’s GitHub account to reach 1Password’s backend and copy customer names and emails, but the company says vault contents, encryption keys and your Secret Key were never exposed."
+    },
+    {
+      "title": "Another Bitcoin Mining Firm Flags &#39;Hashrate Hijacking&#39; Attacks That Reroute Rewards",
+      "link": "https://decrypt.co/383999/another-bitcoin-mining-firm-hashrate-hijacking-attacks",
+      "pubDate": "Wed, 25 Nov 2026 20:36:03 +0000",
+      "source": "Decrypt",
+      "snippet": "Braiins says an attacker exploited the unencrypted Stratum V1 protocol and internet route hijacking to impersonate mining pools, striking over 1,000 sites in a single second."
     }
   ],
-  "fetchedAt": "2026-11-28T00:55:34.167Z"
+  "fetchedAt": "2026-11-28T23:11:11.824Z"
 }

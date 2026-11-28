@@ -1,0 +1,56 @@
+{
+  "id": "elsa",
+  "symbol": "elsa",
+  "name": "HeyElsa",
+  "market": {
+    "price": 0.112869,
+    "marketCap": 34615020,
+    "marketCapRank": 495,
+    "volume24h": 18683582,
+    "high24h": 0.114504,
+    "low24h": 0.090259,
+    "priceChange24h": 25.47564,
+    "priceChange7d": 67.2257,
+    "priceChange30d": 60.9344,
+    "priceChange1y": 0,
+    "ath": 0.400424,
+    "athChangePercentage": -71.81266,
+    "athDate": "2026-01-21T21:46:43.000Z",
+    "atl": 0.03778496,
+    "atlDate": "2026-06-24T17:22:40.000Z",
+    "circulatingSupply": 306683456.32,
+    "totalSupply": 1000000000,
+    "maxSupply": 1000000000,
+    "fdv": 112868887
+  },
+  "lastMarketUpdate": "2026-11-28T22:56:52.000Z",
+  "imageUrl": "https://coin-images.coingecko.com/coins/images/71623/large/Red_circle_white_logo_512x512_%281%29.png?1768570174",
+  "description": "HeyElsa is an AI-powered on-chain execution platform designed to simplify how users and applications interact with crypto and decentralized finance. The platform converts user intent, expressed through natural language or structured inputs, into deterministic on-chain actions such as swaps, bridging, staking, yield optimization, and automated portfolio execution across multiple blockchain networks and protocols.\n\nHeyElsa operates through both a consumer-facing AI Copilot and a business-to-business infrastructure offering, including widgets, SDKs, and agent execution APIs that can be embedded into wallets and applications. The core purpose of the project is to abstract fragmented DeFi interfaces and execution complexity, while maintaining transparency, security, and user control. HeyElsa focuses on real usage, automation, and reliable execution rather than speculative features, aiming to make crypto transactions seamless and operationally efficient.",
+  "categories": [
+    "Artificial Intelligence (AI)",
+    "Mantle Ecosystem",
+    "Base Ecosystem",
+    "AI Agents",
+    "Binance Alpha Spotlight",
+    "DeFAI",
+    "x402 Ecosystem",
+    "Base Native"
+  ],
+  "genesisDate": null,
+  "links": {
+    "website": "https://www.heyelsa.ai",
+    "github": "https://github.com/HeyElsa",
+    "reddit": null,
+    "explorer": "https://basescan.org/address/0x29cC30f9D113B356Ce408667aa6433589CeCBDcA"
+  },
+  "community": {
+    "twitterFollowers": null,
+    "redditSubscribers": null
+  },
+  "developer": {
+    "githubStars": null,
+    "githubForks": null,
+    "commits4Weeks": null
+  },
+  "fetchedAt": "2026-11-28T22:57:49.270Z"
+}
