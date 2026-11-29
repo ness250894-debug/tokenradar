@@ -2,7 +2,7 @@
   "id": "crypto-com-chain",
   "symbol": "cro",
   "name": "Cronos",
-  "imageUrl": "https://coin-images.coingecko.com/coins/images/7310/large/cro_token_logo.png?1696507599",
+  "imageUrl": "https://coin-images.coingecko.com/coins/images/7310/large/CRO.png?1794186148",
   "description": "Cronos is an institutional-grade, high-performance, EVM-compatible Layer-1 blockchain built on the Cosmos SDK and integrated with the Inter-Blockchain Communication (IBC) protocol, designed as the backbone for open, compliant, and AI-accessible tokenized markets. It supports up to 60,000 transactions per second (TPS), 500ms block times, instant finality, and sub-$0.01 fees via Proof of Authority consensus. ",
   "categories": [
     "Smart Contract Platform",
@@ -23,25 +23,25 @@
     "explorer": "https://etherscan.io/token/0xa0b73e1ff0b80914ab6fe0444e65848c4c34450b"
   },
   "market": {
-    "price": 0.03914205,
-    "marketCap": 2034123400,
-    "marketCapRank": 42,
-    "volume24h": 3287391,
-    "high24h": 0.04010907,
-    "low24h": 0.03888142,
-    "priceChange24h": -1.60069,
-    "priceChange7d": -5.703,
-    "priceChange30d": -24.3477,
-    "priceChange1y": -64.3248,
+    "price": 0.03902932,
+    "marketCap": 2028337061,
+    "marketCapRank": 43,
+    "volume24h": 4782639,
+    "high24h": 0.03950919,
+    "low24h": 0.03827634,
+    "priceChange24h": -0.3507,
+    "priceChange7d": -3.77263,
+    "priceChange30d": -23.99122,
+    "priceChange1y": -63.48232,
     "ath": 0.891544,
-    "athChangePercentage": -95.60963,
+    "athChangePercentage": -95.62228,
     "athDate": "2021-11-23T16:00:00.000Z",
     "atl": 0.0121196,
     "atlDate": "2019-02-07T16:00:00.000Z",
-    "circulatingSupply": 51967729579.29548,
-    "totalSupply": 99062376783.0126,
+    "circulatingSupply": 51969568266.48451,
+    "totalSupply": 99064104801.14929,
     "maxSupply": 100000000000,
-    "fdv": 3877504373
+    "fdv": 3866404934
   },
   "community": {
     "twitterFollowers": null,
@@ -52,6 +52,6 @@
     "githubForks": null,
     "commits4Weeks": null
   },
-  "fetchedAt": "2026-11-06T22:26:28.144Z",
-  "lastMarketUpdate": "2026-11-28T22:56:52.000Z"
+  "fetchedAt": "2026-11-29T23:21:57.012Z",
+  "lastMarketUpdate": "2026-11-29T23:20:49.000Z"
 }

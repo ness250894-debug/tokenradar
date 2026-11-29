@@ -8,12 +8,13 @@
     "Tokenized Assets",
     "BNB Chain Ecosystem",
     "Solana Ecosystem",
-    "Tokenized Stock",
+    "Tokenized Stocks",
     "Ethereum Ecosystem",
     "Real World Assets (RWA)",
     "Binance Alpha Spotlight",
     "HyperEVM Ecosystem",
-    "Ondo Tokenized Assets"
+    "Ondo Tokenized Assets",
+    "Robinhood Ecosystem"
   ],
   "genesisDate": null,
   "links": {
@@ -23,35 +24,35 @@
     "explorer": "https://etherscan.io/address/0x2D1F7226Bd1F780AF6B9A49DCC0aE00E8Df4bDEE"
   },
   "market": {
-    "price": 219.12,
-    "marketCap": 40979098,
-    "marketCapRank": 485,
-    "volume24h": 872057,
-    "high24h": 222.19,
-    "low24h": 217.09,
-    "priceChange24h": -0.5,
-    "priceChange7d": -1.9,
-    "priceChange30d": 6.4,
-    "priceChange1y": 0,
-    "ath": 241.27,
-    "athChangePercentage": -9.18174,
-    "athDate": "2026-05-15T00:07:00.000Z",
-    "atl": 163.15,
-    "atlDate": "2026-03-31T00:19:00.000Z",
-    "circulatingSupply": 187049.419753199,
-    "totalSupply": 187044.7130125776,
+    "price": 150.47,
+    "marketCap": 34612428,
+    "marketCapRank": 499,
+    "volume24h": 926929,
+    "high24h": 152.85,
+    "low24h": 148.03,
+    "priceChange24h": 1.4691,
+    "priceChange7d": 11.36203,
+    "priceChange30d": -26.71973,
+    "priceChange1y": -14.93881,
+    "ath": 243.39,
+    "athChangePercentage": -38.17843,
+    "athDate": "2026-10-06T13:31:50.000Z",
+    "atl": 125.51,
+    "atlDate": "2026-11-20T20:58:10.000Z",
+    "circulatingSupply": 230028.0290219306,
+    "totalSupply": 230028.0290219306,
     "maxSupply": null,
-    "fdv": 40978067
+    "fdv": 34612428
   },
   "community": {
     "twitterFollowers": null,
-    "redditSubscribers": 0
+    "redditSubscribers": null
   },
   "developer": {
-    "githubStars": 0,
-    "githubForks": 0,
-    "commits4Weeks": 0
+    "githubStars": null,
+    "githubForks": null,
+    "commits4Weeks": null
   },
-  "fetchedAt": "2026-05-14T09:05:21.138Z",
-  "lastMarketUpdate": "2026-08-19T18:00:33.220Z"
+  "fetchedAt": "2026-11-29T23:21:12.890Z",
+  "lastMarketUpdate": "2026-11-29T23:20:49.000Z"
 }
