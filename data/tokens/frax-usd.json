@@ -45,25 +45,25 @@
     "explorer": "https://etherscan.io/token/0xcacd6fd266af91b8aed52accc382b4e165586e29"
   },
   "market": {
-    "price": 1,
-    "marketCap": 90824001,
-    "marketCapRank": 251,
-    "volume24h": 4871296,
-    "high24h": 1.001,
-    "low24h": 0.999865,
-    "priceChange24h": 0.01447,
-    "priceChange7d": 0.0466,
-    "priceChange30d": 0.0339,
-    "priceChange1y": 0.0047,
+    "price": 0.999914,
+    "marketCap": 90290016,
+    "marketCapRank": 257,
+    "volume24h": 4748438,
+    "high24h": 1,
+    "low24h": 0.99926,
+    "priceChange24h": -0.01655,
+    "priceChange7d": -0.0262,
+    "priceChange30d": -0.0609,
+    "priceChange1y": 0.0276,
     "ath": 1.088,
-    "athChangePercentage": -8.04528,
+    "athChangePercentage": -8.07411,
     "athDate": "2026-04-12T03:19:00.000Z",
     "atl": 0.97622,
     "atlDate": "2025-02-17T09:32:23.000Z",
-    "circulatingSupply": 90804903.90785374,
-    "totalSupply": 90811500.0589541,
+    "circulatingSupply": 90297750.36729237,
+    "totalSupply": 90374067.82857174,
     "maxSupply": null,
-    "fdv": 90830599
+    "fdv": 90366327
   },
   "community": {
     "twitterFollowers": null,
@@ -75,5 +75,5 @@
     "commits4Weeks": null
   },
   "fetchedAt": "2026-11-08T21:24:33.683Z",
-  "lastMarketUpdate": "2026-11-29T23:19:53.000Z"
+  "lastMarketUpdate": "2026-12-01T07:54:46.000Z"
 }

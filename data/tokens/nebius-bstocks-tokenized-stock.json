@@ -1,0 +1,53 @@
+{
+  "id": "nebius-bstocks-tokenized-stock",
+  "symbol": "nbisb",
+  "name": "Nebius (bStocks Tokenized Stock)",
+  "market": {
+    "price": 95.57,
+    "marketCap": 38132773,
+    "marketCapRank": 475,
+    "volume24h": 21094713,
+    "high24h": 99.27,
+    "low24h": 88.08,
+    "priceChange24h": 3.4132,
+    "priceChange7d": -3.0964,
+    "priceChange30d": -39.2109,
+    "priceChange1y": 0,
+    "ath": 284.77,
+    "athChangePercentage": -66.4414,
+    "athDate": "2026-08-17T11:02:50.000Z",
+    "atl": 75.71,
+    "atlDate": "2026-11-25T16:16:30.000Z",
+    "circulatingSupply": 399021.92990295996,
+    "totalSupply": 400579.06520229,
+    "maxSupply": null,
+    "fdv": 38281582
+  },
+  "lastMarketUpdate": "2026-12-01T07:54:46.000Z",
+  "imageUrl": "https://coin-images.coingecko.com/coins/images/102174367/large/nbisb-bstocks.png?1783453205",
+  "description": "",
+  "categories": [
+    "Tokenized Assets",
+    "BNB Chain Ecosystem",
+    "Tokenized Stocks",
+    "Real World Assets (RWA)",
+    "bStocks Ecosystem"
+  ],
+  "genesisDate": null,
+  "links": {
+    "website": "https://www.bstocks.finance/en/",
+    "github": null,
+    "reddit": null,
+    "explorer": "https://bscscan.com/token/0xe256bc2a4f5297f8ba6f043f180a46300ecbcbb1"
+  },
+  "community": {
+    "twitterFollowers": null,
+    "redditSubscribers": null
+  },
+  "developer": {
+    "githubStars": null,
+    "githubForks": null,
+    "commits4Weeks": null
+  },
+  "fetchedAt": "2026-12-01T07:56:00.919Z"
+}

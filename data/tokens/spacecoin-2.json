@@ -1,0 +1,54 @@
+{
+  "id": "spacecoin-2",
+  "symbol": "space",
+  "name": "Spacecoin",
+  "market": {
+    "price": 0.00609957,
+    "marketCap": 39748663,
+    "marketCapRank": 462,
+    "volume24h": 8409889,
+    "high24h": 0.00618601,
+    "low24h": 0.00481583,
+    "priceChange24h": 9.58026,
+    "priceChange7d": 85.6852,
+    "priceChange30d": 64.4539,
+    "priceChange1y": 0,
+    "ath": 0.02603115,
+    "athChangePercentage": -76.56819,
+    "athDate": "2026-01-23T02:20:34.000Z",
+    "atl": 0.00261921,
+    "atlDate": "2026-11-14T22:16:00.000Z",
+    "circulatingSupply": 6516635111.105801,
+    "totalSupply": 21000000000,
+    "maxSupply": 21000000000,
+    "fdv": 128090941
+  },
+  "lastMarketUpdate": "2026-12-01T07:54:46.000Z",
+  "imageUrl": "https://coin-images.coingecko.com/coins/images/68297/large/download.png?1755286383",
+  "description": "Spacecoin is a satellite-based decentralized internet network that aims to provide reliable, permissionless connectivity across the globe. It is building a constellation of blockchain-enabled small satellites in low-Earth orbit to transmit data back to the Earth without heavily relying on traditional internet infrastructure such as cell towers and fiber-optic cables. The goal is to provide a reliable lifeline connection for the 2.6 billion people globally who have never connected to the Internet and an additional 3.5 billion who live with restricted access. \nSpacecoin plans to offer services in its target countries of Nigeria, Indonesia, and India for as low as $1-2 per month per user. The network works as an open system where anyone can add satellites. The first satellite launched in December 2024, with three more planned for October 2025. ",
+  "categories": [
+    "Communication",
+    "Infrastructure",
+    "BNB Chain Ecosystem",
+    "Ethereum Ecosystem",
+    "DePIN",
+    "Binance Alpha Spotlight"
+  ],
+  "genesisDate": null,
+  "links": {
+    "website": "https://spacecoin.org/",
+    "github": null,
+    "reddit": null,
+    "explorer": "https://etherscan.io/token/0x87acFA3fD7A6e0d48677D070644D76905C2bDC00"
+  },
+  "community": {
+    "twitterFollowers": null,
+    "redditSubscribers": null
+  },
+  "developer": {
+    "githubStars": null,
+    "githubForks": null,
+    "commits4Weeks": null
+  },
+  "fetchedAt": "2026-12-01T07:55:54.573Z"
+}
