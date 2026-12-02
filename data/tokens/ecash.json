@@ -18,25 +18,25 @@
     "explorer": "https://blockchair.com/ecash"
   },
   "market": {
-    "price": 0.0000052,
-    "marketCap": 104524333,
-    "marketCapRank": 236,
-    "volume24h": 2016098,
-    "high24h": 0.00000524,
-    "low24h": 0.000005,
-    "priceChange24h": 2.0819,
-    "priceChange7d": 1.3446,
-    "priceChange30d": -19.5196,
-    "priceChange1y": -55.1268,
+    "price": 0.00000513,
+    "marketCap": 103396751,
+    "marketCapRank": 237,
+    "volume24h": 2224472,
+    "high24h": 0.00000522,
+    "low24h": 0.00000511,
+    "priceChange24h": -0.46202,
+    "priceChange7d": 4.2671,
+    "priceChange30d": -16.1865,
+    "priceChange1y": -55.3773,
     "ath": 0.00038001,
-    "athChangePercentage": -98.63282,
+    "athChangePercentage": -98.64959,
     "athDate": "2021-09-04T09:09:31.000Z",
     "atl": 0.00000476,
     "atlDate": "2026-11-21T04:09:50.000Z",
-    "circulatingSupply": 20118429672580,
-    "totalSupply": 20118435922580,
+    "circulatingSupply": 20118682797580,
+    "totalSupply": 20119001547580,
     "maxSupply": 21000000000000,
-    "fdv": 104524365
+    "fdv": 103398389
   },
   "community": {
     "twitterFollowers": null,
@@ -48,5 +48,5 @@
     "commits4Weeks": null
   },
   "fetchedAt": "2026-12-01T07:56:44.982Z",
-  "lastMarketUpdate": "2026-12-01T07:54:46.000Z"
+  "lastMarketUpdate": "2026-12-02T14:36:56.000Z"
 }

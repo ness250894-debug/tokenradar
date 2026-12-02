@@ -7691,5 +7691,39 @@
     "discoveredAt": "2026-11-28T23:01:14.136Z",
     "status": "upcoming",
     "lastVerifiedAt": "2026-11-28T23:01:14.136Z"
+  },
+  {
+    "id": "midnight",
+    "name": "Midnight",
+    "symbol": "NIGHT",
+    "category": "Privacy/Infrastructure",
+    "expectedTge": "December 4, 2026 (Thaw/Unlock Deadline)",
+    "narrativeStrength": 85,
+    "confidence": 95,
+    "lifecycleStatus": "graduated",
+    "dataSource": "https://airdropalert.com/blogs/midnight-thaw-deadline/",
+    "signals": [
+      {
+        "type": "product",
+        "sourceType": "community",
+        "url": "https://airdropalert.com/blogs/midnight-thaw-deadline/",
+        "title": "Midnight Thaw Deadline: Your Last NIGHT Tranche Unlocks December 4",
+        "observedAt": "2026-12-01T00:00:00.000Z"
+      }
+    ],
+    "discoveredAt": "2026-12-02T14:41:20.635Z",
+    "status": "released",
+    "lastVerifiedAt": "2026-12-02T14:51:26.469Z",
+    "graduatedAt": "2026-12-02T14:51:26.469Z",
+    "coingeckoRank": 6999,
+    "graduationEvidence": {
+      "coingeckoId": "midnight",
+      "coingeckoRank": 6999,
+      "rank": 6999,
+      "priceUsd": 0.0000045,
+      "volume24h": 0,
+      "matchedBy": "id",
+      "verifiedAt": "2026-12-02T14:51:26.469Z"
+    }
   }
 ]

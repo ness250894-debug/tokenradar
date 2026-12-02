@@ -5,14 +5,14 @@
   "market": {
     "price": 2.46,
     "marketCap": 48815012,
-    "marketCapRank": 403,
+    "marketCapRank": 404,
     "volume24h": 1.38,
     "high24h": 2.46,
     "low24h": 2.46,
-    "priceChange24h": 0.00675,
+    "priceChange24h": 0,
     "priceChange7d": -0.2474,
     "priceChange30d": 5106.4028,
-    "priceChange1y": 2069.4709,
+    "priceChange1y": 1818.6816,
     "ath": 2.51,
     "athChangePercentage": -1.94242,
     "athDate": "2026-11-12T23:08:00.000Z",
@@ -23,7 +23,7 @@
     "maxSupply": null,
     "fdv": 48815012
   },
-  "lastMarketUpdate": "2026-12-01T07:54:46.000Z",
+  "lastMarketUpdate": "2026-12-01T22:26:17.000Z",
   "imageUrl": "https://coin-images.coingecko.com/coins/images/26586/large/sftmx.png?1709705714",
   "description": "Our liquid staking solution allows users to stake FTM and get a fungible liquid token(sFTMX) back that shows their claim to the underlying staked assets. We work with the ecosystem projects to ensure wide usability of these tokens on DEXs, lending/borrowing protocols, yield aggregators and more.",
   "categories": [
