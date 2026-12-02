@@ -3,12 +3,12 @@
   "version": 1,
   "summary": {
     "generatedAt": "2026-12-01T08:09:21.186Z",
-    "tokenCount": 518,
+    "tokenCount": 515,
     "topIntents": [
       {
         "intent": "risk",
         "label": "Risk check",
-        "tokenCount": 231,
+        "tokenCount": 230,
         "avgScore": 78
       },
       {
@@ -26,13 +26,13 @@
       {
         "intent": "supply",
         "label": "Unlock / supply",
-        "tokenCount": 52,
+        "tokenCount": 51,
         "avgScore": 89
       },
       {
         "intent": "ai",
         "label": "AI crypto",
-        "tokenCount": 44,
+        "tokenCount": 43,
         "avgScore": 81
       },
       {
@@ -46,19 +46,18 @@
       "bitway",
       "chainopera-ai",
       "evaa-protocol",
-      "irys",
       "official-trump",
       "portal-2",
       "pump-fun",
       "river",
       "spacecoin-2",
-      "useless-3"
+      "useless-3",
+      "akedo"
     ],
     "watchTokens": [
       "bitway",
       "chainopera-ai",
       "evaa-protocol",
-      "irys",
       "official-trump",
       "portal-2",
       "pump-fun",
@@ -74,7 +73,8 @@
       "near",
       "aria-ai",
       "momentum-3",
-      "world-liberty-financial"
+      "world-liberty-financial",
+      "nesa"
     ],
     "methodology": [
       "Scores are built from TokenRadar's cached market, liquidity, supply, category, developer, and risk signals.",
@@ -2907,82 +2907,6 @@
         "Arcium tokenomics",
         "Arcium risks",
         "is Arcium safe"
-      ],
-      "sourceSignals": [
-        "TokenRadar keyword templates",
-        "Cached CoinGecko market and supply data",
-        "TokenRadar risk and narrative metrics",
-        "Local TGE records when available"
-      ],
-      "computedAt": "2026-12-01T08:09:21.186Z"
-    },
-    "arcs": {
-      "tokenId": "arcs",
-      "tokenName": "ARCS",
-      "symbol": "arx",
-      "attentionScore": 36,
-      "attentionLabel": "Watch",
-      "hypeScore": 35,
-      "fundamentalsScore": 38,
-      "supplyRiskScore": 20,
-      "classification": "Organic Interest",
-      "primaryIntent": "risk",
-      "intentMix": [
-        {
-          "intent": "risk",
-          "label": "Risk check",
-          "score": 81,
-          "queries": [
-            "ARCS risks",
-            "is ARCS safe",
-            "ARCS scam check"
-          ]
-        },
-        {
-          "intent": "prediction",
-          "label": "Price prediction",
-          "score": 48,
-          "queries": [
-            "ARCS price prediction 2026",
-            "ARCS price prediction today",
-            "ARX price target"
-          ]
-        },
-        {
-          "intent": "supply",
-          "label": "Unlock / supply",
-          "score": 29,
-          "queries": [
-            "ARCS token unlock",
-            "ARCS circulating supply",
-            "ARCS tokenomics"
-          ]
-        },
-        {
-          "intent": "buying",
-          "label": "Buying access",
-          "score": 22,
-          "queries": [
-            "how to buy ARCS",
-            "where to buy ARCS",
-            "ARX crypto exchange"
-          ]
-        }
-      ],
-      "drivers": [
-        "Market rank and baseline token searches keep this asset on the watchlist."
-      ],
-      "cautions": [
-        "Risk score is 8/10, so attention should be treated as speculative.",
-        "24h volume is thin relative to market cap.",
-        "Price remains deeply below all-time high, which can attract recovery searches without confirming trend quality."
-      ],
-      "queryExamples": [
-        "ARCS risks",
-        "is ARCS safe",
-        "ARCS scam check",
-        "ARCS price prediction 2026",
-        "ARCS price prediction today"
       ],
       "sourceSignals": [
         "TokenRadar keyword templates",
@@ -16518,85 +16442,6 @@
         "IOTA scam check",
         "IOTA AI crypto",
         "IOTA AI agent"
-      ],
-      "sourceSignals": [
-        "TokenRadar keyword templates",
-        "Cached CoinGecko market and supply data",
-        "TokenRadar risk and narrative metrics",
-        "Local TGE records when available"
-      ],
-      "computedAt": "2026-12-01T08:09:21.186Z"
-    },
-    "irys": {
-      "tokenId": "irys",
-      "tokenName": "Irys",
-      "symbol": "irys",
-      "attentionScore": 100,
-      "attentionLabel": "Hot",
-      "hypeScore": 100,
-      "fundamentalsScore": 45,
-      "supplyRiskScore": 96,
-      "classification": "Supply-Risk Spike",
-      "primaryIntent": "supply",
-      "intentMix": [
-        {
-          "intent": "supply",
-          "label": "Unlock / supply",
-          "score": 94,
-          "queries": [
-            "Irys token unlock",
-            "Irys circulating supply",
-            "Irys tokenomics"
-          ]
-        },
-        {
-          "intent": "prediction",
-          "label": "Price prediction",
-          "score": 90,
-          "queries": [
-            "Irys price prediction 2026",
-            "Irys price prediction today",
-            "IRYS price target"
-          ]
-        },
-        {
-          "intent": "risk",
-          "label": "Risk check",
-          "score": 84,
-          "queries": [
-            "Irys risks",
-            "is Irys safe",
-            "Irys scam check"
-          ]
-        },
-        {
-          "intent": "buying",
-          "label": "Buying access",
-          "score": 64,
-          "queries": [
-            "how to buy Irys",
-            "where to buy Irys",
-            "IRYS crypto exchange"
-          ]
-        }
-      ],
-      "drivers": [
-        "Positive 24h move is large enough to trigger prediction and news searches.",
-        "30-day move of -55.9% keeps medium-term forecasts relevant.",
-        "24h volume equals 28.3% of market cap, so liquidity is visible.",
-        "Category mapping points to an active crypto narrative."
-      ],
-      "cautions": [
-        "Risk score is 8/10, so attention should be treated as speculative.",
-        "FDV or supply gap suggests unlock/sell-pressure checks matter.",
-        "Price remains deeply below all-time high, which can attract recovery searches without confirming trend quality."
-      ],
-      "queryExamples": [
-        "Irys token unlock",
-        "Irys circulating supply",
-        "Irys tokenomics",
-        "Irys price prediction 2026",
-        "Irys price prediction today"
       ],
       "sourceSignals": [
         "TokenRadar keyword templates",
@@ -30167,82 +30012,6 @@
         "Sky listing date",
         "Sky stablecoin risk",
         "Sky reserves"
-      ],
-      "sourceSignals": [
-        "TokenRadar keyword templates",
-        "Cached CoinGecko market and supply data",
-        "TokenRadar risk and narrative metrics",
-        "Local TGE records when available"
-      ],
-      "computedAt": "2026-12-01T08:09:21.186Z"
-    },
-    "skyai": {
-      "tokenId": "skyai",
-      "tokenName": "SkyAI",
-      "symbol": "skyai",
-      "attentionScore": 73,
-      "attentionLabel": "Rising",
-      "hypeScore": 55,
-      "fundamentalsScore": 79,
-      "supplyRiskScore": 0,
-      "classification": "Narrative Rotation",
-      "primaryIntent": "ai",
-      "intentMix": [
-        {
-          "intent": "ai",
-          "label": "AI crypto",
-          "score": 83,
-          "queries": [
-            "SkyAI AI crypto",
-            "SkyAI AI agent",
-            "SKYAI AI token"
-          ]
-        },
-        {
-          "intent": "risk",
-          "label": "Risk check",
-          "score": 63,
-          "queries": [
-            "SkyAI risks",
-            "is SkyAI safe",
-            "SkyAI scam check"
-          ]
-        },
-        {
-          "intent": "prediction",
-          "label": "Price prediction",
-          "score": 56,
-          "queries": [
-            "SkyAI price prediction 2026",
-            "SkyAI price prediction today",
-            "SKYAI price target"
-          ]
-        },
-        {
-          "intent": "buying",
-          "label": "Buying access",
-          "score": 54,
-          "queries": [
-            "how to buy SkyAI",
-            "where to buy SkyAI",
-            "SKYAI crypto exchange"
-          ]
-        }
-      ],
-      "drivers": [
-        "24h volume equals 13.6% of market cap, so liquidity is visible.",
-        "Category mapping points to an active crypto narrative.",
-        "AI-related categories match current AI crypto search behavior."
-      ],
-      "cautions": [
-        "Price remains deeply below all-time high, which can attract recovery searches without confirming trend quality."
-      ],
-      "queryExamples": [
-        "SkyAI AI crypto",
-        "SkyAI AI agent",
-        "SKYAI AI token",
-        "SkyAI risks",
-        "is SkyAI safe"
       ],
       "sourceSignals": [
         "TokenRadar keyword templates",
