@@ -14,30 +14,30 @@
   "genesisDate": null,
   "links": {
     "website": "https://gmx.io/#/?ref=coingecko",
-    "github": "https://github.com/xvi10/gambit-contracts",
+    "github": "https://github.com/gmx-io/gmx-synthetics/",
     "reddit": null,
     "explorer": "https://arbiscan.io/token/0xfc5a1a6eb076a2c7ad06ed22c90d7e710e35ad0a"
   },
   "market": {
-    "price": 8.54,
-    "marketCap": 91838852,
-    "marketCapRank": 253,
-    "volume24h": 4272810,
-    "high24h": 8.7,
-    "low24h": 8.26,
-    "priceChange24h": -1.15718,
-    "priceChange7d": 11.6222,
-    "priceChange30d": 5.9547,
-    "priceChange1y": 4.4161,
+    "price": 8.14,
+    "marketCap": 87515419,
+    "marketCapRank": 249,
+    "volume24h": 4468683,
+    "high24h": 8.59,
+    "low24h": 7.94,
+    "priceChange24h": -5.00994,
+    "priceChange7d": 1.04918,
+    "priceChange30d": -5.61133,
+    "priceChange1y": -8.71842,
     "ath": 91.07,
-    "athChangePercentage": -90.61973,
+    "athChangePercentage": -91.05611,
     "athDate": "2023-04-18T02:00:25.000Z",
     "atl": 4.81,
     "atlDate": "2026-07-01T06:49:50.000Z",
-    "circulatingSupply": 10750976.213038731,
-    "totalSupply": 10750976.213038731,
+    "circulatingSupply": 10751247.330750884,
+    "totalSupply": 10751247.330750884,
     "maxSupply": 13250000,
-    "fdv": 91838852
+    "fdv": 87515419
   },
   "community": {
     "twitterFollowers": null,
@@ -48,6 +48,6 @@
     "githubForks": null,
     "commits4Weeks": null
   },
-  "fetchedAt": "2026-11-10T00:53:22.441Z",
-  "lastMarketUpdate": "2026-12-02T14:37:51.000Z"
+  "fetchedAt": "2026-12-03T19:06:24.890Z",
+  "lastMarketUpdate": "2026-12-03T19:05:58.000Z"
 }

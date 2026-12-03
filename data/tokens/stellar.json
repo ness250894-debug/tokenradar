@@ -22,25 +22,25 @@
     "explorer": "https://dashboard.stellar.org/"
   },
   "market": {
-    "price": 0.122506,
-    "marketCap": 4350194312,
-    "marketCapRank": 20,
-    "volume24h": 68444167,
-    "high24h": 0.12696,
-    "low24h": 0.1225,
-    "priceChange24h": -1.80963,
-    "priceChange7d": 1.3607,
-    "priceChange30d": -26.4668,
-    "priceChange1y": -47.686,
+    "price": 0.115686,
+    "marketCap": 4108431170,
+    "marketCapRank": 22,
+    "volume24h": 221146089,
+    "high24h": 0.122978,
+    "low24h": 0.110912,
+    "priceChange24h": -5.61414,
+    "priceChange7d": -8.5806,
+    "priceChange30d": -29.1366,
+    "priceChange1y": -55.1992,
     "ath": 0.875563,
-    "athChangePercentage": -86.00836,
+    "athChangePercentage": -86.78722,
     "athDate": "2018-01-02T16:00:00.000Z",
     "atl": 0.00047612,
     "atlDate": "2015-03-04T16:00:00.000Z",
-    "circulatingSupply": 35513305083.189415,
+    "circulatingSupply": 35513566909.949036,
     "totalSupply": 50001786837.39707,
     "maxSupply": null,
-    "fdv": 6124957622
+    "fdv": 5784518916
   },
   "community": {
     "twitterFollowers": null,
@@ -52,5 +52,5 @@
     "commits4Weeks": null
   },
   "fetchedAt": "2026-11-18T23:37:11.688Z",
-  "lastMarketUpdate": "2026-12-02T14:36:56.000Z"
+  "lastMarketUpdate": "2026-12-03T19:03:48.000Z"
 }

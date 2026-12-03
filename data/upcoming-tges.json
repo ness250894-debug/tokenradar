@@ -7725,5 +7725,50 @@
       "matchedBy": "id",
       "verifiedAt": "2026-12-02T14:51:26.469Z"
     }
+  },
+  {
+    "id": "twilight",
+    "name": "Twilight",
+    "symbol": "TBD",
+    "category": "Infrastructure",
+    "expectedTge": "Funding Stage",
+    "narrativeStrength": 65,
+    "confidence": 75,
+    "lifecycleStatus": "candidate",
+    "dataSource": "https://www.coindesk.com/business/2026/12/03/sequoia-backs-new-crypto-trading-platform-twilight",
+    "signals": [
+      {
+        "type": "funding",
+        "sourceType": "news",
+        "url": "https://www.coindesk.com/business/2026/12/03/sequoia-backs-new-crypto-trading-platform-twilight",
+        "title": "Sequoia backs new crypto trading tech platform Twilight",
+        "observedAt": "2026-12-03T00:00:00.000Z"
+      }
+    ],
+    "discoveredAt": "2026-12-03T19:07:54.031Z",
+    "status": "upcoming",
+    "lastVerifiedAt": "2026-12-03T19:07:54.031Z"
+  },
+  {
+    "id": "falconx",
+    "name": "FalconX",
+    "symbol": "TBD",
+    "category": "Infrastructure",
+    "expectedTge": "Funding Stage / Potential U.S. Listing",
+    "narrativeStrength": 75,
+    "dataSource": "https://www.coindesk.com/business/2026/12/02/crypto-prime-broker-falconx-weighs-capital-raise-ahead-of-potential-u-s-listing",
+    "signals": [
+      {
+        "type": "funding",
+        "sourceType": "news",
+        "url": "https://www.coindesk.com/business/2026/12/02/crypto-prime-broker-falconx-weighs-capital-raise-ahead-of-potential-u-s-listing",
+        "observedAt": "2026-12-03T19:07:54.030Z"
+      }
+    ],
+    "discoveredAt": "2026-12-03T19:07:54.032Z",
+    "status": "upcoming",
+    "lifecycleStatus": "candidate",
+    "confidence": 26,
+    "lastVerifiedAt": "2026-12-03T19:07:54.032Z"
   }
 ]
