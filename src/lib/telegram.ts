@@ -1,6 +1,136 @@
+import * as https from "https";
 import { Api, InlineKeyboard, InputFile } from "grammy";
-import type { RawApi } from "grammy";
+import type { RawApi, Transformer } from "grammy";
+import { sleep } from "./shared-utils";
 import { isAllowedPostUrl, sanitizeTelegramPostLinks } from "./social-link-policy";
+import { redactSensitiveText } from "./utils";
+
+const PRE_CONNECT_NETWORK_ERROR_CODES = new Set([
+  "ENOTFOUND",
+  "EAI_AGAIN",
+  "ECONNREFUSED",
+  "ENETUNREACH",
+  "EHOSTUNREACH",
+  "EADDRNOTAVAIL",
+]);
+const TELEGRAM_PRE_CONNECT_MAX_ATTEMPTS = 3;
+const TELEGRAM_PRE_CONNECT_RETRY_BASE_DELAY_MS = process.env.VITEST === "true" ? 0 : 1000;
+const telegramHttpsAgent = new https.Agent({
+  keepAlive: true,
+  autoSelectFamily: true,
+});
+
+interface TransportErrorLike {
+  name?: unknown;
+  code?: unknown;
+  errno?: unknown;
+  message?: unknown;
+  error?: unknown;
+  cause?: unknown;
+  errors?: unknown;
+}
+
+function getTransportErrorCode(candidate: TransportErrorLike): string | undefined {
+  if (typeof candidate.code === "string" && candidate.code.trim()) {
+    return candidate.code.trim();
+  }
+  if (typeof candidate.errno === "string" && candidate.errno.trim()) {
+    return candidate.errno.trim();
+  }
+  return undefined;
+}
+
+/**
+ * Determine whether a Telegram transport error provably failed before any TCP
+ * connection to Telegram was established, making a retry safe from duplicates.
+ */
+export function isPreConnectTelegramTransportError(
+  error: unknown,
+  seen: Set<unknown> = new Set(),
+): boolean {
+  if (!error || typeof error !== "object" || seen.has(error)) {
+    return false;
+  }
+  seen.add(error);
+
+  const candidate = error as TransportErrorLike;
+  if (candidate.name === "HttpError") {
+    const inner = candidate.error ?? candidate.cause;
+    return inner !== undefined && isPreConnectTelegramTransportError(inner, seen);
+  }
+
+  if (Array.isArray(candidate.errors) && candidate.errors.length > 0) {
+    return candidate.errors.every((inner) => isPreConnectTelegramTransportError(inner, seen));
+  }
+
+  const code = getTransportErrorCode(candidate);
+  if (code) {
+    return PRE_CONNECT_NETWORK_ERROR_CODES.has(code);
+  }
+
+  if (candidate.cause !== undefined) {
+    return isPreConnectTelegramTransportError(candidate.cause, seen);
+  }
+
+  return false;
+}
+
+function formatTelegramTransportCause(
+  error: unknown,
+  seen: Set<unknown> = new Set(),
+): string | null {
+  if (!error || typeof error !== "object" || seen.has(error)) {
+    return null;
+  }
+  seen.add(error);
+
+  const candidate = error as TransportErrorLike;
+  if (candidate.name === "HttpError") {
+    const inner = candidate.error ?? candidate.cause;
+    return inner !== undefined ? formatTelegramTransportCause(inner, seen) : null;
+  }
+
+  if (Array.isArray(candidate.errors) && candidate.errors.length > 0) {
+    const innerSummaries = candidate.errors
+      .map((inner) => formatTelegramTransportCause(inner, seen))
+      .filter((entry): entry is string => Boolean(entry));
+    if (innerSummaries.length > 0) {
+      return innerSummaries.join("; ");
+    }
+  }
+
+  const code = getTransportErrorCode(candidate);
+  const rawMessage = error instanceof Error
+    ? error.message
+    : typeof candidate.message === "string"
+      ? candidate.message
+      : "";
+  const safeMessage = rawMessage ? redactSensitiveText(rawMessage).trim() : "";
+
+  if (code && safeMessage) {
+    return safeMessage.includes(code) ? safeMessage : `[${code}] ${safeMessage}`;
+  }
+  if (code) return code;
+  if (safeMessage) return safeMessage;
+
+  return candidate.cause !== undefined ? formatTelegramTransportCause(candidate.cause, seen) : null;
+}
+
+function attachTelegramTransportDiagnostics(error: unknown): unknown {
+  if (!(error instanceof Error)) {
+    return error;
+  }
+
+  const candidate = error as Error & TransportErrorLike;
+  const causeSummary = formatTelegramTransportCause(error);
+  if (candidate.name === "HttpError" && candidate.error !== undefined && candidate.cause === undefined) {
+    candidate.cause = candidate.error;
+  }
+  if (causeSummary && !candidate.message.includes(causeSummary)) {
+    candidate.message = `${candidate.message} (${causeSummary})`;
+  }
+  return error;
+}
 
 export class TelegramCreateOutcomeUnknownError extends Error {
   readonly cause?: unknown;
@@ -40,7 +170,9 @@ export function isTelegramCreateOutcomeUnknownError(error: unknown): boolean {
     ?? candidate?.response?.status;
   if (status === 408 || (typeof status === "number" && status >= 500 && status <= 599)) return true;
   if (typeof status === "number") return false;
-  if (candidate?.name === "HttpError") return true;
+  if (candidate?.name === "HttpError") {
+    return !isPreConnectTelegramTransportError(error);
+  }
   const outerMessage = error instanceof Error ? error.message : String(candidate?.message || error);
   const nestedMessage = candidate?.error instanceof Error ? candidate.error.message : "";
   const message = `${outerMessage} ${nestedMessage}`;
@@ -297,6 +429,52 @@ export function buildTelegramResearchFooter(options: TelegramResearchCtaOptions)
   return lines.join("\n\n");
 }
 
+/**
+ * Create a grammY transformer that retries only provably pre-connect network
+ * failures and attaches redacted transport diagnostics to thrown HttpErrors.
+ */
+export function createTelegramTransportRetryTransformer(
+  maxAttempts: number = TELEGRAM_PRE_CONNECT_MAX_ATTEMPTS,
+  retryBaseDelayMs: number = TELEGRAM_PRE_CONNECT_RETRY_BASE_DELAY_MS,
+): Transformer<RawApi> {
+  return async (prev, method, payload, signal) => {
+    for (let attempt = 1; attempt <= maxAttempts; attempt += 1) {
+      try {
+        return await prev(method, payload, signal);
+      } catch (error) {
+        if (signal?.aborted || !isPreConnectTelegramTransportError(error) || attempt >= maxAttempts) {
+          throw attachTelegramTransportDiagnostics(error);
+        }
+
+        const delayMs = retryBaseDelayMs * Math.pow(2, attempt - 1);
+        const causeSummary = formatTelegramTransportCause(error) || "pre-connect network error";
+        console.warn(
+          `  [telegram] ${method} failed before connect (${causeSummary}); retrying in ${delayMs}ms (attempt ${attempt}/${maxAttempts})...`,
+        );
+        if (delayMs > 0) {
+          await sleep(delayMs);
+        }
+      }
+    }
+
+    throw new Error(`Telegram ${method} retry loop exhausted unexpectedly.`);
+  };
+}
+
+/**
+ * Instantiate a grammY Api client configured with Happy Eyeballs IPv4/IPv6
+ * fallback and safe pre-connect transport retries.
+ */
+export function createTelegramApi(token: string): Api<RawApi> {
+  const api = new Api(token, {
+    baseFetchConfig: {
+      agent: telegramHttpsAgent,
+    },
+  });
+  api.config.use(createTelegramTransportRetryTransformer());
+  return api;
+}
+
 export function getApi(botToken?: string): Api<RawApi> {
   const token = botToken || process.env.TELEGRAM_BOT_TOKEN;
   
@@ -311,10 +489,10 @@ export function getApi(botToken?: string): Api<RawApi> {
   }
   
   // If we have a custom token, we can't use the shared one
-  if (botToken) return new Api(botToken);
+  if (botToken) return createTelegramApi(botToken);
   
   if (!sharedApi) {
-    sharedApi = new Api(token);
+    sharedApi = createTelegramApi(token);
   }
   return sharedApi;
 }
