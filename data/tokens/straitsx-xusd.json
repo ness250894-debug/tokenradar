@@ -7,7 +7,8 @@
   "categories": [
     "Stablecoins",
     "Solana Ecosystem",
-    "Ethereum Ecosystem"
+    "Ethereum Ecosystem",
+    "Monad Ecosystem"
   ],
   "genesisDate": null,
   "links": {
@@ -18,24 +19,24 @@
   },
   "market": {
     "price": 1,
-    "marketCap": 37187957,
-    "marketCapRank": 482,
-    "volume24h": 21855794,
+    "marketCap": 37185467,
+    "marketCapRank": 471,
+    "volume24h": 12624805,
     "high24h": 1,
-    "low24h": 0.999902,
-    "priceChange24h": 0.0211,
-    "priceChange7d": -0.0035,
-    "priceChange30d": 0.0618,
-    "priceChange1y": 0.021,
+    "low24h": 0.997892,
+    "priceChange24h": 0.01366,
+    "priceChange7d": -0.01035,
+    "priceChange30d": -0.00324,
+    "priceChange1y": 0.0018,
     "ath": 1.77,
-    "athChangePercentage": -43.52928,
+    "athChangePercentage": -43.53515,
     "athDate": "2025-03-16T23:07:33.000Z",
     "atl": 0.936389,
     "atlDate": "2025-03-03T18:16:12.000Z",
     "circulatingSupply": 37182309.341,
     "totalSupply": 37182309.341,
     "maxSupply": null,
-    "fdv": 37187957
+    "fdv": 37185467
   },
   "community": {
     "twitterFollowers": null,
@@ -46,6 +47,6 @@
     "githubForks": null,
     "commits4Weeks": null
   },
-  "fetchedAt": "2026-11-10T00:52:57.223Z",
-  "lastMarketUpdate": "2026-12-02T14:37:51.000Z"
+  "fetchedAt": "2026-12-03T19:05:59.682Z",
+  "lastMarketUpdate": "2026-12-03T19:04:57.000Z"
 }
