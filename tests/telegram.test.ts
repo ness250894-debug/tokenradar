@@ -1,10 +1,12 @@
-import { describe, expect, it } from "vitest";
+import { describe, expect, it, vi } from "vitest";
 import {
   buildTelegramMediaCaption,
   buildTelegramResearchFooter,
   createTelegramResearchKeyboard,
+  createTelegramTransportRetryTransformer,
   getTelegramHtmlTextLength,
   getTelegramResearchCtaText,
+  isPreConnectTelegramTransportError,
   isTelegramCreateOutcomeUnknownError,
   requireTelegramMessageId,
   sanitizeHtmlForTelegram,
@@ -40,6 +42,50 @@ describe("isTelegramCreateOutcomeUnknownError", () => {
     expect(isTelegramCreateOutcomeUnknownError(error)).toBe(true);
   });
 
+  it("does not treat provably pre-connect HttpError failures as ambiguous", () => {
+    const dnsError = Object.assign(new Error("Network request for 'sendPoll' failed!"), {
+      name: "HttpError",
+      error: Object.assign(new Error("getaddrinfo ENOTFOUND api.telegram.org"), {
+        code: "ENOTFOUND",
+      }),
+    });
+    const happyEyeballsPreConnectError = Object.assign(new Error("Network request for 'sendPoll' failed!"), {
+      name: "HttpError",
+      error: Object.assign(new Error("connect failed"), {
+        errors: [
+          Object.assign(new Error("connect ENETUNREACH"), { code: "ENETUNREACH" }),
+          Object.assign(new Error("connect ECONNREFUSED"), { code: "ECONNREFUSED" }),
+        ],
+      }),
+    });
+
+    expect(isPreConnectTelegramTransportError(dnsError)).toBe(true);
+    expect(isTelegramCreateOutcomeUnknownError(dnsError)).toBe(false);
+    expect(isPreConnectTelegramTransportError(happyEyeballsPreConnectError)).toBe(true);
+    expect(isTelegramCreateOutcomeUnknownError(happyEyeballsPreConnectError)).toBe(false);
+  });
+
+  it("treats post-connect or mixed AggregateError transport failures as ambiguous", () => {
+    const resetError = Object.assign(new Error("Network request for 'sendPoll' failed!"), {
+      name: "HttpError",
+      error: Object.assign(new Error("read ECONNRESET"), { code: "ECONNRESET" }),
+    });
+    const mixedAggregateError = Object.assign(new Error("Network request for 'sendPoll' failed!"), {
+      name: "HttpError",
+      error: Object.assign(new Error("connect failed"), {
+        errors: [
+          Object.assign(new Error("connect ENETUNREACH"), { code: "ENETUNREACH" }),
+          Object.assign(new Error("connect ETIMEDOUT"), { code: "ETIMEDOUT" }),
+        ],
+      }),
+    });
+
+    expect(isPreConnectTelegramTransportError(resetError)).toBe(false);
+    expect(isTelegramCreateOutcomeUnknownError(resetError)).toBe(true);
+    expect(isPreConnectTelegramTransportError(mixedAggregateError)).toBe(false);
+    expect(isTelegramCreateOutcomeUnknownError(mixedAggregateError)).toBe(true);
+  });
+
   it("does not treat ordinary nested errors or unrelated 5xx-looking numbers as ambiguous", () => {
     expect(isTelegramCreateOutcomeUnknownError({
       error_code: 400,
@@ -47,6 +93,63 @@ describe("isTelegramCreateOutcomeUnknownError", () => {
     })).toBe(false);
     expect(isTelegramCreateOutcomeUnknownError(new Error("Caption supports up to 512 characters.")))
       .toBe(false);
+  });
+});
+
+describe("createTelegramTransportRetryTransformer", () => {
+  it("retries provably pre-connect HttpError failures and succeeds on recovery", async () => {
+    const transformer = createTelegramTransportRetryTransformer(3, 0);
+    const prev = vi
+      .fn()
+      .mockRejectedValueOnce(
+        Object.assign(new Error("Network request for 'sendPoll' failed!"), {
+          name: "HttpError",
+          error: Object.assign(new Error("getaddrinfo EAI_AGAIN api.telegram.org"), {
+            code: "EAI_AGAIN",
+          }),
+        }),
+      )
+      .mockResolvedValueOnce({ ok: true, result: { message_id: 99 } });
+
+    const response = await transformer(prev, "sendPoll", {
+      chat_id: "@tokenradar",
+      question: "Test?",
+      options: [{ text: "A" }, { text: "B" }],
+    });
+
+    expect(response).toEqual({ ok: true, result: { message_id: 99 } });
+    expect(prev).toHaveBeenCalledTimes(2);
+  });
+
+  it("does not retry ambiguous HttpError failures and attaches redacted diagnostics", async () => {
+    const transformer = createTelegramTransportRetryTransformer(3, 0);
+    const prev = vi.fn().mockRejectedValueOnce(
+      Object.assign(new Error("Network request for 'sendPoll' failed!"), {
+        name: "HttpError",
+        error: Object.assign(
+          new Error("request to https://api.telegram.org/bot123456:ABC_SECRET/sendPoll failed, reason: read ECONNRESET"),
+          { code: "ECONNRESET" },
+        ),
+      }),
+    );
+
+    let thrown: unknown;
+    try {
+      await transformer(prev, "sendPoll", {
+        chat_id: "@tokenradar",
+        question: "Test?",
+        options: [{ text: "A" }, { text: "B" }],
+      });
+    } catch (error) {
+      thrown = error;
+    }
+
+    expect(prev).toHaveBeenCalledTimes(1);
+    expect(thrown).toBeInstanceOf(Error);
+    const err = thrown as Error;
+    expect(err.message).toContain("ECONNRESET");
+    expect(err.message).toContain("https://api.telegram.org/bot[REDACTED]/sendPoll");
+    expect(err.message).not.toContain("123456:ABC_SECRET");
   });
 });
 import { getTelegramFooter, SOCIAL_PLATFORM_LIMITS } from "../src/lib/config";
