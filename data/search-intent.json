@@ -3,7 +3,7 @@
   "version": 1,
   "summary": {
     "generatedAt": "2026-12-03T19:18:12.257Z",
-    "tokenCount": 520,
+    "tokenCount": 518,
     "topIntents": [
       {
         "intent": "risk",
@@ -26,7 +26,7 @@
       {
         "intent": "prediction",
         "label": "Price prediction",
-        "tokenCount": 55,
+        "tokenCount": 54,
         "avgScore": 82
       },
       {
@@ -38,8 +38,8 @@
       {
         "intent": "ai",
         "label": "AI crypto",
-        "tokenCount": 38,
-        "avgScore": 79
+        "tokenCount": 37,
+        "avgScore": 78
       }
     ],
     "hotTokens": [
@@ -10677,83 +10677,6 @@
       ],
       "computedAt": "2026-12-03T19:18:12.257Z"
     },
-    "efficientfrontier": {
-      "tokenId": "efficientfrontier",
-      "tokenName": "EfficientFrontier",
-      "symbol": "sn53",
-      "attentionScore": 83,
-      "attentionLabel": "Hot",
-      "hypeScore": 69,
-      "fundamentalsScore": 66,
-      "supplyRiskScore": 0,
-      "classification": "Narrative Rotation",
-      "primaryIntent": "ai",
-      "intentMix": [
-        {
-          "intent": "ai",
-          "label": "AI crypto",
-          "score": 81,
-          "queries": [
-            "EfficientFrontier AI crypto",
-            "EfficientFrontier AI agent",
-            "SN53 AI token"
-          ]
-        },
-        {
-          "intent": "risk",
-          "label": "Risk check",
-          "score": 75,
-          "queries": [
-            "EfficientFrontier risks",
-            "is EfficientFrontier safe",
-            "EfficientFrontier scam check"
-          ]
-        },
-        {
-          "intent": "prediction",
-          "label": "Price prediction",
-          "score": 59,
-          "queries": [
-            "EfficientFrontier price prediction 2026",
-            "EfficientFrontier price prediction today",
-            "SN53 price target"
-          ]
-        },
-        {
-          "intent": "buying",
-          "label": "Buying access",
-          "score": 44,
-          "queries": [
-            "how to buy EfficientFrontier",
-            "where to buy EfficientFrontier",
-            "SN53 crypto exchange"
-          ]
-        }
-      ],
-      "drivers": [
-        "30-day move of -30.0% keeps medium-term forecasts relevant.",
-        "24h volume equals 6.2% of market cap, so liquidity is visible.",
-        "Category mapping points to an active crypto narrative.",
-        "AI-related categories match current AI crypto search behavior."
-      ],
-      "cautions": [
-        "Risk score is 7/10, so attention should be treated as speculative."
-      ],
-      "queryExamples": [
-        "EfficientFrontier AI crypto",
-        "EfficientFrontier AI agent",
-        "SN53 AI token",
-        "EfficientFrontier risks",
-        "is EfficientFrontier safe"
-      ],
-      "sourceSignals": [
-        "TokenRadar keyword templates",
-        "Cached CoinGecko market and supply data",
-        "TokenRadar risk and narrative metrics",
-        "Local TGE records when available"
-      ],
-      "computedAt": "2026-12-03T19:18:12.257Z"
-    },
     "eigenlayer": {
       "tokenId": "eigenlayer",
       "tokenName": "EigenCloud (prev. EigenLayer)",
@@ -21292,85 +21215,6 @@
         "MindWaveDAO scam check",
         "MindWaveDAO price prediction 2026",
         "MindWaveDAO price prediction today"
-      ],
-      "sourceSignals": [
-        "TokenRadar keyword templates",
-        "Cached CoinGecko market and supply data",
-        "TokenRadar risk and narrative metrics",
-        "Local TGE records when available"
-      ],
-      "computedAt": "2026-12-03T19:18:12.257Z"
-    },
-    "momentum-3": {
-      "tokenId": "momentum-3",
-      "tokenName": "Momentum",
-      "symbol": "mmt",
-      "attentionScore": 100,
-      "attentionLabel": "Hot",
-      "hypeScore": 76,
-      "fundamentalsScore": 54,
-      "supplyRiskScore": 96,
-      "classification": "Supply-Risk Spike",
-      "primaryIntent": "prediction",
-      "intentMix": [
-        {
-          "intent": "prediction",
-          "label": "Price prediction",
-          "score": 100,
-          "queries": [
-            "Momentum price prediction 2026",
-            "Momentum price prediction today",
-            "MMT price target"
-          ]
-        },
-        {
-          "intent": "news",
-          "label": "News catalyst",
-          "score": 100,
-          "queries": [
-            "Momentum news today",
-            "why is Momentum moving",
-            "MMT crypto news"
-          ]
-        },
-        {
-          "intent": "supply",
-          "label": "Unlock / supply",
-          "score": 94,
-          "queries": [
-            "Momentum token unlock",
-            "Momentum circulating supply",
-            "Momentum tokenomics"
-          ]
-        },
-        {
-          "intent": "ai",
-          "label": "AI crypto",
-          "score": 87,
-          "queries": [
-            "Momentum AI crypto",
-            "Momentum AI agent",
-            "MMT AI token"
-          ]
-        }
-      ],
-      "drivers": [
-        "Negative 24h move is large enough to trigger prediction and news searches.",
-        "30-day move of 41.4% keeps medium-term forecasts relevant.",
-        "24h volume equals 198.2% of market cap, so liquidity is visible.",
-        "Category mapping points to an active crypto narrative."
-      ],
-      "cautions": [
-        "Risk score is 7/10, so attention should be treated as speculative.",
-        "FDV or supply gap suggests unlock/sell-pressure checks matter.",
-        "Price remains deeply below all-time high, which can attract recovery searches without confirming trend quality."
-      ],
-      "queryExamples": [
-        "Momentum price prediction 2026",
-        "Momentum price prediction today",
-        "MMT price target",
-        "Momentum news today",
-        "why is Momentum moving"
       ],
       "sourceSignals": [
         "TokenRadar keyword templates",
