@@ -3,38 +3,38 @@
   "symbol": "jst",
   "name": "JUST",
   "imageUrl": "https://coin-images.coingecko.com/coins/images/11095/large/JUST.jpg?1696511035",
-  "description": "",
+  "description": "JUST (JST) – CoinGecko Information Update Request\n\n1. About JUST / What Is JUST (JST)?\n\nUpdate Type: Replace Existing Description\n\nCurrent Description (To Be Replaced):\n\nJUST is a decentralized financial platform built on the TRON network, providing various DeFi solutions such as JustStable, JustLend, and cross-chain tokens. It operates through a decentralized stablecoin system comprising USDJ and its governance token, JST. USDJ is a stablecoin paired with the US Dollar.\n\nProposed Updated Description:\n\nJUST is an open financial network on TRON that serves the global on-chain economy. Its October 2026 brand upgrade brought three core businesses together under one framework. JustLend provides asset lending, sTRX staking and Energy services. USDD provides decentralized stablecoin liquidity and yield products, while GasFree lets users pay transfer fees directly in USDT or USDD.\n\nJST is the JUST ecosystem’s TRC-20 governance token. Holders can submit proposals and vote through JUST DAO. JUST DAO oversees ecosystem governance and uses eligible revenue from the core businesses to fund ongoing JST buybacks. Repurchased tokens are burned on a scheduled basis.\n\n2. How Does JUST Work?\n\nUpdate Type: Add New FAQ\n\nProposed Question:\n\nHow Does JUST Work?\n\nProposed Answer:\n\nJUST brings together three on-chain financial services. JustLend lets users supply and borrow assets, stake TRX through sTRX, and access Energy services. USDD provides decentralized stablecoin liquidity through overcollateralized minting, PSM swaps and related yield products. GasFree lets users pay transfer fees directly in USDT or USDD, so they do not need a separate TRX balance to cover those fees.\n\nJST holders participate in ecosystem decisions through JUST DAO. Under the upgraded buyback-and-burn framework, eligible revenue from JustLend, USDD and GasFree funds ongoing JST buybacks. Repurchased tokens are burned on a scheduled basis and removed from circulation.\n\n3. What Is the Fully Diluted Valuation of JUST (JST)?\n\nUpdate Type: Replace Existing FAQ Answer\n\nCurrent Answer (To Be Replaced):\n\nThe fully diluted valuation (FDV) of JUST (JST) is $1,155,264,548. This is a statistical representation of the maximum market cap, assuming the maximum number of 9.9 Billion JST tokens are in circulation today. Depending on how the emission schedule of JST tokens are designed, it might take multiple years before FDV is realized.\n\nProposed Updated Answer:\n\nCoinGecko’s displayed fully diluted valuation for JST is calculated using its reported total supply. As of October 28, 2026, both total and circulating supply are approximately 8.018 billion JST, while the initial maximum supply is 9.9 billion. JST’s buyback-and-burn program removes repurchased tokens from circulation, and supply figures are updated as burn activity is reflected in the market data.\n\n",
   "categories": [
     "Decentralized Finance (DeFi)",
     "Tron Ecosystem"
   ],
   "genesisDate": null,
   "links": {
-    "website": "https://www.just.network/#/",
+    "website": "https://www.just.network",
     "github": null,
     "reddit": null,
     "explorer": "https://tronscan.org/#/token20/TCFLL5dx5ZJdKnWuesXxi1VPwjLVmWZZy9"
   },
   "market": {
-    "price": 0.137128,
-    "marketCap": 1099492625,
-    "marketCapRank": 57,
-    "volume24h": 39358353,
-    "high24h": 0.150197,
-    "low24h": 0.138443,
-    "priceChange24h": -9.20258,
-    "priceChange7d": -4.9281,
-    "priceChange30d": -0.3786,
-    "priceChange1y": 254.7008,
+    "price": 0.137087,
+    "marketCap": 1099444080,
+    "marketCapRank": 58,
+    "volume24h": 68091103,
+    "high24h": 0.139416,
+    "low24h": 0.132911,
+    "priceChange24h": -1.8963,
+    "priceChange7d": -7.8568,
+    "priceChange30d": -2.0858,
+    "priceChange1y": 243.8318,
     "ath": 0.193254,
-    "athChangePercentage": -29.04282,
+    "athChangePercentage": -29.06411,
     "athDate": "2021-04-04T20:34:23.000Z",
     "atl": 0.00476275,
     "atlDate": "2020-05-08T22:08:54.000Z",
-    "circulatingSupply": 8018019892.341737,
-    "totalSupply": 8018019892.341737,
+    "circulatingSupply": 8018019872.441736,
+    "totalSupply": 8018019872.441736,
     "maxSupply": 9900000000,
-    "fdv": 1099492625
+    "fdv": 1099444080
   },
   "community": {
     "twitterFollowers": null,
@@ -45,6 +45,6 @@
     "githubForks": null,
     "commits4Weeks": null
   },
-  "fetchedAt": "2026-11-10T22:35:11.008Z",
-  "lastMarketUpdate": "2026-12-05T00:12:50.000Z"
+  "fetchedAt": "2026-12-05T23:29:50.869Z",
+  "lastMarketUpdate": "2026-12-05T23:28:51.000Z"
 }

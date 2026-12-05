@@ -1,0 +1,51 @@
+{
+  "id": "coindepo",
+  "symbol": "coindepo",
+  "name": "COINDEPO",
+  "market": {
+    "price": 0.112828,
+    "marketCap": 30929768,
+    "marketCapRank": 488,
+    "volume24h": 1370962,
+    "high24h": 0.113381,
+    "low24h": 0.109693,
+    "priceChange24h": 5.41998,
+    "priceChange7d": -2.69912,
+    "priceChange30d": -3.64896,
+    "priceChange1y": 36.07105,
+    "ath": 0.669213,
+    "athChangePercentage": -83.14015,
+    "athDate": "2026-11-05T21:36:00.000Z",
+    "atl": 0.064137,
+    "atlDate": "2025-12-19T00:55:46.000Z",
+    "circulatingSupply": 274147970.1231438,
+    "totalSupply": 1000000000,
+    "maxSupply": 1000000000,
+    "fdv": 112821436
+  },
+  "lastMarketUpdate": "2026-12-05T23:28:51.000Z",
+  "imageUrl": "https://coin-images.coingecko.com/coins/images/69678/large/Coindepo_Logo_%281%29.png?1759246282",
+  "description": "CoinDepo is a decentralized finance platform that merges high-yield deposit accounts with instant crypto lending, giving users the chance to earn passive income while maintaining liquidity. By depositing cryptocurrencies or stablecoins, users can earn up to 24% APR with daily compounding and no strict lock-up requirements, making the product flexible compared to traditional staking. At the heart of the ecosystem is the COINDEPO token (CDP), which supports platform rewards, governance opportunities, and a unique charitable component, as 3% of the total supply is automatically allocated to social causes through its smart contract. This combination positions CoinDepo as both a profit-oriented and socially responsible project within the DeFi industry.",
+  "categories": [
+    "Decentralized Finance (DeFi)",
+    "Lending/Borrowing Protocols",
+    "Ethereum Ecosystem"
+  ],
+  "genesisDate": null,
+  "links": {
+    "website": "https://coindepo.com/token",
+    "github": null,
+    "reddit": null,
+    "explorer": "https://etherscan.io/token/0xb40725714Fe8C547C5b0C1472CBa3554eFa81718"
+  },
+  "community": {
+    "twitterFollowers": null,
+    "redditSubscribers": null
+  },
+  "developer": {
+    "githubStars": null,
+    "githubForks": null,
+    "commits4Weeks": null
+  },
+  "fetchedAt": "2026-12-05T23:29:19.346Z"
+}

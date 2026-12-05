@@ -1,0 +1,51 @@
+{
+  "id": "storx",
+  "symbol": "srx",
+  "name": "StorX",
+  "market": {
+    "price": 0.051426,
+    "marketCap": 31273786,
+    "marketCapRank": 483,
+    "volume24h": 591154,
+    "high24h": 0.05269,
+    "low24h": 0.04769389,
+    "priceChange24h": 2.60715,
+    "priceChange7d": 3.6105,
+    "priceChange30d": -2.5382,
+    "priceChange1y": -24.2151,
+    "ath": 4.69,
+    "athChangePercentage": -98.90338,
+    "athDate": "2021-09-19T15:12:26.000Z",
+    "atl": 0.00852373,
+    "atlDate": "2023-01-31T02:30:04.000Z",
+    "circulatingSupply": 608104043.806641,
+    "totalSupply": 608104043.806641,
+    "maxSupply": 1500000000,
+    "fdv": 31273786
+  },
+  "lastMarketUpdate": "2026-12-05T23:27:51.000Z",
+  "imageUrl": "https://coin-images.coingecko.com/coins/images/16922/large/StorX_Logo_white_300x300-01.png?1696516493",
+  "description": "StorX helps you securely encrypt, fragment and then distribute important data across multiple hosting nodes spread worldwide. StorX provides a democratic marketplace for hosting data, replacing the centralized intermediaries with a decentralized blockchain network. Exercise complete control and grant access over your data sets without any centralized intermediary.",
+  "categories": [
+    "Storage",
+    "XDC Ecosystem",
+    "DePIN"
+  ],
+  "genesisDate": null,
+  "links": {
+    "website": "https://storx.tech/",
+    "github": "https://github.com/StorXNetwork",
+    "reddit": null,
+    "explorer": "https://xdc.blocksscan.io/tokens/xdc5d5f074837f5d4618b3916ba74de1bf9662a3fed"
+  },
+  "community": {
+    "twitterFollowers": null,
+    "redditSubscribers": null
+  },
+  "developer": {
+    "githubStars": null,
+    "githubForks": null,
+    "commits4Weeks": null
+  },
+  "fetchedAt": "2026-12-05T23:29:13.055Z"
+}
