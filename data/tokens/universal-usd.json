@@ -1,0 +1,51 @@
+{
+  "id": "universal-usd",
+  "symbol": "usdu",
+  "name": "Universal USD",
+  "market": {
+    "price": 0.999424,
+    "marketCap": 30742202,
+    "marketCapRank": 496,
+    "volume24h": 1345.22,
+    "high24h": 1.001,
+    "low24h": 0.996398,
+    "priceChange24h": 0.23413,
+    "priceChange7d": -0.3753,
+    "priceChange30d": -0.4177,
+    "priceChange1y": 0,
+    "ath": 1.002,
+    "athChangePercentage": -0.25429,
+    "athDate": "2026-10-30T03:29:40.000Z",
+    "atl": 0.996313,
+    "atlDate": "2026-11-29T17:10:40.000Z",
+    "circulatingSupply": 30759928.73,
+    "totalSupply": 30759928.73,
+    "maxSupply": null,
+    "fdv": 30742202
+  },
+  "lastMarketUpdate": "2026-12-05T00:12:50.000Z",
+  "imageUrl": "https://coin-images.coingecko.com/coins/images/102173556/large/Watermark_200x200.png?1780160602",
+  "description": "Universal USD (USDU) is a fiat-referenced token pegged 1:1 to the US Dollar. It is issued by Universal Digital Intl Limited, a financial entity based in Abu Dhabi Global Market. USDU is designed to provide a compliant, institutional-grade USD-denominated settlement layer for digital assets and virtual asset derivatives within regulated financial frameworks.\n\nUSDU is aligned with the UAE’s broader ambition to become a leading global hub for digital assets, financial innovation, and regulated digital asset infrastructure. By operating within the ADGM/FSRA, and Central Bank of the UAE regulatory frameworks, USDU supports the development of onshore stablecoin settlement infrastructure for institutional virtual asset activity, treasury movement, and tokenized financial markets.\n\nKey features and mechanics\n\n1:1 asset backing: Each USDU token is backed 1:1 by liquid US dollar reserves. These assets are held in safeguarded accounts with regulated commercial banks, including Emirates NBD and Mashreq.\n\nRegulatory compliance: The issuing entity is regulated by the Financial Services Regulatory Authority in ADGM and registered with the Central Bank of the UAE as a Foreign Payment Token Issuer under the Payment Token Services Regulation.\n\nAuditing and transparency: USDU undergoes monthly independent reserve attestations conducted by an international accounting firm, alongside third-party smart contract audits.\n\nTarget audience and use cases: USDU is structured primarily for professional clients and institutional market participants. Its primary use cases include digital asset trading settlement, corporate treasury management, cross-venue liquidity movement, virtual asset infrastructure, and tokenized asset settlement.",
+  "categories": [
+    "Stablecoins",
+    "USD Stablecoin",
+    "Ethereum Ecosystem"
+  ],
+  "genesisDate": null,
+  "links": {
+    "website": "https://www.universal.ae/",
+    "github": "https://github.com/AquaNow/usdu-smart-contracts",
+    "reddit": null,
+    "explorer": "https://etherscan.io/token/0xe4ca6596D2C28014C6f89964F57838e0bE9f369B"
+  },
+  "community": {
+    "twitterFollowers": null,
+    "redditSubscribers": null
+  },
+  "developer": {
+    "githubStars": null,
+    "githubForks": null,
+    "commits4Weeks": null
+  },
+  "fetchedAt": "2026-12-05T00:13:37.474Z"
+}

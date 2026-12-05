@@ -1,0 +1,51 @@
+{
+  "id": "ustbl-tokenized-u-s-treasury-bill",
+  "symbol": "ustbl",
+  "name": "USTBL",
+  "market": {
+    "price": 1.072,
+    "marketCap": 32304481,
+    "marketCapRank": 479,
+    "volume24h": 740.99,
+    "high24h": 1.075,
+    "low24h": 1.071,
+    "priceChange24h": -0.07182,
+    "priceChange7d": -0.0859,
+    "priceChange30d": 0.1458,
+    "priceChange1y": 3.369,
+    "ath": 1.075,
+    "athChangePercentage": -0.23764,
+    "athDate": "2026-12-04T16:01:40.000Z",
+    "atl": 0.04220509,
+    "atlDate": "2025-12-03T17:30:33.000Z",
+    "circulatingSupply": 30125140.401756,
+    "totalSupply": 30125140.401756,
+    "maxSupply": null,
+    "fdv": 32304481
+  },
+  "lastMarketUpdate": "2026-12-05T00:12:50.000Z",
+  "imageUrl": "https://coin-images.coingecko.com/coins/images/70505/large/USTBL-.png?1762262680",
+  "description": "USTBL is a regulated digital asset that gives exposure to the yield of short-term U.S. Treasury Bills. \nDesigned to deliver stability and dollar-denominated returns directly on the blockchain, it combines the safety of Treasuries with the efficiency of digital finance. \n\nEach token is issued and settled on the Liquid Network, a Bitcoin-based layer designed for secure, confidential, and high-speed transactions. \nEach issuance is backed by real U.S. Treasury securities, securely held and verified monthly by Grant Thornton, one of the world’s leading independent audit firms.USTBL also holds an “A” rating from Particula, an international rating agency specializing in digital assets. \n\nThe yield is embedded within the token itself, accruing automatically over time — no staking or additional actions required. \nUSTBL offers a low-risk way to preserve value in dollars and can also serve as collateral within future regulated DeFi ecosystems. \n\nAs the first in a new line of regulated digital assets issued by NexBridge,",
+  "categories": [
+    "Tokenized Assets",
+    "Real World Assets (RWA)",
+    "Bitcoin Ecosystem"
+  ],
+  "genesisDate": null,
+  "links": {
+    "website": "https://www.nexbridge.io",
+    "github": null,
+    "reddit": null,
+    "explorer": "https://blockstream.info/liquid/asset/79b6b75e951a9c723e215cc0492f08ad6d7b95fcef1826265e8e9ea1e58cc69c"
+  },
+  "community": {
+    "twitterFollowers": null,
+    "redditSubscribers": null
+  },
+  "developer": {
+    "githubStars": null,
+    "githubForks": null,
+    "commits4Weeks": null
+  },
+  "fetchedAt": "2026-12-05T00:13:12.258Z"
+}
