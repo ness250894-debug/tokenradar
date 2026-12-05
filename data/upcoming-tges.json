@@ -7770,5 +7770,39 @@
     "lifecycleStatus": "candidate",
     "confidence": 26,
     "lastVerifiedAt": "2026-12-03T19:07:54.032Z"
+  },
+  {
+    "id": "evaa-protocol",
+    "name": "EVAA Protocol",
+    "symbol": "EVAA",
+    "category": "DeFi",
+    "expectedTge": "Watchlist",
+    "narrativeStrength": 65,
+    "confidence": 75,
+    "lifecycleStatus": "graduated",
+    "dataSource": "https://airdropalert.com/blogs/what-is-evaa/",
+    "signals": [
+      {
+        "type": "news",
+        "sourceType": "community",
+        "url": "https://airdropalert.com/blogs/what-is-evaa/",
+        "title": "What Is EVAA? The TON Lending Token Behind the 5x Pump",
+        "observedAt": "2026-03-30T00:00:00.000Z"
+      }
+    ],
+    "discoveredAt": "2026-12-05T00:16:11.485Z",
+    "status": "released",
+    "lastVerifiedAt": "2026-12-05T00:26:24.099Z",
+    "graduatedAt": "2026-12-05T00:26:24.099Z",
+    "coingeckoRank": 407,
+    "graduationEvidence": {
+      "coingeckoId": "evaa-protocol",
+      "coingeckoRank": 407,
+      "rank": 407,
+      "priceUsd": 6.96,
+      "volume24h": 1195606,
+      "matchedBy": "id",
+      "verifiedAt": "2026-12-05T00:26:24.099Z"
+    }
   }
 ]
