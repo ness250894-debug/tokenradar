@@ -2,30 +2,8 @@
   "id": "evaa-protocol",
   "symbol": "evaa",
   "name": "EVAA Protocol",
-  "market": {
-    "price": 6.96,
-    "marketCap": 46070959,
-    "marketCapRank": 407,
-    "volume24h": 1195606,
-    "high24h": 19.4,
-    "low24h": 4.12,
-    "priceChange24h": -57.05688,
-    "priceChange7d": 191.5898,
-    "priceChange30d": 368.1146,
-    "priceChange1y": 694.7961,
-    "ath": 20.26,
-    "athChangePercentage": -65.63331,
-    "athDate": "2026-12-02T12:09:50.000Z",
-    "atl": 0.281766,
-    "atlDate": "2026-06-05T06:27:15.000Z",
-    "circulatingSupply": 6617972,
-    "totalSupply": 50000000,
-    "maxSupply": 50000000,
-    "fdv": 348074597
-  },
-  "lastMarketUpdate": "2026-12-03T18:03:30.000Z",
   "imageUrl": "https://coin-images.coingecko.com/coins/images/69601/large/evaa.png?1759214696",
-  "description": "",
+  "description": "A cryptocurrency token known as EVAA Protocol (EVAA). It is tracked on CoinGecko with the ID \"evaa-protocol\".",
   "categories": [
     "Decentralized Finance (DeFi)",
     "BNB Chain Ecosystem",
@@ -41,6 +19,27 @@
     "reddit": null,
     "explorer": "https://tonscan.org/address/EQBKMfjX_a_dsOLm-juxyVZytFP7_KKnzGv6J01kGc72gVBp"
   },
+  "market": {
+    "price": 0.442304,
+    "marketCap": 2935542,
+    "marketCapRank": 1730,
+    "volume24h": 73320820,
+    "high24h": 1.85,
+    "low24h": 0.419516,
+    "priceChange24h": -70.78214,
+    "priceChange7d": -78.77817,
+    "priceChange30d": -69.66549,
+    "priceChange1y": -54.96478,
+    "ath": 20.26,
+    "athChangePercentage": -97.81649,
+    "athDate": "2026-12-02T12:09:50.000Z",
+    "atl": 0.281766,
+    "atlDate": "2026-06-05T06:27:15.000Z",
+    "circulatingSupply": 6617972,
+    "totalSupply": 50000000,
+    "maxSupply": 50000000,
+    "fdv": 22178562
+  },
   "community": {
     "twitterFollowers": null,
     "redditSubscribers": null
@@ -50,5 +49,6 @@
     "githubForks": null,
     "commits4Weeks": null
   },
-  "fetchedAt": "2026-11-20T23:23:21.736Z"
+  "lastMarketUpdate": "2026-12-05T15:23:59.000Z",
+  "fetchedAt": "2026-12-05T15:24:31.859Z"
 }
