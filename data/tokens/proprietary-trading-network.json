@@ -3,31 +3,32 @@
   "symbol": "vanta",
   "name": "Vanta Network",
   "market": {
-    "price": 5.38,
-    "marketCap": 31219072,
-    "marketCapRank": 485,
-    "volume24h": 135545,
-    "high24h": 5.5,
-    "low24h": 5.08,
-    "priceChange24h": 0.63959,
-    "priceChange7d": -22.5245,
-    "priceChange30d": -25.8803,
-    "priceChange1y": -44.8091,
+    "price": 5.81,
+    "marketCap": 33803111,
+    "marketCapRank": 480,
+    "volume24h": 60003,
+    "high24h": 5.97,
+    "low24h": 5.38,
+    "priceChange24h": 8.56824,
+    "priceChange7d": -17.41855,
+    "priceChange30d": -22.5936,
+    "priceChange1y": -42.53931,
     "ath": 25.24,
-    "athChangePercentage": -78.69982,
+    "athChangePercentage": -76.9599,
     "athDate": "2025-06-10T04:01:45.000Z",
     "atl": 0.078862,
     "atlDate": "2026-01-18T01:05:00.000Z",
-    "circulatingSupply": 5807760.503401403,
-    "totalSupply": 5807760.503401403,
+    "circulatingSupply": 5813729.372591419,
+    "totalSupply": 5813729.372591419,
     "maxSupply": 21000000,
-    "fdv": 31219072
+    "fdv": 33803111
   },
-  "lastMarketUpdate": "2026-12-05T23:27:51.000Z",
+  "lastMarketUpdate": "2026-12-06T23:40:46.000Z",
   "imageUrl": "https://coin-images.coingecko.com/coins/images/66345/large/VantaPFP.png?1782772662",
   "description": "Vanta Network is a decentralized ecosystem built to democratize access to advanced financial trading strategies through the integration of artificial intelligence and blockchain technology.\n\nThe network functions as a specialized subnet on the Bittensor platform, specifically identified as Subnet 8.\nIt incentivizes quantitative and machine learning models to provide high-performing trading signals across multiple asset classes including forex, equities, and cryptocurrencies.\n\nParticipants are evaluated and rewarded based on a competitive, risk-adjusted scoring system that prioritizes consistent returns and capital preservation.",
   "categories": [
     "Artificial Intelligence (AI)",
+    "Base Ecosystem",
     "Bittensor Ecosystem",
     "Bittensor Subnets"
   ],
@@ -47,5 +48,5 @@
     "githubForks": null,
     "commits4Weeks": null
   },
-  "fetchedAt": "2026-11-12T22:54:35.729Z"
+  "fetchedAt": "2026-12-06T23:41:50.330Z"
 }
