@@ -6,6 +6,7 @@
   "description": "Licensed to deploy digital assets as insurance collateral, OnRe provides a new class of investors with direct access consistent real-world returns. Through structured products designed to generate yield in both rising and falling markets, OnRe offers a return profile not achievable in traditional finance. With an emphasis on transparency, scalability, and capital efficiency, OnRe is redefining how capital supports reinsurance, creating access to an industry that has historically remained out of reach.\n\nThe first product, ONyc, is a multi-collateral, yield-bearing asset backed by stablecoins and used to underwrite real world private placements and accrue yield from reinsurance premiums. ONyc targets a base yield exceeding 16%, driven by reinsurance performance that remains uncorrelated across market cycles. Alongside this base return, the collateral assets themselves contribute additional yield, resulting in a compound, multi-source return designed to deliver steady performance and capture upside as markets evolve.\n\nCurrently collateralized in sUSDe, ONyc combines uncorrelated real-world yield with crypto-native yield opportunities. Through this approach, OnRe aims to connect digital asset allocators to the $750 billion reinsurance market.",
   "categories": [
     "Solana Ecosystem",
+    "Ethereum Ecosystem",
     "Real World Assets (RWA)",
     "Yield-Bearing Stablecoin"
   ],
@@ -18,24 +19,24 @@
   },
   "market": {
     "price": 1.17,
-    "marketCap": 250330620,
-    "marketCapRank": 124,
-    "volume24h": 24316839,
+    "marketCap": 249382347,
+    "marketCapRank": 126,
+    "volume24h": 1787646,
     "high24h": 1.17,
     "low24h": 1.17,
-    "priceChange24h": -0.0519,
-    "priceChange7d": 0.0847,
-    "priceChange30d": 0.7842,
-    "priceChange1y": 11.091,
+    "priceChange24h": 0.04228,
+    "priceChange7d": 0.09359,
+    "priceChange30d": 0.86687,
+    "priceChange1y": 11.21296,
     "ath": 1.17,
-    "athChangePercentage": -0.13731,
-    "athDate": "2026-12-04T17:15:00.000Z",
+    "athChangePercentage": -0.25202,
+    "athDate": "2026-12-06T11:28:30.000Z",
     "atl": 1.005,
     "atlDate": "2025-07-24T06:15:46.000Z",
-    "circulatingSupply": 213991752.89166138,
-    "totalSupply": 239019687.8108581,
+    "circulatingSupply": 213074700.34448507,
+    "totalSupply": 238602635.2636818,
     "maxSupply": null,
-    "fdv": 279608657
+    "fdv": 279260209
   },
   "community": {
     "twitterFollowers": null,
@@ -46,6 +47,6 @@
     "githubForks": null,
     "commits4Weeks": null
   },
-  "fetchedAt": "2026-11-12T22:54:23.137Z",
-  "lastMarketUpdate": "2026-12-05T23:28:51.000Z"
+  "fetchedAt": "2026-12-06T23:41:37.725Z",
+  "lastMarketUpdate": "2026-12-06T23:40:46.000Z"
 }
