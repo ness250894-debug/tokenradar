@@ -3,33 +3,40 @@
   "tokenName": "CASH",
   "articles": [
     {
+      "title": "Ethereum Foundation warns Tornado Cash users to withdraw funds, but $400 million remains",
+      "link": "https://www.coindesk.com/tech/2026/12/08/ethereum-foundation-warns-tornado-cash-users-to-withdraw-funds-but-usd400-million-remains",
+      "pubDate": "Tue, 08 Dec 2026 04:02:52 +0000",
+      "source": "CoinDesk",
+      "snippet": "Ethereum researchers say the math protecting Tornado Cash may no longer be secure, even against ordinary computers. Users withdrew about $48 million after the warning, but roughly $422 million remained in the privacy tool."
+    },
+    {
+      "title": "Coinbase to move European cash accounts to Luxembourg, uniting fiat and crypto arms",
+      "link": "https://www.coindesk.com/business/2026/12/07/coinbase-to-move-european-cash-accounts-to-luxembourg-uniting-fiat-and-crypto-arms",
+      "pubDate": "Mon, 07 Dec 2026 12:43:01 +0000",
+      "source": "CoinDesk",
+      "snippet": "The shift follows a 3.25 million euro fine by Irish regulators over customer fund safeguarding failures in 2024."
+    },
+    {
+      "title": "Tornado Cash bleeds $44M after Ethereum’s cryptography warning",
+      "link": "https://cointelegraph.com/news/tornado-cash-bleeds-44m-after-ethereums-cryptography-warning?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "pubDate": "Tue, 08 Dec 2026 00:57:41 +0000",
+      "source": "CoinTelegraph",
+      "snippet": "Chainalysis said the crypto mixer is experiencing its largest and most sustained outflows since it was sanctioned by the US Treasury in 2022."
+    },
+    {
+      "title": "Cryptography behind Tornado Cash can ‘no longer be trusted,’ EF says",
+      "link": "https://cointelegraph.com/news/cryptography-behind-tornado-cash-can-no-longer-be-trusted-ef-says?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "pubDate": "Sun, 06 Dec 2026 23:49:31 +0000",
+      "source": "CoinTelegraph",
+      "snippet": "Cryptographers have however questioned the assumptions behind the Ethereum Foundation’s latest security warning."
+    },
+    {
       "title": "Tornado Cash Users Told to &#39;Calmly&#39; Withdraw Funds as Ethereum Foundation Flags BN254 Flaw",
       "link": "https://decrypt.co/384656/tornado-cash-users-told-to-calmly-withdraw-as-ethereum-foundation-flags-bn254-flaw",
       "pubDate": "Sun, 06 Dec 2026 15:18:20 +0000",
       "source": "Decrypt",
       "snippet": "The Ethereum Foundation says a curve used by Tornado Cash and other privacy tools is insecure, even against non-quantum attackers."
-    },
-    {
-      "title": "From Bitcoin to Zcash: How Crypto Projects Are Moving to Go Quantum-Safe",
-      "link": "https://decrypt.co/384554/from-bitcoin-to-zcash-how-crypto-projects-are-moving-to-go-quantum-safe",
-      "pubDate": "Sat, 05 Dec 2026 14:01:04 +0000",
-      "source": "Decrypt",
-      "snippet": "Developers are fast-tracking post-quantum upgrades after this week&#39;s warnings—but some smaller networks already offer protection."
-    },
-    {
-      "title": "Zcash Pumps as Bitcoin Crashes, With a Quantum-Safe Upgrade Due in Weeks",
-      "link": "https://decrypt.co/384534/zcash-pumps-bitcoin-crashes-quantum-safe-upgrade",
-      "pubDate": "Thu, 03 Dec 2026 20:36:28 +0000",
-      "source": "Decrypt",
-      "snippet": "Zakura’s proposed “Bonsai” signature scheme, which developers reached broad consensus to deploy in December, sent ZEC up 17% even as Bitcoin plunged to a multi-year low on the same quantum fears."
-    },
-    {
-      "title": "&#39;You Did This to Yourself&#39;: Four Brits Charged Over LA-Area Crypto Kidnapping",
-      "link": "https://decrypt.co/384452/you-did-this-to-yourself-four-brits-charged-over-la-area-crypto-kidnapping",
-      "pubDate": "Thu, 03 Dec 2026 09:20:35 +0000",
-      "source": "Decrypt",
-      "snippet": "Prosecutors say the men pistol-whipped and tased a cash-for-crypto dealer, then raided his home. One is a fugitive believed to be in the UK."
     }
   ],
-  "fetchedAt": "2026-12-06T23:52:29.628Z"
+  "fetchedAt": "2026-12-08T06:01:50.027Z"
 }
