@@ -3,32 +3,32 @@
   "tokenName": "Pi Network",
   "articles": [
     {
-      "title": "Bitcoin rebounds as OpenAI, Anthropic downplay encryption threat",
-      "link": "https://www.coindesk.com/markets/2026/12/05/bitcoin-rebounds-to-usd44-600-as-openai-anthropic-downplay-encryption-threat",
-      "pubDate": "Sat, 05 Dec 2026 17:56:00 +0000",
+      "title": "Google, OpenAI and Anthropic reportedly froze AI encryption research at the NSA's request",
+      "link": "https://www.coindesk.com/tech/2026/12/07/google-openai-and-anthropic-reportedly-froze-ai-encryption-research-at-the-nsa-s-request",
+      "pubDate": "Mon, 07 Dec 2026 04:54:08 +0000",
       "source": "CoinDesk",
-      "snippet": "OpenAI researcher Dan Roberts and Chief Research Officer Mark Chen confirmed that underlying mathematical weaknesses in internet encryption are not new."
+      "snippet": "The voluntary pauses come as the agency weighs sweeping restrictions on AI code-breaking research, according to Reuters."
     },
     {
-      "title": "Bitcoin falls below $42,000, leaving leveraged traders and bitcoin-backed borrowers exposed",
-      "link": "https://www.coindesk.com/business/2026/12/04/bitcoin-falls-below-usd42-000-leaving-leveraged-traders-and-bitcoin-backed-borrowers-exposed",
-      "pubDate": "Sat, 05 Dec 2026 02:11:09 +0000",
-      "source": "CoinDesk",
-      "snippet": "The Fear & Greed index hit an 8 — extreme fear — as vague cryptography scares and dropping tech stocks pulled down crypto prices."
+      "title": "Bitcoin devs pitch high-level design for upgrading Bitcoin’s cryptography",
+      "link": "https://cointelegraph.com/news/bitcoin-devs-pitch-high-level-design-for-upgrading-bitcoins-cryptography?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "pubDate": "Tue, 08 Dec 2026 04:57:35 +0000",
+      "source": "CoinTelegraph",
+      "snippet": "The proposal would introduce two new signature schemes and introduce a “tripwire” that disables one of them should its related elliptic curve also be broken."
     },
     {
-      "title": "Custody firm Anchorage says it was never Trump Media's bitcoin custodian, despite SEC filings",
-      "link": "https://www.coindesk.com/markets/2026/12/04/custody-firm-anchorage-says-it-was-never-trump-media-s-bitcoin-custodian-despite-sec-filings",
-      "pubDate": "Fri, 04 Dec 2026 23:59:34 +0000",
-      "source": "CoinDesk",
-      "snippet": "Trump Media twice announced that Anchorage would safeguard its bitcoin. The crypto bank says it never provided custody services to the company."
+      "title": "Strategy buys 500 Bitcoin despite $24B in unrealized losses",
+      "link": "https://cointelegraph.com/news/strategy-buy-500-bitcoin-unrealized-losses?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "pubDate": "Mon, 07 Dec 2026 13:29:45 +0000",
+      "source": "CoinTelegraph",
+      "snippet": "Strategy’s Bitcoin holdings rose to 853,000 BTC, while most of the $319.7 million it raised from common stock sales went toward preferred share buybacks."
     },
     {
-      "title": "Ethereum puts quantum security first, shelves centerpiece of its 2027 upgrade",
-      "link": "https://www.coindesk.com/tech/2026/12/04/ethereum-puts-quantum-security-first-shelves-centerpiece-of-its-2027-upgrade",
-      "pubDate": "Fri, 04 Dec 2026 15:10:31 +0000",
-      "source": "CoinDesk",
-      "snippet": "Ethereum developers have agreed to remove a major anti-censorship feature from the planned Hegotá upgrade as concerns over AI-assisted cryptography attacks accelerate work on quantum-resistant signatures. The network is now targeting a smaller upgrade as early as March."
+      "title": "NSA mulls restrictions on AI-powered cryptography research: Reuters",
+      "link": "https://cointelegraph.com/news/nsa-mulls-restrictions-on-ai-powered-cryptography-research-reuters?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "pubDate": "Mon, 07 Dec 2026 00:57:00 +0000",
+      "source": "CoinTelegraph",
+      "snippet": "Google, OpenAI and Anthropic have reportedly already paused certain cryptography research at the request of the US National Security Agency."
     },
     {
       "title": "OpenAI, Anthropic say cryptography has weaknesses but faces no immediate threat",
@@ -38,5 +38,5 @@
       "snippet": "The AI companies said mathematical weaknesses have always existed and backed faster transition to post-quantum cryptography."
     }
   ],
-  "fetchedAt": "2026-12-06T23:52:29.614Z"
+  "fetchedAt": "2026-12-08T06:01:50.012Z"
 }

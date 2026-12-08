@@ -7,7 +7,8 @@
   "categories": [
     "Ethereum Ecosystem",
     "Yield-Bearing Tokens",
-    "Midas Liquid Yield Tokens"
+    "Midas Liquid Yield Tokens",
+    "Robinhood Ecosystem"
   ],
   "genesisDate": null,
   "links": {
@@ -18,24 +19,24 @@
   },
   "market": {
     "price": 1.14,
-    "marketCap": 66586820,
-    "marketCapRank": 302,
+    "marketCap": 66415890,
+    "marketCapRank": 303,
     "volume24h": 0,
     "high24h": 1.14,
     "low24h": 1.14,
-    "priceChange24h": 0.00913,
-    "priceChange7d": 0.1458,
-    "priceChange30d": 0.5764,
-    "priceChange1y": 9.7625,
+    "priceChange24h": 0.05602,
+    "priceChange7d": 0.16818,
+    "priceChange30d": 0.64061,
+    "priceChange1y": 9.82327,
     "ath": 1.14,
-    "athChangePercentage": -0.08639,
+    "athChangePercentage": -0.02699,
     "athDate": "2026-12-05T13:00:10.000Z",
     "atl": 1.008,
     "atlDate": "2025-07-21T03:10:08.000Z",
-    "circulatingSupply": 58354354.138916925,
-    "totalSupply": 58354354.138916925,
+    "circulatingSupply": 58169972.1939326,
+    "totalSupply": 58169972.1939326,
     "maxSupply": null,
-    "fdv": 66586820
+    "fdv": 66415890
   },
   "community": {
     "twitterFollowers": null,
@@ -46,6 +47,6 @@
     "githubForks": null,
     "commits4Weeks": null
   },
-  "fetchedAt": "2026-11-13T22:56:07.553Z",
-  "lastMarketUpdate": "2026-12-06T23:38:54.000Z"
+  "fetchedAt": "2026-12-08T05:50:26.219Z",
+  "lastMarketUpdate": "2026-12-08T05:48:42.000Z"
 }
