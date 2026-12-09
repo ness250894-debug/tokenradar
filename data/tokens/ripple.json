@@ -25,25 +25,25 @@
     "explorer": "https://blockchair.com/ripple"
   },
   "market": {
-    "price": 0.792654,
-    "marketCap": 50338071388,
+    "price": 0.785647,
+    "marketCap": 50082353140,
     "marketCapRank": 6,
-    "volume24h": 1983169935,
-    "high24h": 0.815605,
-    "low24h": 0.773335,
-    "priceChange24h": 1.57296,
-    "priceChange7d": -17.0859,
-    "priceChange30d": -31.7061,
-    "priceChange1y": -61.7432,
+    "volume24h": 1231031485,
+    "high24h": 0.805512,
+    "low24h": 0.782822,
+    "priceChange24h": -0.01035,
+    "priceChange7d": -16.4889,
+    "priceChange30d": -29.1595,
+    "priceChange1y": -61.77,
     "ath": 3.65,
-    "athChangePercentage": -78.26187,
+    "athChangePercentage": -78.45404,
     "athDate": "2025-07-17T19:40:53.000Z",
     "atl": 0.00268621,
     "atlDate": "2014-05-21T16:00:00.000Z",
-    "circulatingSupply": 63516606953,
-    "totalSupply": 99985583260,
+    "circulatingSupply": 63746614746,
+    "totalSupply": 99985531706,
     "maxSupply": 100000000000,
-    "fdv": 79240401360
+    "fdv": 78553358915
   },
   "community": {
     "twitterFollowers": null,
@@ -55,5 +55,5 @@
     "commits4Weeks": null
   },
   "fetchedAt": "2026-11-15T22:08:59.394Z",
-  "lastMarketUpdate": "2026-12-08T05:46:57.000Z"
+  "lastMarketUpdate": "2026-12-09T02:54:57.000Z"
 }
