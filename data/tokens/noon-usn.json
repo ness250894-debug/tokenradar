@@ -3,27 +3,27 @@
   "symbol": "usn",
   "name": "Noon USN",
   "market": {
-    "price": 0.999026,
-    "marketCap": 37788452,
-    "marketCapRank": 443,
-    "volume24h": 35.43,
-    "high24h": 1.001,
-    "low24h": 0.991281,
-    "priceChange24h": -0.00832,
-    "priceChange7d": -0.0135,
-    "priceChange30d": 0.0418,
-    "priceChange1y": -0.1721,
+    "price": 0.999067,
+    "marketCap": 37728396,
+    "marketCapRank": 441,
+    "volume24h": 20.02,
+    "high24h": 0.999387,
+    "low24h": 0.998762,
+    "priceChange24h": 0.00435,
+    "priceChange7d": 0.03824,
+    "priceChange30d": -0.03821,
+    "priceChange1y": -0.13926,
     "ath": 1.12,
-    "athChangePercentage": -11.14552,
+    "athChangePercentage": -11.14182,
     "athDate": "2026-08-26T16:51:10.000Z",
     "atl": 0.832387,
     "atlDate": "2026-06-17T15:36:50.000Z",
-    "circulatingSupply": 37825343.34941915,
-    "totalSupply": 37825343.34941915,
+    "circulatingSupply": 37763607.71189045,
+    "totalSupply": 37763607.71189045,
     "maxSupply": null,
-    "fdv": 37788452
+    "fdv": 37728396
   },
-  "lastMarketUpdate": "2026-12-08T05:47:56.000Z",
+  "lastMarketUpdate": "2026-12-09T02:55:49.000Z",
   "imageUrl": "https://coin-images.coingecko.com/coins/images/53948/large/Copy_of_USN.png?1748952392",
   "description": "Noon Capital is building a yield-bearing stablecoin called USN, designed to maintain a 1:1 peg with the US Dollar while offering competitive yields. The project aims to provide a stable, interest-bearing asset for users seeking a secure store of value with returns that can potentially outpace inflation. USN generates revenue through a sophisticated basis yield strategy, combining different strategies to ensure consistent returns across various market conditions.\n",
   "categories": [
@@ -48,5 +48,5 @@
     "githubForks": null,
     "commits4Weeks": null
   },
-  "fetchedAt": "2026-11-14T21:41:43.415Z"
+  "fetchedAt": "2026-12-09T02:56:55.180Z"
 }

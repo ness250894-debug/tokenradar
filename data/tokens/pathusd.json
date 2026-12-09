@@ -3,27 +3,27 @@
   "symbol": "pathusd",
   "name": "pathUSD",
   "market": {
-    "price": 0.994416,
-    "marketCap": 36514444,
-    "marketCapRank": 454,
-    "volume24h": 9.65,
-    "high24h": 1.013,
-    "low24h": 0.970382,
-    "priceChange24h": 0.17207,
-    "priceChange7d": 0.0277,
-    "priceChange30d": -0.0501,
+    "price": 1.007,
+    "marketCap": 36956347,
+    "marketCapRank": 451,
+    "volume24h": 1012.82,
+    "high24h": 1.011,
+    "low24h": 0.988029,
+    "priceChange24h": 0.65074,
+    "priceChange7d": 0.14552,
+    "priceChange30d": 0.99939,
     "priceChange1y": 0,
     "ath": 1.11,
-    "athChangePercentage": -10.08452,
+    "athChangePercentage": -8.98968,
     "athDate": "2026-10-24T08:37:40.000Z",
     "atl": 0.824386,
     "atlDate": "2026-08-22T05:11:30.000Z",
     "circulatingSupply": 36716795.095041,
     "totalSupply": 36716795.095041,
     "maxSupply": null,
-    "fdv": 36514444
+    "fdv": 36956347
   },
-  "lastMarketUpdate": "2026-12-08T05:47:56.000Z",
+  "lastMarketUpdate": "2026-12-09T02:55:49.000Z",
   "imageUrl": "https://coin-images.coingecko.com/coins/images/102172558/large/pathusd.png?1773892466",
   "description": "",
   "categories": [
@@ -47,5 +47,5 @@
     "githubForks": null,
     "commits4Weeks": null
   },
-  "fetchedAt": "2026-11-14T21:41:55.977Z"
+  "fetchedAt": "2026-12-09T02:57:07.727Z"
 }
