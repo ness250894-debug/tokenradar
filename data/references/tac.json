@@ -3,40 +3,33 @@
   "tokenName": "TAC",
   "articles": [
     {
-      "title": "BlackRock, Fidelity back plan to shield Bitcoin from quantum attacks",
-      "link": "https://cointelegraph.com/news/blackrock-fidelity-back-plan-bitcoin-quantum-attack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "pubDate": "Mon, 07 Dec 2026 19:56:18 +0000",
+      "title": "Google researchers model 21-second quantum-computer attack on Bitcoin keys. But the machines don't exist",
+      "link": "https://www.coindesk.com/tech/2026/12/09/google-researchers-model-21-second-quantum-computer-attack-on-bitcoin-keys-but-the-machines-don-t-exist",
+      "pubDate": "Wed, 09 Dec 2026 13:13:39 +0000",
+      "source": "CoinDesk",
+      "snippet": "The necessary hardware does not exist today and the attack has not been demonstrated on a live Bitcoin key."
+    },
+    {
+      "title": "Ethereum Foundation enters 'war mode' to protect network against quantum and AI attacks",
+      "link": "https://www.coindesk.com/tech/2026/12/09/ethereum-foundation-enters-war-mode-to-protect-network-against-quantum-and-ai-attacks",
+      "pubDate": "Wed, 09 Dec 2026 07:22:00 +0000",
+      "source": "CoinDesk",
+      "snippet": "The foundation has made cryptographic security the top priority for all its staff and is exploring ways to protect both wallets and validators by March 2027."
+    },
+    {
+      "title": "Anthropic’s elliptic curve attack could cost ‘hundreds of millions to billions’",
+      "link": "https://cointelegraph.com/news/anthropics-elliptic-curve-attack-could-cost-hundreds-of-millions-to-billions?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "pubDate": "Thu, 10 Dec 2026 01:03:24 +0000",
       "source": "CoinTelegraph",
-      "snippet": "Nine Bitcoin Security Consortium members have pledged resources to help implement post-quantum signatures on the Bitcoin network."
+      "snippet": "Cryptographer Nadim Kobeissi said the estimated cost would put such an attack beyond the reach of ordinary attackers but within the reach of nation-states."
     },
     {
-      "title": "Nestlé Probes Breach as Hackers Demand $80 Million in Bitcoin or Monero",
-      "link": "https://decrypt.co/384761/nestle-probes-breach-hackers-demand-80-million-bitcoin-monero",
-      "pubDate": "Mon, 07 Dec 2026 19:33:43 +0000",
-      "source": "Decrypt",
-      "snippet": "Hackers threatened to leak the food giant&#39;s internal data unless it pays $80 million in Bitcoin or Monero, in an attack attributed to the same group blamed for last month&#39;s Holcim hack."
-    },
-    {
-      "title": "This a16z-Backed Project Says It Can Shield Bitcoin From Quantum Attacks Today—With a Laptop",
-      "link": "https://decrypt.co/384650/a16z-espresso-shield-bitcoin-quantum-attacks",
-      "pubDate": "Sun, 06 Dec 2026 16:01:03 +0000",
-      "source": "Decrypt",
-      "snippet": "Espresso Systems unveiled an experimental method that it says lets Bitcoin holders lock coins against future quantum attacks without a network upgrade."
-    },
-    {
-      "title": "Tornado Cash Users Told to &#39;Calmly&#39; Withdraw Funds as Ethereum Foundation Flags BN254 Flaw",
-      "link": "https://decrypt.co/384656/tornado-cash-users-told-to-calmly-withdraw-as-ethereum-foundation-flags-bn254-flaw",
-      "pubDate": "Sun, 06 Dec 2026 15:18:20 +0000",
-      "source": "Decrypt",
-      "snippet": "The Ethereum Foundation says a curve used by Tornado Cash and other privacy tools is insecure, even against non-quantum attackers."
-    },
-    {
-      "title": "If an AI Helps Hack Your Company, Who Pays? Big Companies Don’t Really Know",
-      "link": "https://decrypt.co/384639/if-ai-helps-hack-your-company-who-pays-big-companies",
-      "pubDate": "Sat, 05 Dec 2026 16:01:02 +0000",
-      "source": "Decrypt",
-      "snippet": "As AI makes cyberattacks cheaper and faster, businesses are questioning whether the companies developing these powerful models should also bear some financial responsibility for the damage they help cause."
+      "title": "Google researchers’ Bitcoin quantum attack scenario needs up to 37 machines",
+      "link": "https://cointelegraph.com/news/google-researchers-bitcoin-attack-needs-up-to-37-hypothetical-machines?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "pubDate": "Wed, 09 Dec 2026 14:16:46 +0000",
+      "source": "CoinTelegraph",
+      "snippet": "The proposed method could recover Bitcoin private keys in 21 seconds using a fleet of quantum computers with capabilities beyond existing hardware."
     }
   ],
-  "fetchedAt": "2026-12-09T03:09:05.360Z"
+  "fetchedAt": "2026-12-10T07:21:36.796Z"
 }

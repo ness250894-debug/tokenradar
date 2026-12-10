@@ -12,7 +12,6 @@
     "Automated Market Maker (AMM)",
     "Solana Ecosystem",
     "Launchpad",
-    "Meme",
     "CoinList Launchpad"
   ],
   "genesisDate": null,
@@ -23,25 +22,25 @@
     "explorer": "https://solscan.io/token/pumpCmXqMfrsAkQ5r49WcJnRayYRqmXz6ae8H7H9Dfn"
   },
   "market": {
-    "price": 0.00234152,
-    "marketCap": 820042131,
-    "marketCapRank": 71,
-    "volume24h": 64343215,
-    "high24h": 0.00249248,
-    "low24h": 0.00232132,
-    "priceChange24h": 0.58115,
-    "priceChange7d": -18.0943,
-    "priceChange30d": -34.3407,
-    "priceChange1y": -22.1061,
+    "price": 0.0025195,
+    "marketCap": 881802968,
+    "marketCapRank": 69,
+    "volume24h": 71648862,
+    "high24h": 0.0025641,
+    "low24h": 0.00235545,
+    "priceChange24h": 7.12901,
+    "priceChange7d": -6.7078,
+    "priceChange30d": -29.8669,
+    "priceChange1y": -17.4511,
     "ath": 0.00881908,
-    "athChangePercentage": -73.44937,
+    "athChangePercentage": -71.43128,
     "athDate": "2025-09-14T08:42:40.000Z",
     "atl": 0.00115473,
     "atlDate": "2026-06-25T17:04:20.000Z",
-    "circulatingSupply": 350217438187.14905,
-    "totalSupply": 818056041548.7976,
+    "circulatingSupply": 349991278141.0945,
+    "totalSupply": 817850803059.8064,
     "maxSupply": 1000000000000,
-    "fdv": 1915496906
+    "fdv": 2060574966
   },
   "community": {
     "twitterFollowers": null,
@@ -52,6 +51,6 @@
     "githubForks": null,
     "commits4Weeks": null
   },
-  "fetchedAt": "2026-11-14T21:43:55.674Z",
-  "lastMarketUpdate": "2026-12-09T02:54:57.000Z"
+  "fetchedAt": "2026-12-10T07:08:57.716Z",
+  "lastMarketUpdate": "2026-12-10T07:06:50.000Z"
 }
