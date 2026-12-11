@@ -8,9 +8,14 @@
     "Stablecoins",
     "USD Stablecoin",
     "Ethereum Ecosystem",
+    "Optimism Ecosystem",
+    "Base Ecosystem",
     "XRP Ledger Ecosystem",
     "Fiat-backed Stablecoin",
-    "Made in USA"
+    "Ink Ecosystem",
+    "Made in USA",
+    "Unichain Ecosystem",
+    "Robinhood Ecosystem"
   ],
   "genesisDate": null,
   "links": {
@@ -20,25 +25,25 @@
     "explorer": "https://xrpscan.com/token/524C555344000000000000000000000000000000.rMxCKbEDwqr76QuheSUMdEGf4B9xJ8m5De"
   },
   "market": {
-    "price": 1,
-    "marketCap": 3038474349,
+    "price": 0.999881,
+    "marketCap": 2981899583,
     "marketCapRank": 25,
-    "volume24h": 651484056,
+    "volume24h": 427653283,
     "high24h": 1,
-    "low24h": 0.999831,
-    "priceChange24h": 0.0089,
-    "priceChange7d": 0.0125,
-    "priceChange30d": -0.0063,
-    "priceChange1y": 0.0341,
+    "low24h": 0.99966,
+    "priceChange24h": -0.01513,
+    "priceChange7d": -0.01024,
+    "priceChange30d": -0.01562,
+    "priceChange1y": 0.00745,
     "ath": 1.073,
-    "athChangePercentage": -6.78166,
+    "athChangePercentage": -6.79865,
     "athDate": "2024-12-26T02:45:52.000Z",
     "atl": 0.962292,
     "atlDate": "2024-12-17T20:40:40.000Z",
-    "circulatingSupply": 3038282887.770588,
-    "totalSupply": 3038282887.770588,
+    "circulatingSupply": 2982232990.8406544,
+    "totalSupply": 2982232990.8406544,
     "maxSupply": null,
-    "fdv": 3038474349
+    "fdv": 2981899583
   },
   "community": {
     "twitterFollowers": null,
@@ -49,6 +54,6 @@
     "githubForks": null,
     "commits4Weeks": null
   },
-  "fetchedAt": "2026-11-15T22:09:05.750Z",
-  "lastMarketUpdate": "2026-12-10T07:06:50.000Z"
+  "fetchedAt": "2026-12-11T08:41:14.224Z",
+  "lastMarketUpdate": "2026-12-11T08:40:55.000Z"
 }

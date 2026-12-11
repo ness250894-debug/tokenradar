@@ -3,18 +3,25 @@
   "tokenName": "TAC",
   "articles": [
     {
-      "title": "Google researchers model 21-second quantum-computer attack on Bitcoin keys. But the machines don't exist",
-      "link": "https://www.coindesk.com/tech/2026/12/09/google-researchers-model-21-second-quantum-computer-attack-on-bitcoin-keys-but-the-machines-don-t-exist",
-      "pubDate": "Wed, 09 Dec 2026 13:13:39 +0000",
+      "title": "No one is immune: New Zealand central bank pulls website offline, citing vulnerabilities",
+      "link": "https://www.coindesk.com/tech/2026/12/11/no-one-is-immune-new-zealand-central-bank-pulls-website-offline-citing-vulnerabilities",
+      "pubDate": "Fri, 11 Dec 2026 06:42:11 +0000",
       "source": "CoinDesk",
-      "snippet": "The necessary hardware does not exist today and the attack has not been demonstrated on a live Bitcoin key."
+      "snippet": "New Zealand's central bank took its website offline Friday amid a wave of cyberattacks across the Tasman Sea."
     },
     {
-      "title": "Ethereum Foundation enters 'war mode' to protect network against quantum and AI attacks",
-      "link": "https://www.coindesk.com/tech/2026/12/09/ethereum-foundation-enters-war-mode-to-protect-network-against-quantum-and-ai-attacks",
-      "pubDate": "Wed, 09 Dec 2026 07:22:00 +0000",
+      "title": "Bitcoin users warned to move funds from older Ledger wallets after reports of stolen coins",
+      "link": "https://www.coindesk.com/tech/2026/12/11/bitcoin-users-warned-to-move-funds-from-older-ledger-wallets-after-reports-of-stolen-coins",
+      "pubDate": "Fri, 11 Dec 2026 05:08:46 +0000",
       "source": "CoinDesk",
-      "snippet": "The foundation has made cryptographic security the top priority for all its staff and is exploring ways to protect both wallets and validators by March 2027."
+      "snippet": "Developer Robert Clarke says a suspected security weakness may allow attackers to recover the keys controlling certain Bitcoin addresses. Ledger has not yet confirmed the findings."
+    },
+    {
+      "title": "Bybit targets September 2027 for security upgrade against future quantum attacks",
+      "link": "https://www.coindesk.com/tech/2026/12/10/bybit-sets-september-2027-deadline-to-upgrade-its-security-against-future-quantum-attacks",
+      "pubDate": "Thu, 10 Dec 2026 14:54:14 +0000",
+      "source": "CoinDesk",
+      "snippet": "Bybit, a cryptocurrency exchange that lost about $1.5 billion in a February 2025 hack, will prioritize reviewing its offline wallets and plans to introduce quantum-resistant protections."
     },
     {
       "title": "Anthropic’s elliptic curve attack could cost ‘hundreds of millions to billions’",
@@ -22,14 +29,7 @@
       "pubDate": "Thu, 10 Dec 2026 01:03:24 +0000",
       "source": "CoinTelegraph",
       "snippet": "Cryptographer Nadim Kobeissi said the estimated cost would put such an attack beyond the reach of ordinary attackers but within the reach of nation-states."
-    },
-    {
-      "title": "Google researchers’ Bitcoin quantum attack scenario needs up to 37 machines",
-      "link": "https://cointelegraph.com/news/google-researchers-bitcoin-attack-needs-up-to-37-hypothetical-machines?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "pubDate": "Wed, 09 Dec 2026 14:16:46 +0000",
-      "source": "CoinTelegraph",
-      "snippet": "The proposed method could recover Bitcoin private keys in 21 seconds using a fleet of quantum computers with capabilities beyond existing hardware."
     }
   ],
-  "fetchedAt": "2026-12-10T07:21:36.796Z"
+  "fetchedAt": "2026-12-11T08:54:09.607Z"
 }

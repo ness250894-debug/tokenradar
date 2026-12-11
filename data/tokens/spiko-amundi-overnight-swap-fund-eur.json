@@ -23,25 +23,25 @@
     "explorer": "https://arbiscan.io/token/0x1412632f2b89e87bfa20c1318a43ced25f1d7b76"
   },
   "market": {
-    "price": 1.11,
-    "marketCap": 2241974022,
-    "marketCapRank": 34,
+    "price": 1.1,
+    "marketCap": 2230163472,
+    "marketCapRank": 36,
     "volume24h": 0,
     "high24h": 1.11,
-    "low24h": 1.1,
-    "priceChange24h": 0.26559,
-    "priceChange7d": 0.6527,
-    "priceChange30d": -2.8145,
+    "low24h": 1.096,
+    "priceChange24h": -0.25724,
+    "priceChange7d": 0.0865,
+    "priceChange30d": -2.8383,
     "priceChange1y": 0,
     "ath": 1.18,
-    "athChangePercentage": -6.30102,
+    "athChangePercentage": -6.79462,
     "athDate": "2026-08-21T11:35:00.000Z",
-    "atl": 1.1,
-    "atlDate": "2026-12-04T10:50:00.000Z",
+    "atl": 1.096,
+    "atlDate": "2026-12-10T21:04:50.000Z",
     "circulatingSupply": 2021301433.43121,
     "totalSupply": 2021301433.43121,
     "maxSupply": null,
-    "fdv": 2241974022
+    "fdv": 2230163472
   },
   "community": {
     "twitterFollowers": null,
@@ -53,5 +53,5 @@
     "commits4Weeks": null
   },
   "fetchedAt": "2026-11-17T01:07:46.545Z",
-  "lastMarketUpdate": "2026-12-10T07:06:50.000Z"
+  "lastMarketUpdate": "2026-12-11T08:38:54.000Z"
 }
