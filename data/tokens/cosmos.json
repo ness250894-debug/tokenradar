@@ -37,25 +37,25 @@
     "explorer": "https://www.mintscan.io/cosmos"
   },
   "market": {
-    "price": 1.024,
-    "marketCap": 559920248,
+    "price": 0.997469,
+    "marketCap": 545457363,
     "marketCapRank": 88,
-    "volume24h": 26643940,
-    "high24h": 1.034,
-    "low24h": 0.995143,
-    "priceChange24h": 2.11867,
-    "priceChange7d": -9.5981,
-    "priceChange30d": -26.1565,
-    "priceChange1y": -55.3119,
+    "volume24h": 22753336,
+    "high24h": 1.022,
+    "low24h": 0.984977,
+    "priceChange24h": -1.81022,
+    "priceChange7d": -11.1621,
+    "priceChange30d": -29.2943,
+    "priceChange1y": -54.9482,
     "ath": 43.84,
-    "athChangePercentage": -97.66386,
+    "athChangePercentage": -97.72501,
     "athDate": "2021-09-19T16:00:00.000Z",
     "atl": 0.894133,
     "atlDate": "2026-12-04T23:09:50.000Z",
-    "circulatingSupply": 546647820.757193,
-    "totalSupply": 546647820.757193,
+    "circulatingSupply": 546841452.364512,
+    "totalSupply": 546841452.364512,
     "maxSupply": null,
-    "fdv": 559920248
+    "fdv": 545457363
   },
   "community": {
     "twitterFollowers": null,
@@ -67,5 +67,5 @@
     "commits4Weeks": null
   },
   "fetchedAt": "2026-11-29T23:21:19.199Z",
-  "lastMarketUpdate": "2026-12-10T07:06:50.000Z"
+  "lastMarketUpdate": "2026-12-11T08:38:54.000Z"
 }

@@ -4,26 +4,26 @@
   "name": "Lido EarnUSD",
   "market": {
     "price": 1.045,
-    "marketCap": 53188762,
-    "marketCapRank": 356,
+    "marketCap": 53170354,
+    "marketCapRank": 350,
     "volume24h": 0,
     "high24h": 1.045,
     "low24h": 1.045,
-    "priceChange24h": 0.03122,
-    "priceChange7d": 0.1484,
-    "priceChange30d": 0.5245,
+    "priceChange24h": 0.00501,
+    "priceChange7d": 0.15291,
+    "priceChange30d": 0.49755,
     "priceChange1y": 0,
     "ath": 4.65,
-    "athChangePercentage": -77.51227,
+    "athChangePercentage": -77.51312,
     "athDate": "2026-05-09T04:22:00.000Z",
     "atl": 0.981191,
     "atlDate": "2026-04-20T07:50:00.000Z",
-    "circulatingSupply": 50898236.82935263,
-    "totalSupply": 50898236.82935263,
+    "circulatingSupply": 50882558.224530995,
+    "totalSupply": 50882558.224530995,
     "maxSupply": null,
-    "fdv": 53188762
+    "fdv": 53170354
   },
-  "lastMarketUpdate": "2026-12-10T07:07:41.000Z",
+  "lastMarketUpdate": "2026-12-11T08:40:55.000Z",
   "imageUrl": "https://coin-images.coingecko.com/coins/images/102172834/large/earnUSD.png?1776151948",
   "description": "earnUSD is the share token of Lido EarnUSD vault. EarnUSD allocates assets across USD-denominated strategies on Ethereum, operating within defined asset selection criteria and transparent reporting standards.\n\nThe vault blends conservative third-party lending positions with selective exposure to performing strategies. Allocations adjust as market conditions shift and may include onchain lending markets, real-world asset integrations, and structured positions. \n\nEarnUSD accepts USDC and USDT. Depositors receive earnUSD, earning daily, auto-compounded USD rewards.",
   "categories": [
@@ -47,5 +47,5 @@
     "githubForks": null,
     "commits4Weeks": null
   },
-  "fetchedAt": "2026-11-17T01:05:59.494Z"
+  "fetchedAt": "2026-12-11T08:41:52.117Z"
 }
