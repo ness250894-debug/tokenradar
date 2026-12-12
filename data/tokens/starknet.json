@@ -38,25 +38,25 @@
     "explorer": "https://starkscan.co/"
   },
   "market": {
-    "price": 0.04097303,
-    "marketCap": 323926461,
-    "marketCapRank": 109,
-    "volume24h": 178265827,
-    "high24h": 0.04647248,
-    "low24h": 0.03966218,
-    "priceChange24h": 0.06346,
-    "priceChange7d": 30.3264,
-    "priceChange30d": 10.3457,
-    "priceChange1y": -61.0842,
+    "price": 0.0392992,
+    "marketCap": 310634489,
+    "marketCapRank": 113,
+    "volume24h": 94708568,
+    "high24h": 0.04282238,
+    "low24h": 0.03929416,
+    "priceChange24h": -3.14296,
+    "priceChange7d": 2.04591,
+    "priceChange30d": 7.24878,
+    "priceChange1y": -63.16025,
     "ath": 4.41,
-    "athChangePercentage": -99.07167,
+    "athChangePercentage": -99.1096,
     "athDate": "2024-02-20T04:05:13.000Z",
     "atl": 0.02221422,
     "atlDate": "2026-08-18T03:13:20.000Z",
     "circulatingSupply": 7905846753.936412,
     "totalSupply": 10198900000,
-    "maxSupply": 10000000000,
-    "fdv": 417879790
+    "maxSupply": null,
+    "fdv": 400732545
   },
   "community": {
     "twitterFollowers": null,
@@ -67,6 +67,6 @@
     "githubForks": null,
     "commits4Weeks": null
   },
-  "fetchedAt": "2026-11-18T23:37:05.385Z",
-  "lastMarketUpdate": "2026-12-11T08:38:54.000Z"
+  "fetchedAt": "2026-12-12T08:58:49.633Z",
+  "lastMarketUpdate": "2026-12-12T08:57:52.000Z"
 }
