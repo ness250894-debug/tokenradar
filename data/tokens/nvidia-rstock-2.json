@@ -1,0 +1,55 @@
+{
+  "id": "nvidia-rstock-2",
+  "symbol": "rnvda",
+  "name": "Nvidia Tokenized Stock (Reality)",
+  "market": {
+    "price": 127.5,
+    "marketCap": 33688253,
+    "marketCapRank": 483,
+    "volume24h": 12766918,
+    "high24h": 128.76,
+    "low24h": 123.21,
+    "priceChange24h": 2.89386,
+    "priceChange7d": -5.10036,
+    "priceChange30d": -20.74934,
+    "priceChange1y": 0,
+    "ath": 243.21,
+    "athChangePercentage": -47.57413,
+    "athDate": "2026-10-06T13:31:00.000Z",
+    "atl": 122.98,
+    "atlDate": "2026-12-09T21:40:30.000Z",
+    "circulatingSupply": 264206.31437164097,
+    "totalSupply": 264206.31437164097,
+    "maxSupply": null,
+    "fdv": 33688253
+  },
+  "lastMarketUpdate": "2026-12-12T08:56:57.000Z",
+  "imageUrl": "https://coin-images.coingecko.com/coins/images/102176982/large/6fbfd1a822f7bfdd58f92747b8acb518.png?1789116232",
+  "description": "NVIDIA is a leading provider of accelerated computing and AI infrastructure. Its portfolio spans GPUs, CPUs, DPUs, networking, systems, software, developer tools, and cloud services. NVIDIA platforms serve data centers, generative AI, scientific computing, graphics rendering, gaming, professional visualization, autonomous vehicles, robotics, and edge computing. The company’s moat extends beyond chips to CUDA, networking, full-stack systems, developer ecosystems, and deep partnerships with cloud providers, OEMs, and ODMs. Data center AI demand remains the primary growth driver, while gaming, visualization, and automotive broaden its end-market exposure.",
+  "categories": [
+    "Tokenized Assets",
+    "Arbitrum Ecosystem",
+    "Tokenized Stocks",
+    "Real World Assets (RWA)",
+    "Morph L2 Ecosystem",
+    "Remora Markets Tokenized rStocks",
+    "Reality Ecosystem"
+  ],
+  "genesisDate": null,
+  "links": {
+    "website": "https://realityfinance.xyz/",
+    "github": null,
+    "reddit": null,
+    "explorer": "https://arbiscan.io/token/0x0a85b6ebe3c150a1979a65656e304033d62b1e12"
+  },
+  "community": {
+    "twitterFollowers": null,
+    "redditSubscribers": null
+  },
+  "developer": {
+    "githubStars": null,
+    "githubForks": null,
+    "commits4Weeks": null
+  },
+  "fetchedAt": "2026-12-12T08:57:52.907Z"
+}

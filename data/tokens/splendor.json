@@ -3,29 +3,29 @@
   "symbol": "spld",
   "name": "Splendor",
   "market": {
-    "price": 0.968777,
-    "marketCap": 36374901,
-    "marketCapRank": 450,
-    "volume24h": 27474,
-    "high24h": 0.987786,
-    "low24h": 0.958886,
-    "priceChange24h": -1.98013,
-    "priceChange7d": -1.9571,
-    "priceChange30d": 1967.4504,
-    "priceChange1y": 233.3265,
+    "price": 0.979499,
+    "marketCap": 36778597,
+    "marketCapRank": 455,
+    "volume24h": 27840,
+    "high24h": 0.99222,
+    "low24h": 0.965271,
+    "priceChange24h": 1.06271,
+    "priceChange7d": -1.18379,
+    "priceChange30d": 2240.21904,
+    "priceChange1y": 0,
     "ath": 9.97,
-    "athChangePercentage": -90.28589,
+    "athChangePercentage": -90.17837,
     "athDate": "2026-02-06T07:00:53.000Z",
     "atl": 0.00819192,
     "atlDate": "2026-11-12T13:18:30.000Z",
     "circulatingSupply": 37548310,
     "totalSupply": 26000000000,
     "maxSupply": 26000000000,
-    "fdv": 25187482922
+    "fdv": 25467018931
   },
-  "lastMarketUpdate": "2026-12-11T08:39:52.000Z",
+  "lastMarketUpdate": "2026-12-12T08:57:52.000Z",
   "imageUrl": "https://coin-images.coingecko.com/coins/images/70267/large/Asset_4_2x-8.png?1761460356",
-  "description": "Splendor Labs is pioneering the world’s first GPU-accelerated, quantum-reducible Layer-1 blockchain, purpose-built to power the AI-native internet. Designed for unprecedented scale, millions of transactions per second, near-zero latency micropayments, and seamless settlement for AI-driven services. Splendor redefines what’s possible for decentralized infrastructure. It is the foundation on which intelligent models, agents, and applications will transact, learn, and collaborate globally.",
+  "description": "Splendor Labs is pioneering the world’s first GPU-accelerated, quantum-reducible Layer-1 blockchain, purpose-built to power the AI-native internet. Designed for unprecedented scale, millions of transactions per second, near-zero latency micropayments, and seamless settlement for AI-driven services. Splendor redefines what’s possible for decentralized infrastructure. It is the foundation on which intelligent models, agents, and applications will transact, learn, and collaborate globally.\n\nSplendor Quantum has a total supply of 26 billion SPLD and a maximum supply of 26 billion SPLD. The 14.22 billion SPLD that Splendor previously reported to CoinMarketCap was an estimate of circulating supply on the legacy EVM network. The project is reconciling holdings across both networks ahead of the planned 1:1 migration. At Quantum block 3,666,404 on 20 November 2026, about 520,021 SPLD was outside the main treasury. Of that amount, Splendor identifies 519,986.69 SPLD in one Biconomy.com wallet as exchange liquidity held for the project and its clients.",
   "categories": [
     "Smart Contract Platform",
     "Layer 1 (L1)"
@@ -46,5 +46,5 @@
     "githubForks": null,
     "commits4Weeks": null
   },
-  "fetchedAt": "2026-11-18T23:36:33.910Z"
+  "fetchedAt": "2026-12-12T08:58:43.325Z"
 }
