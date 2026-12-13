@@ -27,25 +27,25 @@
     "explorer": "https://bscscan.com/token/0x8d0d000ee44948fc98c9b98a4fa4921476f08b0d"
   },
   "market": {
-    "price": 0.998841,
-    "marketCap": 2078026697,
+    "price": 0.998789,
+    "marketCap": 2077216029,
     "marketCapRank": 40,
-    "volume24h": 366804190,
-    "high24h": 0.999319,
-    "low24h": 0.998666,
-    "priceChange24h": -0.00145,
-    "priceChange7d": 0.043,
-    "priceChange30d": 0.0529,
-    "priceChange1y": -0.031,
+    "volume24h": 215775580,
+    "high24h": 1.001,
+    "low24h": 0.998695,
+    "priceChange24h": -0.01302,
+    "priceChange7d": 0.0122,
+    "priceChange30d": 0.0354,
+    "priceChange1y": -0.0306,
     "ath": 1.048,
-    "athChangePercentage": -4.68455,
+    "athChangePercentage": -4.68957,
     "athDate": "2026-07-09T10:14:50.000Z",
     "atl": 0.939377,
     "atlDate": "2026-11-28T07:05:10.000Z",
-    "circulatingSupply": 2080437262.4772525,
-    "totalSupply": 2080437262.4772525,
+    "circulatingSupply": 2079735137.5671136,
+    "totalSupply": 2079735137.5671136,
     "maxSupply": null,
-    "fdv": 2078026697
+    "fdv": 2077216029
   },
   "community": {
     "twitterFollowers": null,
@@ -57,5 +57,5 @@
     "commits4Weeks": null
   },
   "fetchedAt": "2026-11-20T23:25:34.085Z",
-  "lastMarketUpdate": "2026-12-12T08:56:45.000Z"
+  "lastMarketUpdate": "2026-12-13T07:02:42.000Z"
 }
