@@ -8,6 +8,7 @@
     "Stablecoins",
     "Tokenized Assets",
     "USD Stablecoin",
+    "Avalanche Ecosystem",
     "Celo Ecosystem",
     "Ethereum Ecosystem",
     "Real World Assets (RWA)",
@@ -22,25 +23,25 @@
     "explorer": "https://etherscan.io/address/0x07041776f5007ACa2A54844F50503a18A72A8b68"
   },
   "market": {
-    "price": 0.998717,
-    "marketCap": 214491981,
-    "marketCapRank": 134,
-    "volume24h": 5795833,
-    "high24h": 1.001,
-    "low24h": 0.998636,
-    "priceChange24h": -0.04246,
-    "priceChange7d": -0.016,
-    "priceChange30d": 0.0552,
+    "price": 0.99897,
+    "marketCap": 214546365,
+    "marketCapRank": 133,
+    "volume24h": 10703437,
+    "high24h": 0.99903,
+    "low24h": 0.998662,
+    "priceChange24h": 0.02574,
+    "priceChange7d": 0.00167,
+    "priceChange30d": 0.05751,
     "priceChange1y": 0,
     "ath": 1.002,
-    "athChangePercentage": -0.36953,
+    "athChangePercentage": -0.34426,
     "athDate": "2026-03-30T13:45:00.000Z",
     "atl": 0.994442,
     "atlDate": "2026-11-21T12:10:40.000Z",
     "circulatingSupply": 214767534.5,
     "totalSupply": 214767534.5,
     "maxSupply": null,
-    "fdv": 214491981
+    "fdv": 214546365
   },
   "community": {
     "twitterFollowers": null,
@@ -51,6 +52,6 @@
     "githubForks": null,
     "commits4Weeks": null
   },
-  "fetchedAt": "2026-11-20T23:24:56.256Z",
-  "lastMarketUpdate": "2026-12-13T07:02:42.000Z"
+  "fetchedAt": "2026-12-14T07:14:42.612Z",
+  "lastMarketUpdate": "2026-12-14T07:13:52.000Z"
 }

@@ -3,6 +3,13 @@
   "tokenName": "Provenance Blockchain",
   "articles": [
     {
+      "title": "What Are Hash-Based Signatures? Crypto&#39;s Back-to-Basics Quantum Fix",
+      "link": "https://decrypt.co/resources/what-are-hash-based-signatures-cryptos-back-to-basics-quantum-fix",
+      "pubDate": "Sun, 13 Dec 2026 15:01:03 +0000",
+      "source": "Decrypt",
+      "snippet": "Hash-based signatures rely only on hash functions to resist quantum attacks. Zcash, Ethereum and Bitcoin developers all want to use them."
+    },
+    {
       "title": "Zcash Activates Quantum-Resistant Signatures on Testnet as Mainnet Upgrade Nears",
       "link": "https://decrypt.co/385001/zcash-activates-quantum-resistant-signatures-on-testnet-as-mainnet-upgrade-nears",
       "pubDate": "Fri, 11 Dec 2026 12:37:49 +0000",
@@ -10,5 +17,5 @@
       "snippet": "Zcash&#39;s NU8 upgrade brings hash-based Bonsai addresses and freezes new deposits into its older Sapling pool, with no mainnet date yet set."
     }
   ],
-  "fetchedAt": "2026-12-13T07:17:32.424Z"
+  "fetchedAt": "2026-12-14T07:26:02.766Z"
 }
