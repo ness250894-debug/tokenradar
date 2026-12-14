@@ -67,6 +67,8 @@ jobs:
         env:
           TELEGRAM_REPORT_BOT_TOKEN: ${{ secrets.TELEGRAM_REPORT_BOT_TOKEN }}
           TELEGRAM_REPORT_CHAT_ID: ${{ secrets.TELEGRAM_REPORT_CHAT_ID }}
+          WORKFLOW_NAME: ${{ github.workflow }}
+          RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
         run: |
           if [ -z "$TELEGRAM_REPORT_BOT_TOKEN" ] || [ -z "$TELEGRAM_REPORT_CHAT_ID" ]; then
             echo "Telegram report secrets are not configured; skipping failure notification."
@@ -74,7 +76,7 @@ jobs:
           fi
           payload="$(jq -n \
             --arg chat_id "$TELEGRAM_REPORT_CHAT_ID" \
-            --arg text "Dependency Security Failed\nWorkflow: ${{ github.workflow }}\nRun: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}" \
+            --arg text "Dependency Security Failed\nWorkflow: ${WORKFLOW_NAME}\nRun: ${RUN_URL}" \
             '{chat_id: $chat_id, text: $text, parse_mode: "Markdown"}')"
           curl --fail --show-error --silent --output /dev/null --max-time 10 \
             -X POST "https://api.telegram.org/bot$TELEGRAM_REPORT_BOT_TOKEN/sendMessage" \

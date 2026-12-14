@@ -726,8 +726,9 @@ jobs:
       - name: Record Automation Run Finished
         if: always() && steps.install-dependencies.outcome == 'success'
         continue-on-error: true
-        run: npx tsx scripts/record-automation-run.ts --status "${{ job.status }}"
+        run: npx tsx scripts/record-automation-run.ts --status "$JOB_STATUS"
         env:
+          JOB_STATUS: ${{ job.status }}
           AUTOMATION_SLOT: ${{ github.event.schedule || github.event.inputs.run || github.event_name }}
           CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
           CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
@@ -753,7 +754,7 @@ jobs:
           fi
           payload="$(jq -n \
             --arg chat_id "$TELEGRAM_REPORT_CHAT_ID" \
-            --arg text "Social Automation Failed\nWorkflow: ${{ github.workflow }}\nRun: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}" \
+            --arg text "Social Automation Failed\nWorkflow: ${WORKFLOW_NAME}\nRun: ${RUN_URL}" \
             '{chat_id: $chat_id, text: $text, parse_mode: "Markdown"}')"
           curl --fail --show-error --silent --output /dev/null --max-time 10 \
             -X POST "https://api.telegram.org/bot$TELEGRAM_REPORT_BOT_TOKEN/sendMessage" \
@@ -762,6 +763,8 @@ jobs:
         env:
           TELEGRAM_REPORT_BOT_TOKEN: ${{ secrets.TELEGRAM_REPORT_BOT_TOKEN }}
           TELEGRAM_REPORT_CHAT_ID: ${{ secrets.TELEGRAM_REPORT_CHAT_ID }}
+          WORKFLOW_NAME: ${{ github.workflow }}
+          RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
 
   refresh-meta-tokens:
     name: Maintain Meta Access Tokens
@@ -931,6 +934,7 @@ jobs:
           TELEGRAM_REPORT_CHAT_ID: ${{ secrets.TELEGRAM_REPORT_CHAT_ID }}
           COLLECT_RESULT: ${{ needs.collect-social-metrics.result }}
           REPORT_RESULT: ${{ needs.report-social-metrics.result }}
+          RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
         run: |
           if [ -z "$TELEGRAM_REPORT_BOT_TOKEN" ] || [ -z "$TELEGRAM_REPORT_CHAT_ID" ]; then
             echo "Telegram report secrets are not configured; measurement failure remains visible in Actions."
@@ -938,7 +942,7 @@ jobs:
           fi
           payload="$(jq -n \
             --arg chat_id "$TELEGRAM_REPORT_CHAT_ID" \
-            --arg text "Social measurement failed\nCollector: $COLLECT_RESULT\nReport: $REPORT_RESULT\nRun: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}" \
+            --arg text "Social measurement failed\nCollector: $COLLECT_RESULT\nReport: $REPORT_RESULT\nRun: ${RUN_URL}" \
             '{chat_id: $chat_id, text: $text}')"
           curl --fail --show-error --silent --output /dev/null --max-time 10 \
             -X POST "https://api.telegram.org/bot$TELEGRAM_REPORT_BOT_TOKEN/sendMessage" \

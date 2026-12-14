@@ -13,6 +13,8 @@ env:
   NODE_VERSION: "22"
   D1_DATABASE_ID: ${{ vars.D1_DATABASE_ID || secrets.D1_DATABASE_ID }}
 
+permissions: {}
+
 concurrency:
   group: generated-main-publication
   cancel-in-progress: false
@@ -273,7 +275,7 @@ jobs:
           fi
           payload="$(jq -n \
             --arg chat_id "$TELEGRAM_REPORT_CHAT_ID" \
-            --arg text "Daily Refresh Failed\nWorkflow: ${{ github.workflow }}\nRun: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}" \
+            --arg text "Daily Refresh Failed\nWorkflow: ${WORKFLOW_NAME}\nRun: ${RUN_URL}" \
             '{chat_id: $chat_id, text: $text, parse_mode: "Markdown"}')"
           curl --fail --show-error --silent --output /dev/null --max-time 10 \
             -X POST "https://api.telegram.org/bot$TELEGRAM_REPORT_BOT_TOKEN/sendMessage" \
@@ -282,6 +284,8 @@ jobs:
         env:
           TELEGRAM_REPORT_BOT_TOKEN: ${{ secrets.TELEGRAM_REPORT_BOT_TOKEN }}
           TELEGRAM_REPORT_CHAT_ID: ${{ secrets.TELEGRAM_REPORT_CHAT_ID }}
+          WORKFLOW_NAME: ${{ github.workflow }}
+          RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
 
   report:
     name: Analytics & Reporting
@@ -378,7 +382,7 @@ jobs:
           fi
           payload="$(jq -n \
             --arg chat_id "$TELEGRAM_REPORT_CHAT_ID" \
-            --arg text "Daily Refresh Reporting Failed\nWorkflow: ${{ github.workflow }}\nRun: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}" \
+            --arg text "Daily Refresh Reporting Failed\nWorkflow: ${WORKFLOW_NAME}\nRun: ${RUN_URL}" \
             '{chat_id: $chat_id, text: $text, parse_mode: "Markdown"}')"
           curl --fail --show-error --silent --output /dev/null --max-time 10 \
             -X POST "https://api.telegram.org/bot$TELEGRAM_REPORT_BOT_TOKEN/sendMessage" \
@@ -387,6 +391,8 @@ jobs:
         env:
           TELEGRAM_REPORT_BOT_TOKEN: ${{ secrets.TELEGRAM_REPORT_BOT_TOKEN }}
           TELEGRAM_REPORT_CHAT_ID: ${{ secrets.TELEGRAM_REPORT_CHAT_ID }}
+          WORKFLOW_NAME: ${{ github.workflow }}
+          RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
 
   integrate:
     name: Validate PR & Merge
@@ -439,6 +445,8 @@ jobs:
         env:
           TELEGRAM_REPORT_BOT_TOKEN: ${{ secrets.TELEGRAM_REPORT_BOT_TOKEN }}
           TELEGRAM_REPORT_CHAT_ID: ${{ secrets.TELEGRAM_REPORT_CHAT_ID }}
+          WORKFLOW_NAME: ${{ github.workflow }}
+          RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
         run: |
           if [ -z "$TELEGRAM_REPORT_BOT_TOKEN" ] || [ -z "$TELEGRAM_REPORT_CHAT_ID" ]; then
             echo "Telegram report secrets are not configured; skipping failure notification."
@@ -446,7 +454,7 @@ jobs:
           fi
           payload="$(jq -n \
             --arg chat_id "$TELEGRAM_REPORT_CHAT_ID" \
-            --arg text "Daily Refresh PR Integration Failed\nWorkflow: ${{ github.workflow }}\nRun: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}" \
+            --arg text "Daily Refresh PR Integration Failed\nWorkflow: ${WORKFLOW_NAME}\nRun: ${RUN_URL}" \
             '{chat_id: $chat_id, text: $text, parse_mode: "Markdown"}')"
           curl --fail --show-error --silent --output /dev/null --max-time 10 \
             -X POST "https://api.telegram.org/bot$TELEGRAM_REPORT_BOT_TOKEN/sendMessage" \

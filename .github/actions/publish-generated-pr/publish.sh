@@ -437,13 +437,22 @@ checked_out_sha="$(git rev-parse HEAD)"
 [[ "$checked_out_sha" == "$BASE_SHA" ]] || \
   fail "The trusted integration checkout is ${checked_out_sha}, expected base ${BASE_SHA}."
 
+git remote set-url origin "https://github.com/${GITHUB_REPOSITORY}.git"
+askpass_script="$(mktemp)"
 cleanup_git_auth() {
-  git config --local --unset-all http.https://github.com/.extraheader 2>/dev/null || true
+  rm -f "${askpass_script:-}"
+  unset GIT_ASKPASS GIT_TERMINAL_PROMPT
 }
 trap cleanup_git_auth EXIT
-auth_header="$(printf 'x-access-token:%s' "$GH_TOKEN" | base64 -w0)"
-git config --local http.https://github.com/.extraheader "AUTHORIZATION: basic ${auth_header}"
-unset auth_header
+printf '%s\n' \
+  '#!/bin/sh' \
+  'case "$1" in' \
+  '  *Username*) printf "%s" "x-access-token" ;;' \
+  '  *) printf "%s" "$GH_TOKEN" ;;' \
+  'esac' > "$askpass_script"
+chmod 700 "$askpass_script"
+export GIT_ASKPASS="$askpass_script"
+export GIT_TERMINAL_PROMPT=0
 
 git fetch --no-tags --no-recurse-submodules --depth=2 origin \
   "+${fetch_ref}:refs/remotes/origin/${AUTOMATION_BRANCH}"
