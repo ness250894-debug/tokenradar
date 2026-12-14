@@ -16,6 +16,8 @@ env:
   CONTENT_MAX_TGE: "2"
   CONTENT_PUBLISH_MAX: "25"
 
+permissions: {}
+
 concurrency:
   group: generated-main-publication
   cancel-in-progress: false
@@ -184,13 +186,22 @@ jobs:
           set -euo pipefail
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
+          git remote set-url origin "https://github.com/${GITHUB_REPOSITORY}.git"
+          askpass_script="$(mktemp)"
           cleanup_auth() {
-            git config --local --unset-all http.https://github.com/.extraheader 2>/dev/null || true
+            rm -f "${askpass_script:-}"
+            unset GIT_ASKPASS GIT_TERMINAL_PROMPT
           }
           trap cleanup_auth EXIT
-          auth_header="$(printf 'x-access-token:%s' "$GITHUB_TOKEN" | base64 -w0)"
-          git config --local http.https://github.com/.extraheader "AUTHORIZATION: basic ${auth_header}"
-          unset auth_header
+          printf '%s\n' \
+            '#!/bin/sh' \
+            'case "$1" in' \
+            '  *Username*) printf "%s" "x-access-token" ;;' \
+            '  *) printf "%s" "$GITHUB_TOKEN" ;;' \
+            'esac' > "$askpass_script"
+          chmod 700 "$askpass_script"
+          export GIT_ASKPASS="$askpass_script"
+          export GIT_TERMINAL_PROMPT=0
           for dir in content/tokens data/tokens data/prices; do
             if [ -d "$dir" ]; then
               git add "$dir"
@@ -287,7 +298,7 @@ jobs:
           fi
           payload="$(jq -n \
             --arg chat_id "$TELEGRAM_REPORT_CHAT_ID" \
-            --arg text "Daily Publication Failed\nWorkflow: ${{ github.workflow }}\nRun: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}" \
+            --arg text "Daily Publication Failed\nWorkflow: ${WORKFLOW_NAME}\nRun: ${RUN_URL}" \
             '{chat_id: $chat_id, text: $text, parse_mode: "Markdown"}')"
           curl --fail --show-error --silent --output /dev/null --max-time 10 \
             -X POST "https://api.telegram.org/bot$TELEGRAM_REPORT_BOT_TOKEN/sendMessage" \
@@ -296,6 +307,8 @@ jobs:
         env:
           TELEGRAM_REPORT_BOT_TOKEN: ${{ secrets.TELEGRAM_REPORT_BOT_TOKEN }}
           TELEGRAM_REPORT_CHAT_ID: ${{ secrets.TELEGRAM_REPORT_CHAT_ID }}
+          WORKFLOW_NAME: ${{ github.workflow }}
+          RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
 
   integrate:
     name: Validate PR & Merge
@@ -348,6 +361,8 @@ jobs:
         env:
           TELEGRAM_REPORT_BOT_TOKEN: ${{ secrets.TELEGRAM_REPORT_BOT_TOKEN }}
           TELEGRAM_REPORT_CHAT_ID: ${{ secrets.TELEGRAM_REPORT_CHAT_ID }}
+          WORKFLOW_NAME: ${{ github.workflow }}
+          RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
         run: |
           if [ -z "$TELEGRAM_REPORT_BOT_TOKEN" ] || [ -z "$TELEGRAM_REPORT_CHAT_ID" ]; then
             echo "Telegram report secrets are not configured; skipping failure notification."
@@ -355,7 +370,7 @@ jobs:
           fi
           payload="$(jq -n \
             --arg chat_id "$TELEGRAM_REPORT_CHAT_ID" \
-            --arg text "Daily Publication PR Integration Failed\nWorkflow: ${{ github.workflow }}\nRun: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}" \
+            --arg text "Daily Publication PR Integration Failed\nWorkflow: ${WORKFLOW_NAME}\nRun: ${RUN_URL}" \
             '{chat_id: $chat_id, text: $text, parse_mode: "Markdown"}')"
           curl --fail --show-error --silent --output /dev/null --max-time 10 \
             -X POST "https://api.telegram.org/bot$TELEGRAM_REPORT_BOT_TOKEN/sendMessage" \
