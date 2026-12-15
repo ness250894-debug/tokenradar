@@ -3,27 +3,27 @@
   "symbol": "mngo",
   "name": "Mango",
   "market": {
-    "price": 0.02903751,
-    "marketCap": 32447453,
-    "marketCapRank": 492,
-    "volume24h": 20.9,
-    "high24h": 0.02907409,
-    "low24h": 0.02889288,
-    "priceChange24h": -0.09055,
-    "priceChange7d": 1.9754,
-    "priceChange30d": 2.036,
-    "priceChange1y": 60.2305,
+    "price": 0.02902799,
+    "marketCap": 32437821,
+    "marketCapRank": 478,
+    "volume24h": 14.74,
+    "high24h": 0.0290439,
+    "low24h": 0.02886935,
+    "priceChange24h": 0.46472,
+    "priceChange7d": 1.3746,
+    "priceChange30d": 1.6204,
+    "priceChange1y": 60.9099,
     "ath": 0.498845,
-    "athChangePercentage": -94.17905,
+    "athChangePercentage": -94.18096,
     "athDate": "2021-09-09T10:12:55.000Z",
     "atl": 0.00147576,
     "atlDate": "2025-12-18T01:10:23.000Z",
     "circulatingSupply": 1117466989,
     "totalSupply": 5000000000,
     "maxSupply": 5000000000,
-    "fdv": 145183051
+    "fdv": 145139952
   },
-  "lastMarketUpdate": "2026-12-14T07:10:52.000Z",
+  "lastMarketUpdate": "2026-12-15T13:28:55.000Z",
   "imageUrl": "https://coin-images.coingecko.com/coins/images/14773/large/token-mango.png?1696514442",
   "description": "Mango Markets is a decentralized finance (DeFi) platform offering advanced trading features on the Solana blockchain. It supports margin trading with up to 10x leverage, spot, and perpetual markets, and provides deeply liquid markets due to its integration with multiple liquidity sources. Mango Markets uses innovative safety features to protect users’ funds and is governed by a DAO (Decentralized Autonomous Organization).",
   "categories": [
@@ -52,5 +52,5 @@
     "githubForks": null,
     "commits4Weeks": null
   },
-  "fetchedAt": "2026-11-21T22:26:34.423Z"
+  "fetchedAt": "2026-12-15T13:29:50.656Z"
 }

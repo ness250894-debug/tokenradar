@@ -3,18 +3,11 @@
   "tokenName": "TAC",
   "articles": [
     {
-      "title": "DeFi protocol collected $2.68 million in fees as a hack wiped out $9.9 million in its deposits",
-      "link": "https://www.coindesk.com/business/2026/12/12/defi-protocol-collected-usd2-68-million-in-fees-as-a-hack-wiped-out-usd9-9-million-in-its-deposits",
-      "pubDate": "Sat, 12 Dec 2026 17:16:39 +0000",
-      "source": "CoinDesk",
-      "snippet": "The attacker netted $5.19 million while Hylo collected $2.68 million in fees, leaving depositors facing a multimillion-dollar shortfall."
-    },
-    {
-      "title": "No one is immune: New Zealand central bank pulls website offline, citing vulnerabilities",
-      "link": "https://www.coindesk.com/tech/2026/12/11/no-one-is-immune-new-zealand-central-bank-pulls-website-offline-citing-vulnerabilities",
-      "pubDate": "Fri, 11 Dec 2026 06:42:11 +0000",
-      "source": "CoinDesk",
-      "snippet": "New Zealand's central bank took its website offline Friday amid a wave of cyberattacks across the Tasman Sea."
+      "title": "Ledger traces private key vulnerability to operating system bug",
+      "link": "https://cointelegraph.com/news/ledger-traces-private-key-vulnerability-operating-system-bug?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "pubDate": "Tue, 15 Dec 2026 12:49:58 +0000",
+      "source": "CoinTelegraph",
+      "snippet": "Ledger revealed that a programming error produced predictable values used in digital signatures, allowing attackers to potentially recover private keys."
     },
     {
       "title": "Australian PM to discuss wave of cyberattacks with AI chiefs at G-20",
@@ -22,21 +15,7 @@
       "pubDate": "Sun, 13 Dec 2026 10:11:00 +0000",
       "source": "CoinTelegraph",
       "snippet": "Blockchain security platform Immunefi said crypto hacks almost tripled during the first 11 months of 2026."
-    },
-    {
-      "title": "Hylo offers 10% bounty to recover funds after $9.86M Solana exploit",
-      "link": "https://cointelegraph.com/news/hylo-offers-10-bounty-to-recover-funds-after-986m-solana-exploit?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "pubDate": "Sun, 13 Dec 2026 07:07:00 +0000",
-      "source": "CoinTelegraph",
-      "snippet": "The protocol asked for 90% of the stolen funds within 48 hours after an attacker manipulated hyloSOL pricing and hit its earn pool."
-    },
-    {
-      "title": "What Are Hash-Based Signatures? Crypto&#39;s Back-to-Basics Quantum Fix",
-      "link": "https://decrypt.co/resources/what-are-hash-based-signatures-cryptos-back-to-basics-quantum-fix",
-      "pubDate": "Sun, 13 Dec 2026 15:01:03 +0000",
-      "source": "Decrypt",
-      "snippet": "Hash-based signatures rely only on hash functions to resist quantum attacks. Zcash, Ethereum and Bitcoin developers all want to use them."
     }
   ],
-  "fetchedAt": "2026-12-14T07:26:02.780Z"
+  "fetchedAt": "2026-12-15T13:43:05.807Z"
 }

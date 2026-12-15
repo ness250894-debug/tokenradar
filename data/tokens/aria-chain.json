@@ -3,27 +3,27 @@
   "symbol": "ariax",
   "name": "ARIA NETWORK",
   "market": {
-    "price": 0.218593,
-    "marketCap": 43717321,
+    "price": 0.207346,
+    "marketCap": 41469206,
     "marketCapRank": 410,
-    "volume24h": 654154,
-    "high24h": 0.227192,
-    "low24h": 0.215672,
-    "priceChange24h": -0.13867,
-    "priceChange7d": -4.2182,
-    "priceChange30d": 13.2274,
+    "volume24h": 645468,
+    "high24h": 0.216369,
+    "low24h": 0.193245,
+    "priceChange24h": -3.05104,
+    "priceChange7d": -5.24445,
+    "priceChange30d": 7.48862,
     "priceChange1y": 0,
     "ath": 0.283963,
-    "athChangePercentage": -23.02051,
+    "athChangePercentage": -26.98136,
     "athDate": "2026-10-06T15:02:50.000Z",
     "atl": 0.17931,
     "atlDate": "2026-12-03T09:55:00.000Z",
     "circulatingSupply": 200000000,
     "totalSupply": 200000000,
     "maxSupply": 200000000,
-    "fdv": 43717321
+    "fdv": 41469206
   },
-  "lastMarketUpdate": "2026-12-14T07:10:52.000Z",
+  "lastMarketUpdate": "2026-12-15T13:29:54.000Z",
   "imageUrl": "https://coin-images.coingecko.com/coins/images/102176622/large/1000253256.png?1788349539",
   "description": "ARIA Pay provides a single merchant integration (Credit Card | ARIA Pay at checkout) that routes through ARIA Connect to whichever exchange/wallet the customer already uses, settling via ARIA Chain/Ledger — removing the need for merchants to integrate exchange-by-exchange and for customers to learn crypto mechanics.\nA decentralized Proof-of-Stake network built on Substrate. Public, inspectable, and built to evolve without forks.",
   "categories": [
@@ -46,5 +46,5 @@
     "githubForks": null,
     "commits4Weeks": null
   },
-  "fetchedAt": "2026-11-21T22:27:05.906Z"
+  "fetchedAt": "2026-12-15T13:30:32.275Z"
 }
