@@ -21,25 +21,25 @@
     "explorer": "https://assethub-kusama.subscan.io/"
   },
   "market": {
-    "price": 2.01,
-    "marketCap": 38792562,
-    "marketCapRank": 431,
-    "volume24h": 1559799,
+    "price": 1.95,
+    "marketCap": 37647351,
+    "marketCapRank": 432,
+    "volume24h": 1324594,
     "high24h": 2.04,
-    "low24h": 1.91,
-    "priceChange24h": 5.22023,
-    "priceChange7d": -1.6637,
-    "priceChange30d": -26.7001,
-    "priceChange1y": -71.7761,
+    "low24h": 1.9,
+    "priceChange24h": -0.56974,
+    "priceChange7d": -6.9801,
+    "priceChange30d": -29.8318,
+    "priceChange1y": -73.5036,
     "ath": 621.71,
-    "athChangePercentage": -99.67692,
+    "athChangePercentage": -99.6865,
     "athDate": "2021-05-17T21:04:41.000Z",
     "atl": 0.876572,
     "atlDate": "2020-01-14T11:20:20.000Z",
-    "circulatingSupply": 19312898.34263491,
-    "totalSupply": 19312898.34263491,
+    "circulatingSupply": 19316562.823389225,
+    "totalSupply": 19316562.823389225,
     "maxSupply": null,
-    "fdv": 38792562
+    "fdv": 37647351
   },
   "community": {
     "twitterFollowers": null,
@@ -51,5 +51,5 @@
     "commits4Weeks": null
   },
   "fetchedAt": "2026-12-05T23:30:57.597Z",
-  "lastMarketUpdate": "2026-12-16T08:09:43.000Z"
+  "lastMarketUpdate": "2026-12-16T23:34:57.000Z"
 }

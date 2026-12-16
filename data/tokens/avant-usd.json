@@ -17,25 +17,25 @@
     "explorer": "https://snowtrace.io/token/0x24dE8771bC5DdB3362Db529Fc3358F2df3A0E346?chainid=43114"
   },
   "market": {
-    "price": 0.998187,
-    "marketCap": 86402431,
+    "price": 0.999307,
+    "marketCap": 86251714,
     "marketCapRank": 246,
-    "volume24h": 15028.01,
-    "high24h": 0.999196,
-    "low24h": 0.998159,
-    "priceChange24h": -0.07128,
-    "priceChange7d": -0.1077,
-    "priceChange30d": -0.0766,
-    "priceChange1y": -0.0947,
+    "volume24h": 39582,
+    "high24h": 1.003,
+    "low24h": 0.997133,
+    "priceChange24h": 0.03048,
+    "priceChange7d": 0.1469,
+    "priceChange30d": 0.0203,
+    "priceChange1y": -0.0585,
     "ath": 1.09,
-    "athChangePercentage": -8.44161,
+    "athChangePercentage": -8.33888,
     "athDate": "2026-07-28T02:28:40.000Z",
     "atl": 0.909093,
     "atlDate": "2026-10-01T04:04:10.000Z",
-    "circulatingSupply": 86559333.87265183,
-    "totalSupply": 86559333.87265183,
+    "circulatingSupply": 86311016.69082443,
+    "totalSupply": 86311016.69082443,
     "maxSupply": null,
-    "fdv": 86402431
+    "fdv": 86251714
   },
   "community": {
     "twitterFollowers": null,
@@ -47,5 +47,5 @@
     "commits4Weeks": null
   },
   "fetchedAt": "2026-11-27T01:11:34.289Z",
-  "lastMarketUpdate": "2026-12-16T08:09:43.000Z"
+  "lastMarketUpdate": "2026-12-16T23:34:57.000Z"
 }
