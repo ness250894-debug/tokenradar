@@ -3,11 +3,12 @@
   "symbol": "zeta",
   "name": "ZetaChain",
   "imageUrl": "https://coin-images.coingecko.com/coins/images/26718/large/Twitter_icon.png?1696525788",
-  "description": "ZetaChain builds ZetaLabs, a private AI app on Solana. It brings many AI models and live market data into one chat, and each user's chats, research and memory are encrypted by that user. ZETA is the token behind ZetaLabs: holders can lock it for access, pay with it at a discount and vote on what the product supports. ZetaChain launched in 2024 as a Layer 1 connecting Ethereum, Bitcoin, Solana and other chains, and in 2026 ZETA holders voted 99.4% to bring ZETA to Solana.",
+  "description": "ZetaChain builds ZetaLabs, financial intelligence and private AI for crypto, stocks and prediction markets. ZetaLabs puts leading AI models and live market data in one chat, so a user can ask about a token, a stock, a perp or a prediction market and get an answer built on live prices, with sources they can check. Chats, research and memory are encrypted by the user, so ZetaChain cannot read them. ZETA is the native Solana token behind ZetaLabs.",
   "categories": [
     "Artificial Intelligence (AI)",
     "Smart Contract Platform",
     "BNB Chain Ecosystem",
+    "Solana Ecosystem",
     "Layer 1 (L1)",
     "Ethereum Ecosystem",
     "ZetaChain Ecosystem",
@@ -22,28 +23,28 @@
     "website": "https://www.zetachain.com/",
     "github": "https://github.com/zeta-chain",
     "reddit": null,
-    "explorer": "https://explorer.zetachain.com/"
+    "explorer": "https://etherscan.io/token/0xf091867ec603a6628ed83d274e835539d82e9cc8"
   },
   "market": {
-    "price": 0.02329056,
-    "marketCap": 40829245,
-    "marketCapRank": 415,
-    "volume24h": 9759541,
-    "high24h": 0.02457617,
-    "low24h": 0.02224685,
-    "priceChange24h": -3.37337,
-    "priceChange7d": -65.7874,
-    "priceChange30d": -18.1483,
-    "priceChange1y": -70.1736,
+    "price": 0.02152828,
+    "marketCap": 37738858,
+    "marketCapRank": 436,
+    "volume24h": 6704257,
+    "high24h": 0.02376507,
+    "low24h": 0.02155452,
+    "priceChange24h": -5.11481,
+    "priceChange7d": -62.44518,
+    "priceChange30d": -23.84612,
+    "priceChange1y": -71.05272,
     "ath": 2.85,
-    "athChangePercentage": -99.18379,
+    "athChangePercentage": -99.24555,
     "athDate": "2024-02-15T12:45:12.000Z",
     "atl": 0.02063999,
     "atlDate": "2026-12-04T23:09:30.000Z",
     "circulatingSupply": 1752989583,
     "totalSupply": 2100000000,
     "maxSupply": 2100000000,
-    "fdv": 48911537
+    "fdv": 45209397
   },
   "community": {
     "twitterFollowers": null,
@@ -54,6 +55,6 @@
     "githubForks": null,
     "commits4Weeks": null
   },
-  "fetchedAt": "2026-11-22T22:51:06.620Z",
-  "lastMarketUpdate": "2026-12-15T13:28:55.000Z"
+  "fetchedAt": "2026-12-16T08:12:22.318Z",
+  "lastMarketUpdate": "2026-12-16T08:10:56.000Z"
 }

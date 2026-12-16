@@ -3,27 +3,27 @@
   "symbol": "yusd",
   "name": "Aegis YUSD",
   "market": {
-    "price": 0.998975,
-    "marketCap": 34345513,
-    "marketCapRank": 462,
-    "volume24h": 2504.06,
-    "high24h": 1.002,
-    "low24h": 0.991222,
-    "priceChange24h": -0.02028,
-    "priceChange7d": -0.0136,
-    "priceChange30d": 0.0201,
-    "priceChange1y": -0.1558,
+    "price": 0.997927,
+    "marketCap": 34309538,
+    "marketCapRank": 466,
+    "volume24h": 47279,
+    "high24h": 1.004,
+    "low24h": 0.989791,
+    "priceChange24h": 0.20324,
+    "priceChange7d": -0.1247,
+    "priceChange30d": -0.08439,
+    "priceChange1y": -0.08079,
     "ath": 1.17,
-    "athChangePercentage": -14.65082,
+    "athChangePercentage": -14.74033,
     "athDate": "2025-12-16T08:55:43.000Z",
     "atl": 0.87025,
     "atlDate": "2026-02-01T08:22:26.000Z",
     "circulatingSupply": 34380747.896085136,
     "totalSupply": 34380747.896085136,
     "maxSupply": null,
-    "fdv": 34345513
+    "fdv": 34309538
   },
-  "lastMarketUpdate": "2026-12-15T13:28:55.000Z",
+  "lastMarketUpdate": "2026-12-16T08:09:57.000Z",
   "imageUrl": "https://coin-images.coingecko.com/coins/images/55085/large/LOGO_YUSD_BLACK.png?1756548564",
   "description": "Aegis YUSD is a decentralized, Bitcoin-backed stablecoin designed to maintain a 1:1 peg to the US dollar while generating yield for its holders. YUSD is backed 1:1 by Bitcoin reserves held in custodial vaults and secured through smart contracts. The Aegis protocol employs a delta-neutral hedging strategy, where Bitcoin-margined perpetual contracts counterbalance BTC price fluctuations. This ensures that the value of YUSD remains stable at $1, independent of market volatility.",
   "categories": [
@@ -51,5 +51,5 @@
     "githubForks": null,
     "commits4Weeks": null
   },
-  "fetchedAt": "2026-11-22T22:49:18.626Z"
+  "fetchedAt": "2026-12-16T08:10:41.532Z"
 }
