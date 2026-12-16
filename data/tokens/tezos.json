@@ -25,25 +25,25 @@
     "explorer": "https://tzstats.com/"
   },
   "market": {
-    "price": 0.174687,
-    "marketCap": 192879657,
-    "marketCapRank": 142,
-    "volume24h": 4360128,
-    "high24h": 0.188194,
+    "price": 0.174481,
+    "marketCap": 192631789,
+    "marketCapRank": 144,
+    "volume24h": 3918731,
+    "high24h": 0.177573,
     "low24h": 0.171235,
-    "priceChange24h": -6.50038,
-    "priceChange7d": -14.001,
-    "priceChange30d": -18.3367,
-    "priceChange1y": -63.6523,
+    "priceChange24h": 1.11812,
+    "priceChange7d": -10.4139,
+    "priceChange30d": -18.8208,
+    "priceChange1y": -61.9907,
     "ath": 9.12,
-    "athChangePercentage": -98.08375,
+    "athChangePercentage": -98.08601,
     "athDate": "2021-10-03T16:41:18.000Z",
     "atl": 0.171235,
     "atlDate": "2026-12-15T10:58:10.000Z",
-    "circulatingSupply": 1103999573.652495,
-    "totalSupply": 1123941423.111015,
+    "circulatingSupply": 1104028657.625076,
+    "totalSupply": 1123968965.979805,
     "maxSupply": null,
-    "fdv": 196363696
+    "fdv": 196110989
   },
   "community": {
     "twitterFollowers": null,
@@ -55,5 +55,5 @@
     "commits4Weeks": null
   },
   "fetchedAt": "2026-12-13T07:05:35.293Z",
-  "lastMarketUpdate": "2026-12-15T13:27:53.000Z"
+  "lastMarketUpdate": "2026-12-16T08:09:43.000Z"
 }

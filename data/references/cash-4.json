@@ -3,12 +3,33 @@
   "tokenName": "CASH",
   "articles": [
     {
-      "title": "Blockchain-based bank N3XT bets on full-reserve banking as AI threatens to speed up bank runs",
-      "link": "https://www.coindesk.com/business/2026/12/13/blockchain-based-bank-n3xt-bets-on-full-reserve-banking-as-ai-threatens-to-speed-up-bank-runs",
-      "pubDate": "Sun, 13 Dec 2026 17:56:09 +0000",
-      "source": "CoinDesk",
-      "snippet": "The Wyoming bank backs deposits 1:1 with cash and short-term Treasuries to support around-the-clock payments."
+      "title": "Zcash updates Zebra, clears key hurdle for quantum-resistant payments",
+      "link": "https://cointelegraph.com/news/zcash-zebra-hurdle-quantum-resistant-upgrade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "pubDate": "Wed, 16 Dec 2026 08:07:29 +0000",
+      "source": "CoinTelegraph",
+      "snippet": "The foundation urged node operators to install Zebra 8.0.0 before Thursday’s NU8 upgrade, which will also halt new deposits into Sapling."
+    },
+    {
+      "title": "Zcash Is Preparing to Go Quantum-Resistant: Here&#39;s How",
+      "link": "https://decrypt.co/385211/zcash-quantum-resistant-upgrade-mainnet",
+      "pubDate": "Tue, 15 Dec 2026 20:46:03 +0000",
+      "source": "Decrypt",
+      "snippet": "The Zcash Foundation released Zebra 8.0.0, setting the stage for Thursday&#39;s network upgrade, which introduces quantum-resistant signatures for transparent payments and begins retiring the cryptocurrency&#39;s older Sapling shielded privacy pool."
+    },
+    {
+      "title": "What Are Hash-Based Signatures? Crypto&#39;s Back-to-Basics Quantum Fix",
+      "link": "https://decrypt.co/resources/what-are-hash-based-signatures-cryptos-back-to-basics-quantum-fix",
+      "pubDate": "Sun, 13 Dec 2026 15:01:03 +0000",
+      "source": "Decrypt",
+      "snippet": "Hash-based signatures rely only on hash functions to resist quantum attacks. Zcash, Ethereum and Bitcoin developers all want to use them."
+    },
+    {
+      "title": "Zcash Activates Quantum-Resistant Signatures on Testnet as Mainnet Upgrade Nears",
+      "link": "https://decrypt.co/385001/zcash-activates-quantum-resistant-signatures-on-testnet-as-mainnet-upgrade-nears",
+      "pubDate": "Fri, 11 Dec 2026 12:37:49 +0000",
+      "source": "Decrypt",
+      "snippet": "Zcash&#39;s NU8 upgrade brings hash-based Bonsai addresses and freezes new deposits into its older Sapling pool, with no mainnet date yet set."
     }
   ],
-  "fetchedAt": "2026-12-15T13:43:05.804Z"
+  "fetchedAt": "2026-12-16T08:23:30.298Z"
 }
