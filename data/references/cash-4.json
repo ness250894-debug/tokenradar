@@ -3,6 +3,27 @@
   "tokenName": "CASH",
   "articles": [
     {
+      "title": "Major privacy coin debuts quantum defenses on its mainnet",
+      "link": "https://www.coindesk.com/tech/2026/12/17/major-privacy-coin-debuts-quantum-defenses-on-its-mainnet-with-a-catch",
+      "pubDate": "Thu, 17 Dec 2026 05:19:56 +0000",
+      "source": "CoinDesk",
+      "snippet": "Zcash's Network Upgrade 8 adds quantum-resistant protection to public wallets."
+    },
+    {
+      "title": "Zcash activates quantum-resistant payments in latest network upgrade",
+      "link": "https://cointelegraph.com/news/zcash-introduces-quantum-resistant-payments-nu8-mainnet-upgrade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "pubDate": "Thu, 17 Dec 2026 09:26:02 +0000",
+      "source": "CoinTelegraph",
+      "snippet": "Zcash holders can now move their funds to addresses secured by hash-based signatures as the network begins phasing out its older privacy pool."
+    },
+    {
+      "title": "Justin Drake urges Tornado Cash users to exit ‘over the coming days’",
+      "link": "https://cointelegraph.com/news/justin-drake-urges-tornado-cash-users-to-exit-over-the-coming-days?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "pubDate": "Thu, 17 Dec 2026 05:14:29 +0000",
+      "source": "CoinTelegraph",
+      "snippet": "Drake also revealed that a team of seven Ethereum Foundation experts had discovered a “much more devastating attack” on elliptic curve cryptography that it has yet to disclose publicly."
+    },
+    {
       "title": "Strategy admits STRC overissuance, eyes cash for Bitcoin downturns",
       "link": "https://cointelegraph.com/news/strategy-strc-overissued-cash-bitcoin-downturns?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "pubDate": "Wed, 16 Dec 2026 10:05:34 +0000",
@@ -15,21 +36,7 @@
       "pubDate": "Wed, 16 Dec 2026 08:07:29 +0000",
       "source": "CoinTelegraph",
       "snippet": "The foundation urged node operators to install Zebra 8.0.0 before Thursday’s NU8 upgrade, which will also halt new deposits into Sapling."
-    },
-    {
-      "title": "Zcash Is Preparing to Go Quantum-Resistant: Here&#39;s How",
-      "link": "https://decrypt.co/385211/zcash-quantum-resistant-upgrade-mainnet",
-      "pubDate": "Tue, 15 Dec 2026 20:46:03 +0000",
-      "source": "Decrypt",
-      "snippet": "The Zcash Foundation released Zebra 8.0.0, setting the stage for Thursday&#39;s network upgrade, which introduces quantum-resistant signatures for transparent payments and begins retiring the cryptocurrency&#39;s older Sapling shielded privacy pool."
-    },
-    {
-      "title": "What Are Hash-Based Signatures? Crypto&#39;s Back-to-Basics Quantum Fix",
-      "link": "https://decrypt.co/resources/what-are-hash-based-signatures-cryptos-back-to-basics-quantum-fix",
-      "pubDate": "Sun, 13 Dec 2026 15:01:03 +0000",
-      "source": "Decrypt",
-      "snippet": "Hash-based signatures rely only on hash functions to resist quantum attacks. Zcash, Ethereum and Bitcoin developers all want to use them."
     }
   ],
-  "fetchedAt": "2026-12-16T23:48:54.344Z"
+  "fetchedAt": "2026-12-17T21:44:22.525Z"
 }

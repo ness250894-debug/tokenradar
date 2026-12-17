@@ -3,6 +3,20 @@
   "tokenName": "Lighter",
   "articles": [
     {
+      "title": "S&P ranks Ethereum lowest risk for DeFi lending, ahead of Solana and Base",
+      "link": "https://cointelegraph.com/news/sp-ranks-ethereum-lowest-risk-defi-lending-solana-base?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "pubDate": "Thu, 17 Dec 2026 20:05:06 +0000",
+      "source": "CoinTelegraph",
+      "snippet": "S&P Global Ratings assessed four major blockchains, highlighting concerns over network security, reliability and centralization as DeFi faces market pressure."
+    },
+    {
+      "title": "Solana co-founder eyes quantum-resistant block finality in Q1 2027",
+      "link": "https://cointelegraph.com/news/solana-founder-q1-2027-quantum-resistant-consensus-finality?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "pubDate": "Thu, 17 Dec 2026 11:39:11 +0000",
+      "source": "CoinTelegraph",
+      "snippet": "The proposal would let validators use quantum-resistant signatures to prove block finality without changing how users sign transactions."
+    },
+    {
       "title": "Commodity markets split on 24/7 trading as crypto platforms gain ground",
       "link": "https://cointelegraph.com/news/commodity-markets-split-24-trading-crypto-platforms-gain-ground?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "pubDate": "Wed, 16 Dec 2026 21:19:53 +0000",
@@ -17,20 +31,6 @@
       "snippet": "The crypto industry’s push toward quantum resistance could also be shaped by what Relm’s CEO calls the “invisible hand of progress” — the availability of insurance coverage."
     },
     {
-      "title": "Rushing to quantum-safe wallets isn’t worth the risk, Ethereum dev says",
-      "link": "https://cointelegraph.com/news/rushing-to-quantum-safe-wallets-isnt-worth-the-risk-ethereum-dev-says?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "pubDate": "Wed, 16 Dec 2026 01:55:33 +0000",
-      "source": "CoinTelegraph",
-      "snippet": "Migrating to specialized post-quantum wallets carries risks, including the possibility of users locking themselves out of their accounts."
-    },
-    {
-      "title": "Ledger traces private key vulnerability to operating system bug",
-      "link": "https://cointelegraph.com/news/ledger-traces-private-key-vulnerability-operating-system-bug?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "pubDate": "Tue, 15 Dec 2026 12:49:58 +0000",
-      "source": "CoinTelegraph",
-      "snippet": "Ledger revealed that a programming error produced predictable values used in digital signatures, allowing attackers to potentially recover private keys."
-    },
-    {
       "title": "From Reading Lips to Guessing PINs: GPT-6.3 Astra Is Getting Creepy",
       "link": "https://decrypt.co/385260/reading-lips-guessing-pins-gpt-6-3-astra-getting-creepy",
       "pubDate": "Wed, 16 Dec 2026 22:15:02 +0000",
@@ -38,5 +38,5 @@
       "snippet": "Early experiments suggest OpenAI&#39;s newest model can infer information hidden from cameras, raising privacy concerns even as blind tests expose the limitations of its much hyped ability to read lips."
     }
   ],
-  "fetchedAt": "2026-12-16T23:48:54.330Z"
+  "fetchedAt": "2026-12-17T21:44:22.511Z"
 }
