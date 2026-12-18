@@ -3,6 +3,20 @@
   "tokenName": "TAC",
   "articles": [
     {
+      "title": "Bitcoin developers pitch 'Waystone' to guard against quantum computers",
+      "link": "https://www.coindesk.com/tech/2026/12/18/bitcoin-developers-pitch-waystone-to-guard-against-quantum-computers",
+      "pubDate": "Fri, 18 Dec 2026 05:30:56 +0000",
+      "source": "CoinDesk",
+      "snippet": "The draft pairs a stronger elliptic curve with an optional hash-based backup designed to keep future quantum attacks from breaking signatures."
+    },
+    {
+      "title": "Bitcoin developers unveil ‘Waystone’ to protect BTC from quantum theft",
+      "link": "https://cointelegraph.com/news/bitcoin-developers-controversial-quantum-security-plan-waystone?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "pubDate": "Fri, 18 Dec 2026 09:54:19 +0000",
+      "source": "CoinTelegraph",
+      "snippet": "The revised proposal would give Bitcoin users more control over how they protect their funds against future quantum computing attacks."
+    },
+    {
       "title": "Fireblocks claims its security tool prevented $500M in potential crypto theft",
       "link": "https://cointelegraph.com/news/fireblocks-api-system-prevented-500m-crypto-theft?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "pubDate": "Thu, 17 Dec 2026 12:30:46 +0000",
@@ -22,21 +36,7 @@
       "pubDate": "Thu, 17 Dec 2026 16:26:58 +0000",
       "source": "Decrypt",
       "snippet": "Justin Drake said Binance was moving into “bunker mode” and urged Tornado Cash users to withdraw within days as AI accelerates research into breaking the cryptography that protects crypto wallets."
-    },
-    {
-      "title": "Chinese Researcher Uses OpenAI to Attack Bitcoin&#39;s Cryptography—Should Holders Be Worried?",
-      "link": "https://decrypt.co/385258/chinese-researcher-uses-openai-attack-bitcoin-cryptography",
-      "pubDate": "Wed, 16 Dec 2026 20:36:03 +0000",
-      "source": "Decrypt",
-      "snippet": "A Tsinghua researcher says GPT-6.3 Astra found a new way to attack the mathematics behind Bitcoin&#39;s signatures without quantum computers. The method is still slower than existing attacks on Bitcoin."
-    },
-    {
-      "title": "US Justice Department Hit by AI-Powered Hackers Exploiting Microsoft Flaw",
-      "link": "https://decrypt.co/385250/justice-department-ai-powered-hack-microsoft-flaw",
-      "pubDate": "Wed, 16 Dec 2026 18:19:29 +0000",
-      "source": "Decrypt",
-      "snippet": "The Justice Department&#39;s emergency communications system reportedly fell victim to a growing wave of AI-assisted cyberattacks that has already compromised government and corporate servers across dozens of countries."
     }
   ],
-  "fetchedAt": "2026-12-17T21:44:22.527Z"
+  "fetchedAt": "2026-12-18T21:32:15.744Z"
 }

@@ -1,0 +1,63 @@
+{
+  "id": "anthropic-xstock",
+  "symbol": "antx",
+  "name": "Anthropic xStock",
+  "market": {
+    "price": 153.71,
+    "marketCap": 33766985,
+    "marketCapRank": 479,
+    "volume24h": 3637531,
+    "high24h": 154.84,
+    "low24h": 136.54,
+    "priceChange24h": 12.03657,
+    "priceChange7d": 26.8628,
+    "priceChange30d": 0,
+    "priceChange1y": 0,
+    "ath": 154.84,
+    "athChangePercentage": -0.73228,
+    "athDate": "2026-12-18T20:56:30.000Z",
+    "atl": 74.56,
+    "atlDate": "2026-11-25T14:45:30.000Z",
+    "circulatingSupply": 219680.56173441975,
+    "totalSupply": 28502638.639461983,
+    "maxSupply": null,
+    "fdv": 4381125793
+  },
+  "lastMarketUpdate": "2026-12-18T21:17:55.000Z",
+  "imageUrl": "https://coin-images.coingecko.com/coins/images/102180104/large/ANTx.png?1793861573",
+  "description": "",
+  "categories": [
+    "Tokenized Assets",
+    "BNB Chain Ecosystem",
+    "Solana Ecosystem",
+    "Arbitrum Ecosystem",
+    "Tokenized Stocks",
+    "Ethereum Ecosystem",
+    "Optimism Ecosystem",
+    "Real World Assets (RWA)",
+    "Mantle Ecosystem",
+    "TON Ecosystem",
+    "X Layer Ecosystem",
+    "Ink Ecosystem",
+    "HyperEVM Ecosystem",
+    "BackedFi xStocks Ecosystem",
+    "Monad Ecosystem"
+  ],
+  "genesisDate": null,
+  "links": {
+    "website": "https://xstocks.fi",
+    "github": null,
+    "reddit": null,
+    "explorer": "https://arbiscan.io/token/0x909369940f22dC1c143aC78753A33f41597138B1"
+  },
+  "community": {
+    "twitterFollowers": null,
+    "redditSubscribers": null
+  },
+  "developer": {
+    "githubStars": null,
+    "githubForks": null,
+    "commits4Weeks": null
+  },
+  "fetchedAt": "2026-12-18T21:19:00.641Z"
+}

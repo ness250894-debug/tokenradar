@@ -3,6 +3,13 @@
   "tokenName": "Provenance Blockchain",
   "articles": [
     {
+      "title": "Bitcoin developers pitch 'Waystone' to guard against quantum computers",
+      "link": "https://www.coindesk.com/tech/2026/12/18/bitcoin-developers-pitch-waystone-to-guard-against-quantum-computers",
+      "pubDate": "Fri, 18 Dec 2026 05:30:56 +0000",
+      "source": "CoinDesk",
+      "snippet": "The draft pairs a stronger elliptic curve with an optional hash-based backup designed to keep future quantum attacks from breaking signatures."
+    },
+    {
       "title": "Zcash activates quantum-resistant payments in latest network upgrade",
       "link": "https://cointelegraph.com/news/zcash-introduces-quantum-resistant-payments-nu8-mainnet-upgrade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "pubDate": "Thu, 17 Dec 2026 09:26:02 +0000",
@@ -10,5 +17,5 @@
       "snippet": "Zcash holders can now move their funds to addresses secured by hash-based signatures as the network begins phasing out its older privacy pool."
     }
   ],
-  "fetchedAt": "2026-12-17T21:44:22.513Z"
+  "fetchedAt": "2026-12-18T21:32:15.734Z"
 }
