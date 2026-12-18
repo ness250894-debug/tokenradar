@@ -5,13 +5,15 @@
   "imageUrl": "https://coin-images.coingecko.com/coins/images/54809/large/ACRED.png?1741801356",
   "description": "This feeder fund invests in the Apollo Diversified Credit Fund (\"Underlying Fund\") which seeks to generate a return comprised of both current income and capital appreciation, emphasizing current income with low volatility and low correlation to the broader markets.\n\n✓ Seasoned Asset Manager: Apollo draws on 30+ years of experience, aiming to achieve attractive returns across the risk spectrum through proprietary origination, credit strategies, and a flexible approach to borrower needs.(1)\n\n✓ Historical Track Record of Outperformance: A diversified, global credit strategy with potential for enhanced income and attractive risk-adjusted returns across various market cycles.\n\n✓ 0% Performance Fee\n\n✓ $0 Redemptions\n\n✓ Pricing Transparency: Daily pricing transparency and daily liquidity.(2)\n\nThe Underlying Fund takes a multi-asset private and public credit approach centered around five key pillars:\n\n✓ Corporate Direct Lending: Targets large scale corporate originations and sponsor-backed issuers of first lien, senior secured and unitranche loans, utilizing Apollo’s proprietary sourcing channel.\n\n✓ Asset-Backed Lending: Focuses on agile deployment of capital into origination and proprietary sourcing channels across a broad mandate of asset-backed investments, with a focus on investments collateralized by tangible investments.\n\n✓ Performing Credit: Primarily pursues liquid, performing senior secured corporate credits to generate total return.\n\n✓ Dislocated Credit: Seeks to use contingent capital to tactically pursue “dislocated” credit opportunities such as stressed, performing assets that sell-off due to technical and/or non-fundamental reasons.\n\n✓ Structured Credit: Focuses on structured credit opportunities across diverse asset types, vintages, maturities, jurisdictions, and capital structure priorities (for example, CLOs, residential, and commercial mortgage backed securities among others).9\n\n\n\n(1) Diversification does not ensure profit or protect against loss.\n(2) Investment performance is not guaranteed and is subject to market risks.",
   "categories": [
+    "Tokenized Assets",
     "Solana Ecosystem",
     "Avalanche Ecosystem",
     "Polygon Ecosystem",
     "Ethereum Ecosystem",
     "Aptos Ecosystem",
     "Real World Assets (RWA)",
-    "Ink Ecosystem"
+    "Ink Ecosystem",
+    "Securitize Ecosystem"
   ],
   "genesisDate": null,
   "links": {
@@ -21,25 +23,25 @@
     "explorer": "https://etherscan.io/token/0x17418038ecF73BA4026c4f428547BF099706F27B"
   },
   "market": {
-    "price": 1112.67,
-    "marketCap": 76685786,
-    "marketCapRank": 275,
+    "price": 1112.35,
+    "marketCap": 76664171,
+    "marketCapRank": 278,
     "volume24h": 0,
-    "high24h": 1112.78,
-    "low24h": 1112.6,
-    "priceChange24h": 0.071,
-    "priceChange7d": -0.0557,
-    "priceChange30d": 0.0071,
-    "priceChange1y": 2.7833,
+    "high24h": 1112.61,
+    "low24h": 1112.06,
+    "priceChange24h": -0.02998,
+    "priceChange7d": -0.06277,
+    "priceChange30d": -0.03832,
+    "priceChange1y": 2.81169,
     "ath": 1123.79,
-    "athChangePercentage": -0.98951,
+    "athChangePercentage": -1.01742,
     "athDate": "2026-09-11T12:40:00.000Z",
     "atl": 1004.33,
     "atlDate": "2025-04-09T06:50:03.000Z",
     "circulatingSupply": 68920.773918,
     "totalSupply": 68920.773918,
     "maxSupply": null,
-    "fdv": 76685786
+    "fdv": 76664171
   },
   "community": {
     "twitterFollowers": null,
@@ -50,6 +52,6 @@
     "githubForks": null,
     "commits4Weeks": null
   },
-  "fetchedAt": "2026-11-27T01:10:18.663Z",
-  "lastMarketUpdate": "2026-12-17T21:29:41.000Z"
+  "fetchedAt": "2026-12-18T21:21:31.897Z",
+  "lastMarketUpdate": "2026-12-18T21:20:49.000Z"
 }
