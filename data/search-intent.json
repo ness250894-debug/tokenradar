@@ -3,12 +3,12 @@
   "version": 1,
   "summary": {
     "generatedAt": "2026-12-18T21:32:16.357Z",
-    "tokenCount": 514,
+    "tokenCount": 512,
     "topIntents": [
       {
         "intent": "risk",
         "label": "Risk check",
-        "tokenCount": 235,
+        "tokenCount": 234,
         "avgScore": 78
       },
       {
@@ -32,8 +32,8 @@
       {
         "intent": "ai",
         "label": "AI crypto",
-        "tokenCount": 41,
-        "avgScore": 82
+        "tokenCount": 40,
+        "avgScore": 81
       },
       {
         "intent": "airdrop",
@@ -3359,82 +3359,6 @@
         "Arweave scam check",
         "Arweave AI crypto",
         "Arweave AI agent"
-      ],
-      "sourceSignals": [
-        "TokenRadar keyword templates",
-        "Cached CoinGecko market and supply data",
-        "TokenRadar risk and narrative metrics",
-        "Local TGE records when available"
-      ],
-      "computedAt": "2026-12-18T21:32:16.357Z"
-    },
-    "astar": {
-      "tokenId": "astar",
-      "tokenName": "Astar",
-      "symbol": "astr",
-      "attentionScore": 46,
-      "attentionLabel": "Watch",
-      "hypeScore": 41,
-      "fundamentalsScore": 46,
-      "supplyRiskScore": 8,
-      "classification": "Organic Interest",
-      "primaryIntent": "risk",
-      "intentMix": [
-        {
-          "intent": "risk",
-          "label": "Risk check",
-          "score": 82,
-          "queries": [
-            "Astar risks",
-            "is Astar safe",
-            "Astar scam check"
-          ]
-        },
-        {
-          "intent": "prediction",
-          "label": "Price prediction",
-          "score": 58,
-          "queries": [
-            "Astar price prediction 2026",
-            "Astar price prediction today",
-            "ASTR price target"
-          ]
-        },
-        {
-          "intent": "buying",
-          "label": "Buying access",
-          "score": 24,
-          "queries": [
-            "how to buy Astar",
-            "where to buy Astar",
-            "ASTR crypto exchange"
-          ]
-        },
-        {
-          "intent": "supply",
-          "label": "Unlock / supply",
-          "score": 19,
-          "queries": [
-            "Astar token unlock",
-            "Astar circulating supply",
-            "Astar tokenomics"
-          ]
-        }
-      ],
-      "drivers": [
-        "30-day move of -25.5% keeps medium-term forecasts relevant.",
-        "Category mapping points to an active crypto narrative."
-      ],
-      "cautions": [
-        "Risk score is 9/10, so attention should be treated as speculative.",
-        "Price remains deeply below all-time high, which can attract recovery searches without confirming trend quality."
-      ],
-      "queryExamples": [
-        "Astar risks",
-        "is Astar safe",
-        "Astar scam check",
-        "Astar price prediction 2026",
-        "Astar price prediction today"
       ],
       "sourceSignals": [
         "TokenRadar keyword templates",
@@ -36874,85 +36798,6 @@
         "Velo scam check",
         "Velo RWA crypto",
         "Velo tokenized asset"
-      ],
-      "sourceSignals": [
-        "TokenRadar keyword templates",
-        "Cached CoinGecko market and supply data",
-        "TokenRadar risk and narrative metrics",
-        "Local TGE records when available"
-      ],
-      "computedAt": "2026-12-18T21:32:16.357Z"
-    },
-    "velvet": {
-      "tokenId": "velvet",
-      "tokenName": "Velvet",
-      "symbol": "velvet",
-      "attentionScore": 78,
-      "attentionLabel": "Hot",
-      "hypeScore": 76,
-      "fundamentalsScore": 54,
-      "supplyRiskScore": 63,
-      "classification": "Narrative Rotation",
-      "primaryIntent": "ai",
-      "intentMix": [
-        {
-          "intent": "ai",
-          "label": "AI crypto",
-          "score": 88,
-          "queries": [
-            "Velvet AI crypto",
-            "Velvet AI agent",
-            "VELVET AI token"
-          ]
-        },
-        {
-          "intent": "meme",
-          "label": "Meme attention",
-          "score": 84,
-          "queries": [
-            "Velvet meme coin",
-            "Velvet price prediction",
-            "is Velvet worth buying"
-          ]
-        },
-        {
-          "intent": "risk",
-          "label": "Risk check",
-          "score": 82,
-          "queries": [
-            "Velvet risks",
-            "is Velvet safe",
-            "Velvet scam check"
-          ]
-        },
-        {
-          "intent": "supply",
-          "label": "Unlock / supply",
-          "score": 66,
-          "queries": [
-            "Velvet token unlock",
-            "Velvet circulating supply",
-            "Velvet tokenomics"
-          ]
-        }
-      ],
-      "drivers": [
-        "30-day move of 43.1% keeps medium-term forecasts relevant.",
-        "24h volume equals 7.5% of market cap, so liquidity is visible.",
-        "Category mapping points to an active crypto narrative.",
-        "AI-related categories match current AI crypto search behavior."
-      ],
-      "cautions": [
-        "Risk score is 8/10, so attention should be treated as speculative.",
-        "FDV or supply gap suggests unlock/sell-pressure checks matter.",
-        "Price remains deeply below all-time high, which can attract recovery searches without confirming trend quality."
-      ],
-      "queryExamples": [
-        "Velvet AI crypto",
-        "Velvet AI agent",
-        "VELVET AI token",
-        "Velvet meme coin",
-        "Velvet price prediction"
       ],
       "sourceSignals": [
         "TokenRadar keyword templates",
