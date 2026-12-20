@@ -17,7 +17,9 @@
     "Real World Assets (RWA)",
     "Tempo Ecosystem",
     "Tokenized Treasuries",
-    "Tokenized Money Market Fund (MMFs)"
+    "Securitize Ecosystem",
+    "Tokenized Money Market Fund (MMFs)",
+    "ADI Chain Ecosystem"
   ],
   "genesisDate": null,
   "links": {
@@ -29,7 +31,7 @@
   "market": {
     "price": 1,
     "marketCap": 2380888062,
-    "marketCapRank": 36,
+    "marketCapRank": 34,
     "volume24h": 0,
     "high24h": 1,
     "low24h": 1,
@@ -42,8 +44,8 @@
     "athDate": "2025-02-11T21:00:10.000Z",
     "atl": 1,
     "atlDate": "2026-07-23T07:25:00.000Z",
-    "circulatingSupply": 2380888061.877649,
-    "totalSupply": 2380888061.877649,
+    "circulatingSupply": 2380888061.8776493,
+    "totalSupply": 2380888061.8776493,
     "maxSupply": null,
     "fdv": 2380888062
   },
@@ -56,6 +58,6 @@
     "githubForks": null,
     "commits4Weeks": null
   },
-  "fetchedAt": "2026-11-28T00:44:09.786Z",
-  "lastMarketUpdate": "2026-12-19T20:33:54.000Z"
+  "fetchedAt": "2026-12-20T20:48:21.501Z",
+  "lastMarketUpdate": "2026-12-20T20:47:55.000Z"
 }

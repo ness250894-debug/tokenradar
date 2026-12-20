@@ -10,7 +10,8 @@
     "Layer 1 (L1)",
     "DePIN",
     "Bittensor Ecosystem",
-    "Polychain Capital Portfolio"
+    "Polychain Capital Portfolio",
+    "Quantum-Resistant"
   ],
   "genesisDate": null,
   "links": {
@@ -20,25 +21,25 @@
     "explorer": "https://taostats.io/"
   },
   "market": {
-    "price": 176.6,
-    "marketCap": 2071709835,
-    "marketCapRank": 40,
-    "volume24h": 119335576,
-    "high24h": 182.21,
-    "low24h": 162.3,
-    "priceChange24h": 8.20177,
-    "priceChange7d": 20.9915,
-    "priceChange30d": -8.826,
-    "priceChange1y": -21.6627,
+    "price": 172.67,
+    "marketCap": 2025294402,
+    "marketCapRank": 39,
+    "volume24h": 77401026,
+    "high24h": 179.83,
+    "low24h": 170.46,
+    "priceChange24h": -2.05785,
+    "priceChange7d": 15.91142,
+    "priceChange30d": -2.17866,
+    "priceChange1y": -24.80134,
     "ath": 757.6,
-    "athChangePercentage": -76.68949,
+    "athChangePercentage": -77.20849,
     "athDate": "2024-03-07T10:45:36.000Z",
     "atl": 30.83,
     "atlDate": "2023-05-14T00:57:53.000Z",
     "circulatingSupply": 11733079.376417076,
     "totalSupply": 11733079.376417076,
     "maxSupply": 21000000,
-    "fdv": 2071709835
+    "fdv": 2025294402
   },
   "community": {
     "twitterFollowers": null,
@@ -49,6 +50,6 @@
     "githubForks": null,
     "commits4Weeks": null
   },
-  "fetchedAt": "2026-11-28T00:43:50.936Z",
-  "lastMarketUpdate": "2026-12-19T20:33:54.000Z"
+  "fetchedAt": "2026-12-20T20:48:02.989Z",
+  "lastMarketUpdate": "2026-12-20T20:46:56.000Z"
 }

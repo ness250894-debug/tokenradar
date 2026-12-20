@@ -6,36 +6,39 @@
   "description": "Canton Coin (CC), the network’s native utility token, was designed to reward real network usage over speculation. It aligns the success of the network with the participants who make it work, fairly rewarding app builders and app users, as well as those operating decentralized infrastructure. The result is a fundamentally different model where rewards flow to those creating value through real activity, not only miners or early investors.\n",
   "categories": [
     "Smart Contract Platform",
+    "BNB Chain Ecosystem",
+    "Solana Ecosystem",
     "Layer 1 (L1)",
-    "Privacy Blockchain"
+    "Privacy Blockchain",
+    "HyperEVM Ecosystem"
   ],
   "genesisDate": null,
   "links": {
     "website": "https://www.canton.network/",
     "github": null,
     "reddit": null,
-    "explorer": null
+    "explorer": "https://bscscan.com/token/0x7d73496D792FA2C8144788E88217fA4e9a7E18ea"
   },
   "market": {
-    "price": 0.078044,
-    "marketCap": 3141258235,
+    "price": 0.076263,
+    "marketCap": 3069937314,
     "marketCapRank": 25,
-    "volume24h": 6173274,
-    "high24h": 0.079345,
-    "low24h": 0.075884,
-    "priceChange24h": 2.32979,
-    "priceChange7d": 11.1226,
-    "priceChange30d": -4.9336,
-    "priceChange1y": 1.3181,
+    "volume24h": 4129800,
+    "high24h": 0.079101,
+    "low24h": 0.075435,
+    "priceChange24h": -2.25974,
+    "priceChange7d": 8.21166,
+    "priceChange30d": 2.85809,
+    "priceChange1y": -24.42203,
     "ath": 0.194152,
-    "athChangePercentage": -59.80242,
+    "athChangePercentage": -60.7197,
     "athDate": "2026-02-03T00:02:08.000Z",
     "atl": 0.059024,
     "atlDate": "2025-12-06T02:32:09.000Z",
-    "circulatingSupply": 40250068710.09996,
-    "totalSupply": 40250068710.09996,
+    "circulatingSupply": 40254430032.50998,
+    "totalSupply": 40254430032.50998,
     "maxSupply": null,
-    "fdv": 3141258235
+    "fdv": 3069937314
   },
   "community": {
     "twitterFollowers": null,
@@ -46,6 +49,6 @@
     "githubForks": null,
     "commits4Weeks": null
   },
-  "fetchedAt": "2026-11-28T22:58:01.832Z",
-  "lastMarketUpdate": "2026-12-19T20:33:54.000Z"
+  "fetchedAt": "2026-12-20T20:49:24.492Z",
+  "lastMarketUpdate": "2026-12-20T20:48:56.000Z"
 }
