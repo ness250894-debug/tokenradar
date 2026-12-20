@@ -1,0 +1,53 @@
+{
+  "id": "energy-substantiation-wti-crude-oil",
+  "symbol": "wtic",
+  "name": "Energy Substantiation WTI Crude Oil",
+  "market": {
+    "price": 1933.53,
+    "marketCap": 229275226,
+    "marketCapRank": 132,
+    "volume24h": 827.71,
+    "high24h": 1933.53,
+    "low24h": 80.64,
+    "priceChange24h": 2292.32006,
+    "priceChange7d": 0,
+    "priceChange30d": 0,
+    "priceChange1y": 0,
+    "ath": 1933.53,
+    "athChangePercentage": 0,
+    "athDate": "2026-12-20T08:53:50.000Z",
+    "atl": 80.31,
+    "atlDate": "2026-12-18T12:40:00.000Z",
+    "circulatingSupply": 118578.43794199999,
+    "totalSupply": 119405.955815,
+    "maxSupply": null,
+    "fdv": 230875258
+  },
+  "lastMarketUpdate": "2026-12-20T20:45:44.000Z",
+  "imageUrl": "https://coin-images.coingecko.com/coins/images/102180720/large/token-logo-200.png?1797578233",
+  "description": "WTIC is an RWA token, physically backed 1:1 by barrels of West Texas Intermediate (WTI) crude oil. The oil is held in bailment by partner suppliers of Energy Substantiation, the token issuer, and documented by Volumetric Energy Receipts held and audited via an independent custodian, High Ridge Trust. Eligible participants can mint or redeem WTIC at a daily WTI reference price on U.S. business days, with redemption offered via cash equivalent or via physical delivery for qualified entities.",
+  "categories": [
+    "Tokenized Assets",
+    "Solana Ecosystem",
+    "Ethereum Ecosystem",
+    "Real World Assets (RWA)",
+    "Tokenized Commodities"
+  ],
+  "genesisDate": null,
+  "links": {
+    "website": "https://www.energysubstantiation.com",
+    "github": null,
+    "reddit": null,
+    "explorer": "https://etherscan.io/token/0x709ab533D18e652eCd56423d71c0241A0ee56a3b"
+  },
+  "community": {
+    "twitterFollowers": null,
+    "redditSubscribers": null
+  },
+  "developer": {
+    "githubStars": null,
+    "githubForks": null,
+    "commits4Weeks": null
+  },
+  "fetchedAt": "2026-12-20T20:46:59.559Z"
+}

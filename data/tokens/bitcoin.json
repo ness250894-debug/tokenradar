@@ -16,31 +16,31 @@
   ],
   "genesisDate": "2009-01-03",
   "links": {
-    "website": "http://www.bitcoin.org",
+    "website": "https://www.bitcoin.org",
     "github": "https://github.com/bitcoin/bitcoin",
     "reddit": "https://www.reddit.com/r/Bitcoin/",
     "explorer": "https://mempool.space/"
   },
   "market": {
-    "price": 47015,
-    "marketCap": 945713843650,
+    "price": 46739,
+    "marketCap": 940529481391,
     "marketCapRank": 1,
-    "volume24h": 21772653612,
-    "high24h": 47397,
-    "low24h": 45490,
-    "priceChange24h": 3.1031,
-    "priceChange7d": -1.6104,
-    "priceChange30d": -25.351,
-    "priceChange1y": -46.1828,
+    "volume24h": 16413002214,
+    "high24h": 47280,
+    "low24h": 46059,
+    "priceChange24h": -0.5087,
+    "priceChange7d": -2.52889,
+    "priceChange30d": -20.10742,
+    "priceChange1y": -46.99257,
     "ath": 126080,
-    "athChangePercentage": -62.71015,
+    "athChangePercentage": -62.92909,
     "athDate": "2025-10-06T10:57:42.000Z",
     "atl": 67.81,
     "atlDate": "2013-07-05T16:00:00.000Z",
     "circulatingSupply": 20124390.625,
     "totalSupply": 20124390.625,
     "maxSupply": 21000000,
-    "fdv": 945713843650
+    "fdv": 940529481391
   },
   "community": {
     "twitterFollowers": null,
@@ -51,6 +51,6 @@
     "githubForks": null,
     "commits4Weeks": null
   },
-  "fetchedAt": "2026-11-28T00:43:25.736Z",
-  "lastMarketUpdate": "2026-12-19T20:33:54.000Z"
+  "fetchedAt": "2026-12-20T20:47:37.322Z",
+  "lastMarketUpdate": "2026-12-20T20:46:56.000Z"
 }
