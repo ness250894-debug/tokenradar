@@ -1,7 +1,10 @@
+import * as net from "net";
 import { describe, expect, it, vi } from "vitest";
 import {
   buildTelegramMediaCaption,
   buildTelegramResearchFooter,
+  createTelegramApi,
+  createTelegramHttpsAgent,
   createTelegramResearchKeyboard,
   createTelegramTransportRetryTransformer,
   getTelegramHtmlTextLength,
@@ -86,6 +89,48 @@ describe("isTelegramCreateOutcomeUnknownError", () => {
     expect(isTelegramCreateOutcomeUnknownError(mixedAggregateError)).toBe(true);
   });
 
+  it("treats explicit connect-phase ETIMEDOUT and connect AggregateErrors as pre-connect, but not read timeouts", () => {
+    const connectTimeout = Object.assign(new Error("Network request for 'sendPhoto' failed!"), {
+      name: "HttpError",
+      error: Object.assign(new Error("request to https://api.telegram.org/bot123:SECRET/sendPhoto failed, reason: connect ETIMEDOUT"), {
+        code: "ETIMEDOUT",
+        erroredSysCall: "connect",
+      }),
+    });
+    const aggregateConnectTimeout = Object.assign(new Error("Network request for 'sendPhoto' failed!"), {
+      name: "HttpError",
+      error: Object.assign(new Error("request to https://api.telegram.org/bot123:SECRET/sendPhoto failed, reason:"), {
+        code: "ETIMEDOUT",
+        cause: Object.assign(new Error(""), {
+          errors: [
+            Object.assign(new Error("connect ETIMEDOUT 2001:67c:4e8:f004::9:443"), {
+              code: "ETIMEDOUT",
+              syscall: "connect",
+            }),
+            Object.assign(new Error("connect ECONNREFUSED 149.154.167.220:443"), {
+              code: "ECONNREFUSED",
+              syscall: "connect",
+            }),
+          ],
+        }),
+      }),
+    });
+    const readTimeout = Object.assign(new Error("Network request for 'sendPhoto' failed!"), {
+      name: "HttpError",
+      error: Object.assign(new Error("request to https://api.telegram.org/bot123:SECRET/sendPhoto failed, reason: read ETIMEDOUT"), {
+        code: "ETIMEDOUT",
+        erroredSysCall: "read",
+      }),
+    });
+
+    expect(isPreConnectTelegramTransportError(connectTimeout)).toBe(true);
+    expect(isTelegramCreateOutcomeUnknownError(connectTimeout)).toBe(false);
+    expect(isPreConnectTelegramTransportError(aggregateConnectTimeout)).toBe(true);
+    expect(isTelegramCreateOutcomeUnknownError(aggregateConnectTimeout)).toBe(false);
+    expect(isPreConnectTelegramTransportError(readTimeout)).toBe(false);
+    expect(isTelegramCreateOutcomeUnknownError(readTimeout)).toBe(true);
+  });
+
   it("does not treat ordinary nested errors or unrelated 5xx-looking numbers as ambiguous", () => {
     expect(isTelegramCreateOutcomeUnknownError({
       error_code: 400,
@@ -150,6 +195,46 @@ describe("createTelegramTransportRetryTransformer", () => {
     expect(err.message).toContain("ECONNRESET");
     expect(err.message).toContain("https://api.telegram.org/bot[REDACTED]/sendPoll");
     expect(err.message).not.toContain("123456:ABC_SECRET");
+  });
+
+  it("retries connect-phase ETIMEDOUT FetchErrors and captures raw AggregateError causes via TelegramHttpsAgent", async () => {
+    const server = net.createServer();
+    await new Promise<void>((resolve) => server.listen(0, "127.0.0.1", resolve));
+    const port = (server.address() as net.AddressInfo).port;
+    await new Promise<void>((resolve) => server.close(() => resolve()));
+
+    let lookupAttempts = 0;
+    const agent = createTelegramHttpsAgent({
+      keepAlive: false,
+      lookup: (_hostname, _options, callback) => {
+        lookupAttempts += 1;
+        // Returning multiple loopback entries forces Node's autoSelectFamily path to emit
+        // an AggregateError with an empty message that node-fetch strips on FetchError.
+        callback(null, [
+          { address: "127.0.0.1", family: 4 },
+          { address: "127.0.0.1", family: 4 },
+        ]);
+      },
+    });
+    const api = createTelegramApi("123456:SECRET_TOKEN", {
+      apiRoot: `https://api.telegram.org:${port}`,
+      agent,
+      retryBaseDelayMs: 0,
+    });
+
+    let thrown: unknown;
+    try {
+      await api.sendMessage("@tokenradar", "Test");
+    } catch (error) {
+      thrown = error;
+    }
+
+    expect(lookupAttempts).toBe(3);
+    expect(isTelegramCreateOutcomeUnknownError(thrown)).toBe(false);
+    expect(thrown).toBeInstanceOf(Error);
+    const err = thrown as Error;
+    expect(err.message).toContain("ECONNREFUSED");
+    expect(err.message).not.toContain("123456:SECRET_TOKEN");
   });
 });
 import { getTelegramFooter, SOCIAL_PLATFORM_LIMITS } from "../src/lib/config";

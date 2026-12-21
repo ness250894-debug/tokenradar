@@ -59,7 +59,7 @@
     "@aws-sdk/client-s3": "^3.1110.0",
     "@coingecko/coingecko-typescript": "^8.0.0",
     "@next/third-parties": "^16.4.3",
-    "@remotion/cli": "4.0.523",
+    "@remotion/cli": "4.0.551",
 
     "@tailwindcss/postcss": "^4.3.3",
     "@tailwindcss/typography": "^0.5.20",
@@ -79,7 +79,7 @@
     "react-dom": "^19.3.0",
     "react-markdown": "^10.1.0",
     "recharts": "^3.10.1",
-    "remotion": "4.0.523",
+    "remotion": "4.0.551",
     "rss-parser": "^3.13.0",
     "sharp": "^0.35.5",
     "tailwindcss": "^4.3.1",
@@ -129,7 +129,7 @@
     "satori": "^0.63.2",
     "tsx": "^4.23.13",
     "typescript": "^6",
-    "vite": "8.3.5",
+    "vite": "^8.4.5",
     "vitest": "^5.0.5",
     "wrangler": "^4.131.0"
   }
