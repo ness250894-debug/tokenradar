@@ -220,8 +220,8 @@ export function redactSensitiveText(text: string): string {
     "[REDACTED:PRIVATE_KEY]",
   );
   redacted = redacted.replace(
-    /https:\/\/api\.telegram\.org\/bot[0-9A-Za-z:_-]+/gi,
-    "https://api.telegram.org/bot[REDACTED]",
+    /(https:\/\/api\.telegram\.org(?::\d+)?)\/bot[0-9A-Za-z:_-]+/gi,
+    "$1/bot[REDACTED]",
   );
   redacted = redacted.replace(
     /([?&](?:api[_-]?key|client_secret|key|refresh_token|token)=)([^&\s]+)/gi,
