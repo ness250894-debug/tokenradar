@@ -1,0 +1,53 @@
+{
+  "id": "anthropic-bstocks-tokenized-stock",
+  "symbol": "antb",
+  "name": "Anthropic (bStocks Tokenized Stock)",
+  "market": {
+    "price": 147.97,
+    "marketCap": 32361890,
+    "marketCapRank": 486,
+    "volume24h": 28927264,
+    "high24h": 152.88,
+    "low24h": 136.71,
+    "priceChange24h": -2.28746,
+    "priceChange7d": 17.876,
+    "priceChange30d": 0,
+    "priceChange1y": 0,
+    "ath": 157.7,
+    "athChangePercentage": -6.16678,
+    "athDate": "2026-12-18T21:20:20.000Z",
+    "atl": 74.99,
+    "atlDate": "2026-11-25T14:46:20.000Z",
+    "circulatingSupply": 218698.70942306,
+    "totalSupply": 194866.53992552,
+    "maxSupply": null,
+    "fdv": 28835330
+  },
+  "lastMarketUpdate": "2026-12-21T23:48:52.000Z",
+  "imageUrl": "https://coin-images.coingecko.com/coins/images/102180413/large/antb.png?1795575609",
+  "description": "",
+  "categories": [
+    "Tokenized Assets",
+    "BNB Chain Ecosystem",
+    "Tokenized Stocks",
+    "Real World Assets (RWA)",
+    "bStocks Ecosystem"
+  ],
+  "genesisDate": null,
+  "links": {
+    "website": "https://www.bstocks.finance/",
+    "github": null,
+    "reddit": null,
+    "explorer": "https://bscscan.com/token/0x38dd26788cf2d901e3abf04efe3007d459d0fc53"
+  },
+  "community": {
+    "twitterFollowers": null,
+    "redditSubscribers": null
+  },
+  "developer": {
+    "githubStars": null,
+    "githubForks": null,
+    "commits4Weeks": null
+  },
+  "fetchedAt": "2026-12-21T23:49:44.120Z"
+}
