@@ -3,32 +3,34 @@
   "symbol": "xten",
   "name": "Extended",
   "market": {
-    "price": 0.170864,
-    "marketCap": 51259147,
-    "marketCapRank": 357,
-    "volume24h": 1840817,
-    "high24h": 0.179782,
-    "low24h": 0.164461,
-    "priceChange24h": 0.98822,
-    "priceChange7d": 26.7096,
+    "price": 0.168079,
+    "marketCap": 50423625,
+    "marketCapRank": 368,
+    "volume24h": 2754590,
+    "high24h": 0.17552,
+    "low24h": 0.151346,
+    "priceChange24h": -3.05002,
+    "priceChange7d": 25.83187,
     "priceChange30d": 0,
     "priceChange1y": 0,
     "ath": 0.189859,
-    "athChangePercentage": -10.00484,
+    "athChangePercentage": -11.47176,
     "athDate": "2026-12-19T17:20:50.000Z",
     "atl": 0.088199,
     "atlDate": "2026-12-06T03:07:50.000Z",
     "circulatingSupply": 300000000,
-    "totalSupply": 990539150.718288,
+    "totalSupply": 990526047.447219,
     "maxSupply": 1000000000,
-    "fdv": 169247307
+    "fdv": 166486379
   },
-  "lastMarketUpdate": "2026-12-21T23:48:52.000Z",
+  "lastMarketUpdate": "2026-12-22T22:31:55.000Z",
   "imageUrl": "https://coin-images.coingecko.com/coins/images/102179927/large/extended.png?1793359432",
   "description": "Extended is a perpetuals DEX built by an ex-Revolut team, offering trading across 300+ markets including crypto, equities, FX, commodities, and indices, with up to 100x leverage, zero maker fees, and 0.025% taker fees (0.01% on RWA markets).\n\nThe platform aims to bridge crypto-native infrastructure with traditional financial markets. Extended is expanding its RWA offering through integrations with established trading platforms, enabling a broader range of tradable markets and bringing deeper liquidity and institutional flow on-chain.\n\nExtended uses USDC as its base collateral asset. Users can deposit USDC into the Community Vault to earn yield and receive XVS, the Vault’s share token, which can be used as collateral on the exchange. The same capital earns yield and serves as margin for trades simultaneously.",
   "categories": [
     "Decentralized Finance (DeFi)",
     "Perpetuals",
+    "Arbitrum Ecosystem",
+    "Ethereum Ecosystem",
     "Arc Ecosystem"
   ],
   "genesisDate": null,
@@ -47,5 +49,5 @@
     "githubForks": null,
     "commits4Weeks": null
   },
-  "fetchedAt": "2026-12-01T07:55:48.267Z"
+  "fetchedAt": "2026-12-22T22:32:59.868Z"
 }

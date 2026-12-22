@@ -3,7 +3,7 @@
   "symbol": "filq-a",
   "name": "Fidelity USD Digital Liquidity Fund-Acc",
   "imageUrl": "https://coin-images.coingecko.com/coins/images/102173239/large/FILQ.png?1778592085",
-  "description": "FILQ is the first digital liquidity fund of Fidelity International.  \nFILQ is issued and administered on‑chain using Sygnum’s Desygnate tokenisation platform\nDesigned to provide 24/7 access to yield‑bearing U.S. dollar liquidity for digital‑native markets\nIt has been given an AAA-mf assessment by Moody’s\nFILQ USD Token is a tokenised fund not intended for U.S. persons or for persons in any jurisdiction where access or distribution would be contrary to applicable law or regulation.\nCapital at risk. For Investment Professionals only\nThe value of investments and the income from them can go down as well as up so you/the client may get back less than you/they invest.\nInvestors should note that the views expressed may no longer be current and may have already been acted upon.\nPast performance is not a reliable indicator of future returns.\nOverseas investments will be affected by movements in currency exchange rates.\nPlease review the full prospectus before making any investment.\n\n\n\n",
+  "description": "The Fidelity USD Digital Liquidity Fund (FILQ) seeks to invest in a diversified range of short-term instruments with the aim of maintaining capital value and liquidity whilst producing a return to the investor in line with money market rates, delivered through a regulated, tokenised fund structure.\n\nFILQ tokens are issued on supported public blockchains, currently on Ethereum. The net asset value (NAV) of the fund is calculated daily and published on chain in a consistent manner across all supported chains at the same time, using a leading independent oracle provider.&nbsp;\n\nFidelity USD Digital Liquidity Fund (FILQ) is not available to U.S. persons or to persons in any jurisdiction where access or distribution would be contrary to applicable law or regulation.",
   "categories": [
     "Tokenized Assets",
     "Ethereum Ecosystem",
@@ -18,35 +18,35 @@
     "explorer": "https://etherscan.io/token/0x54a4fc78431f9201824643e99bec891bb7462a1d"
   },
   "market": {
-    "price": 101.17,
-    "marketCap": 45630919,
-    "marketCapRank": 486,
+    "price": 102.2,
+    "marketCap": 34672745,
+    "marketCapRank": 476,
     "volume24h": 0,
-    "high24h": 101.17,
-    "low24h": 101.17,
-    "priceChange24h": 0.00919,
-    "priceChange7d": 0.1,
-    "priceChange30d": 0.3,
+    "high24h": 102.19,
+    "low24h": 102.19,
+    "priceChange24h": 0.01028,
+    "priceChange7d": 0.0724,
+    "priceChange30d": 0.2935,
     "priceChange1y": 0,
-    "ath": 101.17,
+    "ath": 102.2,
     "athChangePercentage": 0,
-    "athDate": "2026-09-10T21:15:00.000Z",
+    "athDate": "2026-12-22T22:05:00.000Z",
     "atl": 100.71,
     "atlDate": "2026-07-23T04:25:10.000Z",
-    "circulatingSupply": 451028.1,
-    "totalSupply": 451028.1,
+    "circulatingSupply": 339269.29,
+    "totalSupply": 339269.29,
     "maxSupply": null,
-    "fdv": 45630919
+    "fdv": 34672745
   },
   "community": {
     "twitterFollowers": null,
-    "redditSubscribers": 0
+    "redditSubscribers": null
   },
   "developer": {
-    "githubStars": 0,
-    "githubForks": 0,
-    "commits4Weeks": 0
+    "githubStars": null,
+    "githubForks": null,
+    "commits4Weeks": null
   },
-  "fetchedAt": "2026-07-05T18:47:39.124Z",
-  "lastMarketUpdate": "2026-09-11T20:00:10.000Z"
+  "fetchedAt": "2026-12-22T22:30:53.870Z",
+  "lastMarketUpdate": "2026-12-22T22:29:58.000Z"
 }
