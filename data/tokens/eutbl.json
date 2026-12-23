@@ -14,7 +14,7 @@
     "Starknet Ecosystem",
     "Stellar Ecosystem",
     "Etherlink Ecosystem",
-    "Tokenized Treasuries",
+    "Tokenized Non-US Government Securities",
     "Tokenized Money Market Fund (MMFs)"
   ],
   "genesisDate": null,
@@ -26,24 +26,24 @@
   },
   "market": {
     "price": 1.14,
-    "marketCap": 469158559,
+    "marketCap": 473203345,
     "marketCapRank": 98,
     "volume24h": 0,
     "high24h": 1.14,
     "low24h": 1.14,
-    "priceChange24h": -0.02435,
-    "priceChange7d": -0.601,
-    "priceChange30d": -2.2708,
-    "priceChange1y": -7.1006,
+    "priceChange24h": -0.23196,
+    "priceChange7d": 0.09309,
+    "priceChange30d": -1.89898,
+    "priceChange1y": -7.64978,
     "ath": 1.26,
-    "athChangePercentage": -9.57888,
+    "athChangePercentage": -9.78911,
     "athDate": "2026-01-27T13:00:08.000Z",
     "atl": 1.011,
     "atlDate": "2024-08-15T01:45:23.000Z",
-    "circulatingSupply": 411461029.9594,
-    "totalSupply": 411461029.9594,
+    "circulatingSupply": 415975518.07242,
+    "totalSupply": 415975518.07242,
     "maxSupply": null,
-    "fdv": 469158559
+    "fdv": 473203345
   },
   "community": {
     "twitterFollowers": null,
@@ -54,6 +54,6 @@
     "githubForks": null,
     "commits4Weeks": null
   },
-  "fetchedAt": "2026-12-01T07:58:06.921Z",
-  "lastMarketUpdate": "2026-12-22T22:29:58.000Z"
+  "fetchedAt": "2026-12-23T22:17:27.492Z",
+  "lastMarketUpdate": "2026-12-23T22:16:54.000Z"
 }

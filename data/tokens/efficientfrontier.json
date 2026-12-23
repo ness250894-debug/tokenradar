@@ -1,31 +1,31 @@
 {
   "id": "efficientfrontier",
   "symbol": "sn53",
-  "name": "EfficientFrontier",
+  "name": "engy",
   "market": {
-    "price": 5.86,
-    "marketCap": 35141725,
-    "marketCapRank": 498,
-    "volume24h": 2173062,
-    "high24h": 5.96,
-    "low24h": 5.65,
-    "priceChange24h": 4.75094,
-    "priceChange7d": -10.8535,
-    "priceChange30d": -30.0433,
-    "priceChange1y": 165.1994,
+    "price": 5.25,
+    "marketCap": 32796627,
+    "marketCapRank": 488,
+    "volume24h": 2563126,
+    "high24h": 5.41,
+    "low24h": 4.55,
+    "priceChange24h": 9.83581,
+    "priceChange7d": 26.4711,
+    "priceChange30d": -21.7232,
+    "priceChange1y": 254.2113,
     "ath": 12.86,
-    "athChangePercentage": -54.38146,
+    "athChangePercentage": -59.1266,
     "athDate": "2026-09-23T05:47:10.000Z",
-    "atl": 0.00849059,
-    "atlDate": "2026-04-03T09:32:00.000Z",
-    "circulatingSupply": 5991932.14569422,
-    "totalSupply": 5991932.14569422,
+    "atl": 0.013068,
+    "atlDate": "2026-01-18T01:04:00.000Z",
+    "circulatingSupply": 6183128.062318016,
+    "totalSupply": 6183128.062318016,
     "maxSupply": 21000000,
-    "fdv": 35141725
+    "fdv": 32796627
   },
-  "lastMarketUpdate": "2026-11-27T01:08:59.000Z",
-  "imageUrl": "https://coin-images.coingecko.com/coins/images/66348/large/sn53.png?1749240216",
-  "description": "Revolutionizing Crypto Trading with Decentralized AI",
+  "lastMarketUpdate": "2026-12-23T22:14:56.000Z",
+  "imageUrl": "https://coin-images.coingecko.com/coins/images/66348/large/engy.png?1796487531",
+  "description": "Engy is a decentralized inference platform that operates as Subnet 53 on the Bittensor network. It connects GPUs owned by independent data centers and individual operators into one network and exposes them to developers through a single OpenAI-compatible API at engy.ai. GPU owners join through an open protocol and serve open-source large language models. A gateway schedules each request across the connected machines, and buyers pay per token with prepaid credits. Miners on the subnet are paid for verified serving of inference requests.",
   "categories": [
     "Artificial Intelligence (AI)",
     "Bittensor Ecosystem",
@@ -33,7 +33,7 @@
   ],
   "genesisDate": null,
   "links": {
-    "website": "https://t.signalplus.com/mining",
+    "website": "https://engy.ai",
     "github": "https://github.com/EfficientFrontier-SignalPlus/EfficientFrontier",
     "reddit": null,
     "explorer": "https://taostats.io/subnets/53/chart"
@@ -47,5 +47,5 @@
     "githubForks": null,
     "commits4Weeks": null
   },
-  "fetchedAt": "2026-11-18T23:36:46.622Z"
+  "fetchedAt": "2026-12-23T22:15:27.774Z"
 }
