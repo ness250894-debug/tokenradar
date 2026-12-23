@@ -1,0 +1,22 @@
+name: "TokenRadar CodeQL Config"
+
+queries:
+  - uses: security-and-quality
+
+paths-ignore:
+  - audit-artifacts
+  - content
+  - data
+  - docs
+  - public/data
+  - public/icons
+  - public/images
+  - public/og
+  - public/video-assets
+  - reports
+  - skills
+  - test-output
+  - tmp
+  - .lighthouseci
+  - .next
+  - out
