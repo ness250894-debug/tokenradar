@@ -15,6 +15,7 @@
     "Base Ecosystem",
     "Stellar Ecosystem",
     "World Chain Ecosystem",
+    "Ink Ecosystem",
     "Plasma Ecosystem",
     "Base Native",
     "MiCA-Compliant Stablecoin",
@@ -28,25 +29,25 @@
     "explorer": "https://etherscan.io/token/0x1abaea1f7c830bd89acc67ec4af516284b1bc33c"
   },
   "market": {
-    "price": 1.069,
-    "marketCap": 524420312,
+    "price": 1.067,
+    "marketCap": 519626692,
     "marketCapRank": 94,
-    "volume24h": 28629449,
-    "high24h": 1.072,
-    "low24h": 1.067,
-    "priceChange24h": -0.03538,
-    "priceChange7d": -0.6465,
-    "priceChange30d": -2.3633,
-    "priceChange1y": -9.0158,
+    "volume24h": 24270459,
+    "high24h": 1.07,
+    "low24h": 1.066,
+    "priceChange24h": -0.23573,
+    "priceChange7d": 0.04159,
+    "priceChange30d": -2.05187,
+    "priceChange1y": -9.60382,
     "ath": 1.35,
-    "athChangePercentage": -20.90016,
+    "athChangePercentage": -21.08708,
     "athDate": "2023-03-14T01:50:50.000Z",
     "atl": 0.052848,
     "atlDate": "2022-12-08T19:16:34.000Z",
-    "circulatingSupply": 490375864.2579803,
-    "totalSupply": 490375864.2579803,
+    "circulatingSupply": 487040655.1768023,
+    "totalSupply": 486916258.6768023,
     "maxSupply": null,
-    "fdv": 524420312
+    "fdv": 519626692
   },
   "community": {
     "twitterFollowers": null,
@@ -57,6 +58,6 @@
     "githubForks": null,
     "commits4Weeks": null
   },
-  "fetchedAt": "2026-12-01T07:58:01.787Z",
-  "lastMarketUpdate": "2026-12-22T22:29:58.000Z"
+  "fetchedAt": "2026-12-23T22:17:21.186Z",
+  "lastMarketUpdate": "2026-12-23T22:15:55.000Z"
 }

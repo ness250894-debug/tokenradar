@@ -18,25 +18,25 @@
     "explorer": "https://taostats.io/subnets/120/chart"
   },
   "market": {
-    "price": 7.18,
-    "marketCap": 34315555,
-    "marketCapRank": 480,
-    "volume24h": 394251,
+    "price": 6.92,
+    "marketCap": 33203171,
+    "marketCapRank": 484,
+    "volume24h": 121713,
     "high24h": 7.12,
-    "low24h": 6.75,
-    "priceChange24h": 2.92954,
-    "priceChange7d": 21.33,
-    "priceChange30d": -6.5409,
-    "priceChange1y": -53.2704,
+    "low24h": 6.61,
+    "priceChange24h": -2.57748,
+    "priceChange7d": 17.242,
+    "priceChange30d": -7.7595,
+    "priceChange1y": -52.4854,
     "ath": 29.75,
-    "athChangePercentage": -75.87726,
+    "athChangePercentage": -76.73976,
     "athDate": "2026-03-26T02:34:00.000Z",
     "atl": 0.124379,
     "atlDate": "2026-01-18T06:33:00.000Z",
-    "circulatingSupply": 4781731.005228399,
-    "totalSupply": 4781731.005228399,
+    "circulatingSupply": 4781704.376396941,
+    "totalSupply": 4781704.376396941,
     "maxSupply": 21000000,
-    "fdv": 34315555
+    "fdv": 33203171
   },
   "community": {
     "twitterFollowers": null,
@@ -48,5 +48,5 @@
     "commits4Weeks": null
   },
   "fetchedAt": "2026-12-18T21:19:06.943Z",
-  "lastMarketUpdate": "2026-12-22T22:29:58.000Z"
+  "lastMarketUpdate": "2026-12-23T22:14:56.000Z"
 }

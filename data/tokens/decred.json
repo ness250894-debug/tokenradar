@@ -22,25 +22,25 @@
     "explorer": "https://dcrdata.decred.org/"
   },
   "market": {
-    "price": 7.72,
-    "marketCap": 137039019,
-    "marketCapRank": 181,
-    "volume24h": 1567955,
-    "high24h": 7.71,
-    "low24h": 7.18,
-    "priceChange24h": 5.29673,
-    "priceChange7d": -11.76132,
-    "priceChange30d": -23.98916,
-    "priceChange1y": -48.73601,
+    "price": 7.37,
+    "marketCap": 130665089,
+    "marketCapRank": 184,
+    "volume24h": 420639,
+    "high24h": 7.72,
+    "low24h": 7.29,
+    "priceChange24h": -2.64153,
+    "priceChange7d": -12.9931,
+    "priceChange30d": -29.5801,
+    "priceChange1y": -50.4042,
     "ath": 247.35,
-    "athChangePercentage": -96.87743,
+    "athChangePercentage": -97.02242,
     "athDate": "2021-04-16T16:41:14.000Z",
     "atl": 0.43154,
     "atlDate": "2016-12-25T16:00:00.000Z",
     "circulatingSupply": 17741366.76471308,
-    "totalSupply": 17745542.07397601,
+    "totalSupply": 17746953.67973057,
     "maxSupply": 21000000,
-    "fdv": 137071270
+    "fdv": 130706237
   },
   "community": {
     "twitterFollowers": null,
@@ -52,5 +52,5 @@
     "commits4Weeks": null
   },
   "fetchedAt": "2026-12-22T22:32:09.455Z",
-  "lastMarketUpdate": "2026-12-22T22:30:55.000Z"
+  "lastMarketUpdate": "2026-12-23T22:14:56.000Z"
 }

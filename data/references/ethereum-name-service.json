@@ -3,6 +3,20 @@
   "tokenName": "Ethereum Name Service",
   "articles": [
     {
+      "title": "Inside Claude's review of bitcoin's quantum defenses and the gaps it found",
+      "link": "https://www.coindesk.com/tech/2026/12/23/anthropic-s-claude-flags-gaps-in-bitcoin-s-plan-to-guard-against-quantum-computers",
+      "pubDate": "Wed, 23 Dec 2026 06:43:02 +0000",
+      "source": "CoinDesk",
+      "snippet": "The review says wallets could sidestep the proposed protection and warns that one poorly designed rule change could make blocks take ten times longer to check."
+    },
+    {
+      "title": "Zcash outperformed bitcoin in crypto's latest bounce. That's only half the story.",
+      "link": "https://www.coindesk.com/markets/2026/12/23/zcash-outperformed-bitcoin-in-crypto-s-latest-bounce-that-s-only-half-the-story",
+      "pubDate": "Wed, 23 Dec 2026 05:21:39 +0000",
+      "source": "CoinDesk",
+      "snippet": "Most major tokens are seeing traders shy away from fresh leverage on this bounce, while Zcash is pulling in new bets that could make its swings much rougher."
+    },
+    {
       "title": "Binance responds to Coinbase's Armstrong: What looked like noise was actually progress in technology",
       "link": "https://www.coindesk.com/markets/2026/12/22/binance-responds-to-coinbase-s-armstrong-what-looked-like-noise-was-actually-progress-in-technology",
       "pubDate": "Tue, 22 Dec 2026 09:32:09 +0000",
@@ -10,33 +24,19 @@
       "snippet": "In an exclusive interview, Binance's Catherine Chen said frothy early cycles built real technological foundations and argues tokens tied to genuine usage will endure alongside bitcoin and stablecoins."
     },
     {
-      "title": "Bitcoin stalls near $45,500 as Asian chip stocks slide on new China curbs",
-      "link": "https://www.coindesk.com/markets/2026/12/22/bitcoin-stalls-near-usd45-500-as-asian-chip-stocks-slide-on-new-china-curbs",
-      "pubDate": "Tue, 22 Dec 2026 05:21:53 +0000",
-      "source": "CoinDesk",
-      "snippet": "Bitcoin barely moved over 24 hours while a gauge of Asian semiconductor shares fell 3% after U.S. lawmakers passed tougher limits on China's access to AI chips. ZEC was the outlier among major tokens with a 7% drop."
+      "title": "Zelenskyy signs law regulating Ukraine’s crypto market, taxing profits",
+      "link": "https://cointelegraph.com/news/zelenskyy-signs-ukraines-crypto-regulation-taxation-bill-law?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "pubDate": "Wed, 23 Dec 2026 18:08:28 +0000",
+      "source": "CoinTelegraph",
+      "snippet": "The new rules are set to take effect in July 2027, introducing authorization requirements for crypto businesses and a tax framework for investors’ profits."
     },
     {
-      "title": "Russia passes bill with up to 5 years in prison for illegal crypto mining",
-      "link": "https://cointelegraph.com/news/russia-pass-bill-prison-illegal-crypto-mining?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "pubDate": "Tue, 22 Dec 2026 12:21:50 +0000",
+      "title": "Ethereum devs back PQ Orbit for post-quantum consensus upgrade",
+      "link": "https://cointelegraph.com/news/ethereum-devs-pq-orbit-post-quantum-consensus-upgrade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "pubDate": "Wed, 23 Dec 2026 12:30:44 +0000",
       "source": "CoinTelegraph",
-      "snippet": "Russian lawmakers have approved criminal penalties for illegal crypto mining, including fines of up to $18,000 for unregistered operators under the basic offense."
-    },
-    {
-      "title": "Bitcoin wallet provider Casa warns of phishing after customer data breach",
-      "link": "https://cointelegraph.com/news/bitcoin-wallet-provider-casa-warns-of-phishing-after-customer-data-breach?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "pubDate": "Tue, 22 Dec 2026 00:25:54 +0000",
-      "source": "CoinTelegraph",
-      "snippet": "Exposed information included email addresses and subscription details, but did not include sensitive personal information such as phone numbers and addresses."
-    },
-    {
-      "title": "Bangladesh banks begin restoring online services after cyberattack fears",
-      "link": "https://cointelegraph.com/news/bangladesh-banks-begin-restoring-online-services-after-cyberattack-fears?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "pubDate": "Mon, 21 Dec 2026 23:56:36 +0000",
-      "source": "CoinTelegraph",
-      "snippet": "Dozens of lenders suspended or restricted digital banking services as a precaution, though the central bank says no major cyberattacks or financial losses have been reported."
+      "snippet": "PQ Orbit would introduce quantum-resistant validator signatures on Ethereum, but smaller validators could face greater fluctuations in staking rewards."
     }
   ],
-  "fetchedAt": "2026-12-22T22:42:23.753Z"
+  "fetchedAt": "2026-12-23T22:28:32.600Z"
 }
