@@ -1,7 +1,7 @@
 {
   "id": "creditcoin-2",
   "symbol": "ctc",
-  "name": "Creditcoin",
+  "name": "CTC",
   "imageUrl": "https://coin-images.coingecko.com/coins/images/10569/large/Creditcoin_Symbol_dark56.png?1737796066",
   "description": "CTC (G-CRE) is the Ethereum-bridged version of Creditcoin's native token. CTC (G-CRE) is designed as a vesting token and is the token listed on centralized exchanges. This bridged version allows Ethereum users to participate in the native Creditcoin ecosystem, a layer 1 EVM blockchain that enables developers to build multi-chain applications for real use cases, such as decentralized lending, real-world assets (RWAs), and decentralized physical infrastructure networks (DePIN). ",
   "categories": [
@@ -21,25 +21,25 @@
     "explorer": "https://www.creditcoinexplorer.com/"
   },
   "market": {
-    "price": 0.059989,
-    "marketCap": 32435706,
-    "marketCapRank": 498,
-    "volume24h": 648760,
-    "high24h": 0.061228,
-    "low24h": 0.057042,
-    "priceChange24h": 4.90542,
-    "priceChange7d": 10.68764,
-    "priceChange30d": -11.08288,
-    "priceChange1y": -75.39127,
+    "price": 0.062978,
+    "marketCap": 45257358,
+    "marketCapRank": 394,
+    "volume24h": 31180891,
+    "high24h": 0.07539,
+    "low24h": 0.054906,
+    "priceChange24h": 11.97496,
+    "priceChange7d": 9.9957,
+    "priceChange30d": 11.7134,
+    "priceChange1y": -74.3638,
     "ath": 8.67,
-    "athChangePercentage": -99.30772,
+    "athChangePercentage": -99.27323,
     "athDate": "2021-03-13T19:54:22.000Z",
     "atl": 0.04778431,
     "atlDate": "2026-12-05T13:12:50.000Z",
-    "circulatingSupply": 549564264,
-    "totalSupply": 599999997,
+    "circulatingSupply": 718625193.260176,
+    "totalSupply": 718625193.260176,
     "maxSupply": null,
-    "fdv": 35412462
+    "fdv": 45257358
   },
   "community": {
     "twitterFollowers": null,
@@ -51,5 +51,5 @@
     "commits4Weeks": null
   },
   "fetchedAt": "2026-12-19T20:34:43.161Z",
-  "lastMarketUpdate": "2026-12-19T20:33:54.000Z"
+  "lastMarketUpdate": "2026-12-24T22:11:45.000Z"
 }
