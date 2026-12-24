@@ -17,25 +17,25 @@
     "explorer": "http://whatsonchain.com"
   },
   "market": {
-    "price": 14.19,
-    "marketCap": 285558921,
-    "marketCapRank": 120,
-    "volume24h": 7661111,
-    "high24h": 14.6,
-    "low24h": 13.74,
-    "priceChange24h": 1.96706,
-    "priceChange7d": 3.187,
-    "priceChange30d": -0.1757,
-    "priceChange1y": -24.3801,
+    "price": 14.1,
+    "marketCap": 283842837,
+    "marketCapRank": 121,
+    "volume24h": 5622801,
+    "high24h": 14.39,
+    "low24h": 13.88,
+    "priceChange24h": -0.70518,
+    "priceChange7d": -1.1266,
+    "priceChange30d": 1.2319,
+    "priceChange1y": -24.5663,
     "ath": 489.75,
-    "athChangePercentage": -97.10319,
+    "athChangePercentage": -97.12066,
     "athDate": "2021-04-16T09:09:04.000Z",
     "atl": 10.49,
     "atlDate": "2026-06-25T13:59:20.000Z",
-    "circulatingSupply": 20128506.25,
-    "totalSupply": 20128531.25,
+    "circulatingSupply": 20128553.125,
+    "totalSupply": 20129025,
     "maxSupply": 21000000,
-    "fdv": 285559276
+    "fdv": 283849491
   },
   "community": {
     "twitterFollowers": null,
@@ -47,5 +47,5 @@
     "commits4Weeks": null
   },
   "fetchedAt": "2026-12-20T20:47:49.964Z",
-  "lastMarketUpdate": "2026-12-23T22:14:56.000Z"
+  "lastMarketUpdate": "2026-12-24T22:11:45.000Z"
 }
