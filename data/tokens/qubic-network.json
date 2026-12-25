@@ -19,25 +19,25 @@
     "explorer": "https://explorer.qubic.org/"
   },
   "market": {
-    "price": 2.47788e-7,
-    "marketCap": 36863171,
-    "marketCapRank": 454,
-    "volume24h": 758585,
-    "high24h": 2.53517e-7,
-    "low24h": 2.41539e-7,
-    "priceChange24h": -1.10571,
-    "priceChange7d": -2.7576,
-    "priceChange30d": -23.4712,
-    "priceChange1y": -64.2032,
+    "price": 2.4732e-7,
+    "marketCap": 36781783,
+    "marketCapRank": 455,
+    "volume24h": 611903,
+    "high24h": 2.50253e-7,
+    "low24h": 2.41776e-7,
+    "priceChange24h": -0.23005,
+    "priceChange7d": 0.274,
+    "priceChange30d": -21.3034,
+    "priceChange1y": -63.9324,
     "ath": 0.00001256,
-    "athChangePercentage": -98.02742,
+    "athChangePercentage": -98.03115,
     "athDate": "2024-03-02T04:28:41.000Z",
     "atl": 2.2415e-7,
     "atlDate": "2026-12-06T04:28:00.000Z",
     "circulatingSupply": 148769112194529,
     "totalSupply": 180450463426530,
     "maxSupply": 200000000000000,
-    "fdv": 44713423
+    "fdv": 44614703
   },
   "community": {
     "twitterFollowers": null,
@@ -49,5 +49,5 @@
     "commits4Weeks": null
   },
   "fetchedAt": "2026-12-10T07:09:54.447Z",
-  "lastMarketUpdate": "2026-12-24T22:11:45.000Z"
+  "lastMarketUpdate": "2026-12-25T22:11:59.000Z"
 }
