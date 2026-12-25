@@ -3,27 +3,27 @@
   "symbol": "sfrxusd",
   "name": "Frax Staked frxUSD",
   "market": {
-    "price": 1.22,
-    "marketCap": 31960065,
-    "marketCapRank": 476,
-    "volume24h": 1631225,
+    "price": 1.23,
+    "marketCap": 32119489,
+    "marketCapRank": 497,
+    "volume24h": 730453,
     "high24h": 1.23,
-    "low24h": 1.22,
-    "priceChange24h": -0.31449,
-    "priceChange7d": 0.1177,
-    "priceChange30d": 0.4442,
-    "priceChange1y": 4.5853,
+    "low24h": 1.23,
+    "priceChange24h": 0.03934,
+    "priceChange7d": 0.12261,
+    "priceChange30d": 0.40788,
+    "priceChange1y": 4.51627,
     "ath": 1.32,
-    "athChangePercentage": -7.17346,
+    "athChangePercentage": -6.9289,
     "athDate": "2026-10-30T23:36:10.000Z",
     "atl": 1.056,
     "atlDate": "2025-02-28T03:05:17.000Z",
-    "circulatingSupply": 26105361.68113744,
-    "totalSupply": 26105361.68113744,
+    "circulatingSupply": 26167800.61828026,
+    "totalSupply": 26193251.37235293,
     "maxSupply": null,
-    "fdv": 31960065
+    "fdv": 32150729
   },
-  "lastMarketUpdate": "2026-12-05T23:27:51.000Z",
+  "lastMarketUpdate": "2026-12-25T22:13:51.000Z",
   "imageUrl": "https://coin-images.coingecko.com/coins/images/53964/large/sfrxUSD.png?1737792232",
   "description": "Staked Frax USD (sfrxUSD) is the yielding stablecoin implemented as an ERC4626 token. sfrxUSD is fully redeemable for frxUSD at an increasing rate proportional to the yield mechanism (described below). sfrxUSD is not rebasing and can always be redeemed for the underlying frxUSD with no unstaking fee or price impact.\nsfrxUSD is unique in yielding design in that it targets a benchmark-rate strategy that alternates between the best of three governance-approved strategies: carry-trade, algorithmic market operations (AMOs), and the Interest on Reserve Balances/T-Bill (IORB) rate. This insures that sfrxUSD’s APY is the most competitive yield onchain.",
   "categories": [
@@ -55,5 +55,5 @@
     "githubForks": null,
     "commits4Weeks": null
   },
-  "fetchedAt": "2026-12-05T00:13:18.557Z"
+  "fetchedAt": "2026-12-25T22:14:53.881Z"
 }
