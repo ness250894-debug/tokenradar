@@ -7804,5 +7804,39 @@
       "matchedBy": "id",
       "verifiedAt": "2026-12-05T00:26:24.099Z"
     }
+  },
+  {
+    "id": "evernode",
+    "name": "Evernode",
+    "symbol": "EVR",
+    "category": "Infrastructure",
+    "expectedTge": "Relaunch post-hack",
+    "narrativeStrength": 55,
+    "confidence": 70,
+    "lifecycleStatus": "graduated",
+    "dataSource": "https://cointelegraph.com/news/evernode-to-shut-down-and-relaunch-after-hack-warns-against-buying-evr",
+    "signals": [
+      {
+        "type": "product",
+        "sourceType": "news",
+        "url": "https://cointelegraph.com/news/evernode-to-shut-down-and-relaunch-after-hack-warns-against-buying-evr",
+        "title": "Evernode to shut down and relaunch after hack, warns against buying EVR",
+        "observedAt": "2025-01-01T00:00:00.000Z"
+      }
+    ],
+    "discoveredAt": "2026-12-26T21:09:02.493Z",
+    "status": "released",
+    "lastVerifiedAt": "2026-12-26T21:19:02.471Z",
+    "graduatedAt": "2026-12-26T21:19:02.471Z",
+    "coingeckoRank": 1315,
+    "graduationEvidence": {
+      "coingeckoId": "evernode",
+      "coingeckoRank": 1315,
+      "rank": 1315,
+      "priceUsd": 0.089919,
+      "volume24h": 0,
+      "matchedBy": "id",
+      "verifiedAt": "2026-12-26T21:19:02.471Z"
+    }
   }
 ]
