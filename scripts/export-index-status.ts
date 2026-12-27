@@ -178,7 +178,7 @@ async function run(): Promise<void> {
     await main();
   } catch (error) {
     const rawMessage = error instanceof Error ? error.message : String(error);
-    console.error(rawMessage.replace(/[\r\n]+/g, " "));
+    console.error(rawMessage.replace(/\r|\n/g, " "));
     process.exitCode = 1;
   } finally {
     releaseLock?.();
