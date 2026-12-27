@@ -1,6 +1,14 @@
 import { describe, it, expect } from "vitest";
 import { markdownToHtml } from "../src/lib/markdown";
 import { isLinkableTokenName } from "../src/lib/internal-link-policy";
+import {
+  decodeHtmlEntities,
+  escapeHtmlAttribute,
+  escapeHtmlText,
+  slugifyHeadingHtml,
+  stripDangerousHtmlBlocks,
+  stripHtmlTags,
+} from "../src/lib/html-utils";
 
 describe("markdownToHtml", () => {
   it("converts basic markdown to HTML", async () => {
@@ -226,5 +234,46 @@ describe("markdownToHtml", () => {
 
     expect(html).toContain("BTY price scenarios");
     expect(html).not.toContain('href="/definitely-missing-tokenradar-token/price-prediction"');
+  });
+
+  it("strips nested dangerous HTML blocks without leaving reconstructed script tags", async () => {
+    const html = await markdownToHtml("<scr<script>ipt>alert(1)</script>\n\nBitcoin appears in prose.");
+
+    expect(html.toLowerCase()).not.toContain("<script");
+    expect(html).not.toContain("alert(1)");
+    expect(html).toContain('<a href="/bitcoin">Bitcoin</a> appears in prose.');
+  });
+});
+
+describe("html-utils", () => {
+  it("strips nested dangerous HTML blocks to a fixed point", () => {
+    const nestedSelfClosing = "<scr<script></script>ipt>alert(1)</script>";
+    expect(stripDangerousHtmlBlocks(nestedSelfClosing)).toBe("");
+
+    const nestedUnclosed = "<scr<script>ipt>alert(1)</script>";
+    const sanitized = stripDangerousHtmlBlocks(nestedUnclosed);
+    expect(sanitized.toLowerCase()).not.toContain("<script");
+    expect(sanitized).not.toContain("alert(1)");
+  });
+
+  it("strips nested HTML tags to a fixed point", () => {
+    expect(stripHtmlTags("<scr<b>ipt>Safe text</scr<i>ipt>")).toBe("Safe text");
+    expect(stripHtmlTags("<scr<script>ipt>Safe text</script>")).toBe("Safe text");
+  });
+
+  it("decodes HTML entities in a single pass without double-unescaping", () => {
+    expect(decodeHtmlEntities("&amp;lt;script&amp;gt; &quot;ok&quot; &#39;x&#39;")).toBe(
+      "&lt;script&gt; \"ok\" 'x'",
+    );
+    expect(decodeHtmlEntities("&amp;#60; &#65; &#x42;", { numeric: true })).toBe("&#60; A B");
+  });
+
+  it("escapes text and attributes consistently", () => {
+    expect(escapeHtmlText('5 < 6 & "ok"')).toBe('5 &lt; 6 &amp; "ok"');
+    expect(escapeHtmlAttribute(`"quoted" & 'single'`)).toBe("&quot;quoted&quot; &amp; &#39;single&#39;");
+  });
+
+  it("slugifies heading HTML without leaving nested markup", () => {
+    expect(slugifyHeadingHtml("<code>BTC</code> &amp; ETH Overview!")).toBe("btc-amp-eth-overview");
   });
 });

@@ -14,10 +14,27 @@ interface TokenIconProps {
   style?: React.CSSProperties;
 }
 
-function getDisplayIconUrl(url: string, size: number): string {
-  if (!url.includes("coin-images.coingecko.com")) return url;
-  if (size <= 24) return url.replace("/large/", "/thumb/").replace("/small/", "/thumb/");
-  if (size <= 48) return url.replace("/large/", "/small/");
+/**
+ * Select the CoinGecko CDN size variant for an icon URL without altering other origins.
+ */
+export function getDisplayIconUrl(url: string, size: number): string {
+  let parsed: URL;
+  try {
+    parsed = new URL(url);
+  } catch {
+    return url;
+  }
+  if (parsed.protocol !== "https:" || parsed.hostname !== "coin-images.coingecko.com") {
+    return url;
+  }
+  if (size <= 24) {
+    parsed.pathname = parsed.pathname.replace("/large/", "/thumb/").replace("/small/", "/thumb/");
+    return parsed.toString();
+  }
+  if (size <= 48) {
+    parsed.pathname = parsed.pathname.replace("/large/", "/small/");
+    return parsed.toString();
+  }
   return url;
 }
 

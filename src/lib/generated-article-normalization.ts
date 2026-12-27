@@ -23,7 +23,7 @@ const REGULAR_SUMMARY_TABLE = [
 ].join("\n");
 
 function escapeTableCell(value: string | number): string {
-  return String(value).replace(/\|/g, "\\|").trim() || "Unknown";
+  return String(value).replace(/\\/g, "\\\\").replace(/\|/g, "\\|").trim() || "Unknown";
 }
 
 function buildTgeEvidenceTable(evidence: TgeEvidenceSummary): string {

@@ -24,7 +24,7 @@ import { logError, logActivity } from "../src/lib/reporter";
 import { sleep } from "../src/lib/shared-utils";
 import { getRelatedTokens, type UpcomingTge, type TokenDetail } from "../src/lib/content-loader";
 import { getTgeContractQueries, normalizeTge, shouldPublishTgePreview } from "../src/lib/tge";
-import { loadEnv, safeReadJson, ensureDirSync } from "../src/lib/utils";
+import { loadEnv, safeReadJson, ensureDirSync, writeFileAtomic } from "../src/lib/utils";
 import { buildArticleQualitySnapshot, evaluateArticleQuality, type ArticleQualitySnapshot } from "../src/lib/content-quality";
 import {
   buildGenerationRetryFeedback,
@@ -837,9 +837,14 @@ async function main() {
     let tokenData: Partial<TokenDetail> & { id: string; symbol: string; name: string; category?: string } = { id: tokenId, symbol: tokenId.split("-")[0], name: tokenId };
     const matchingTgeEntry = isTge ? upcomingTges.find((t: UpcomingTge) => t.id === tokenId) : null;
     
-    const hadLocalTokenFile = fs.existsSync(tokenFilePath);
-    if (hadLocalTokenFile) {
+    let hadLocalTokenFile = false;
+    try {
       tokenData = JSON.parse(await fs.promises.readFile(tokenFilePath, "utf-8"));
+      hadLocalTokenFile = true;
+    } catch (error) {
+      if ((error as NodeJS.ErrnoException).code !== "ENOENT") {
+        throw error;
+      }
     }
 
     if (isTge && matchingTgeEntry) {
@@ -875,7 +880,7 @@ async function main() {
           }, null, 2)
         );
 
-        await fs.promises.writeFile(tokenFilePath, JSON.stringify(tokenData, null, 2));
+        await writeFileAtomic(tokenFilePath, JSON.stringify(tokenData, null, 2));
         console.log("✓ Done (incl. prices)");
       } catch (e) {
         // For upcoming TGEs, JIT sync will always fail (not on CG yet). 
@@ -908,7 +913,7 @@ async function main() {
         // Save the updated token data with fallback to prevent future sync attempts
         // BUT: skip for TGE tokens — don't pollute data/tokens/ with placeholder files
         if (!isTge) {
-          await fs.promises.writeFile(tokenFilePath, JSON.stringify(tokenData, null, 2));
+          await writeFileAtomic(tokenFilePath, JSON.stringify(tokenData, null, 2));
         }
       }
     }
@@ -984,11 +989,13 @@ async function main() {
     if (filteredConfigs.length === 0) continue;
 
     const metadataFile = path.join(TOKENS_DIR, `${tokenId}.json`);
-    if (!fs.existsSync(metadataFile) && !isTge) {
+    if (!isTge) {
       if (dryRun) {
-        console.log(`  [DRY-RUN] Would create metadata file: ${metadataFile}`);
+        const exists = await fs.promises.access(metadataFile).then(() => true, () => false);
+        if (!exists) {
+          console.log(`  [DRY-RUN] Would create metadata file: ${metadataFile}`);
+        }
       } else {
-        process.stdout.write(`  [META] Creating basic metadata for ${tokenId}... `);
         const metaData = {
           id: tokenId,
           symbol: tokenData.symbol || tokenId.split('-')[0],
@@ -997,8 +1004,14 @@ async function main() {
           market: tokenData.market || { price: 0, marketCap: 0, marketCapRank: 9999 },
           lastMarketUpdate: new Date().toISOString()
         };
-        await fs.promises.writeFile(metadataFile, JSON.stringify(metaData, null, 2));
-        console.log("✓ Created");
+        try {
+          await fs.promises.writeFile(metadataFile, JSON.stringify(metaData, null, 2), { flag: "wx" });
+          console.log(`  [META] Created basic metadata for ${tokenId}`);
+        } catch (error) {
+          if ((error as NodeJS.ErrnoException).code !== "EEXIST") {
+            throw error;
+          }
+        }
       }
     }
 
@@ -1072,10 +1085,9 @@ Use the exact output format defined in the reusable instructions.
           }
         : undefined;
 
-      let qualityCheckPassed = true;
       while (attempts < maxAttempts) {
           attempts++;
-          qualityCheckPassed = true;
+          let qualityCheckPassed = true;
           result = await callAIWithFallback(
             config.type === "tge-preview" ? TGE_SYSTEM_PROMPT : SYSTEM_PROMPT,
             `${contentPrompt}${retryFeedback}`,

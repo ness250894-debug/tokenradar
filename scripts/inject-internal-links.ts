@@ -11,7 +11,7 @@ import * as path from "path";
 
 import { getTokenIds } from "../src/lib/content-loader";
 import { isLinkableTokenName } from "../src/lib/internal-link-policy";
-import { safeReadJson } from "../src/lib/utils";
+import { safeReadJson, writeFileAtomic } from "../src/lib/utils";
 
 const DATA_DIR = path.resolve(__dirname, "../data");
 const CONTENT_DIR = path.resolve(__dirname, "../content/tokens");
@@ -144,12 +144,18 @@ async function main() {
 
       // Only process files modified in the last 24 hours to avoid
       // rewriting anchors on unchanged articles every single day.
-      const stat = await fs.stat(filePath);
-      const ageMs = Date.now() - stat.mtimeMs;
-      const ONE_DAY_MS = 24 * 60 * 60 * 1000;
-      if (ageMs > ONE_DAY_MS) continue;
-
-      const raw = await fs.readFile(filePath, "utf-8");
+      let raw: string;
+      let handle: fs.FileHandle | undefined;
+      try {
+        handle = await fs.open(filePath, "r");
+        const stat = await handle.stat();
+        const ageMs = Date.now() - stat.mtimeMs;
+        const ONE_DAY_MS = 24 * 60 * 60 * 1000;
+        if (ageMs > ONE_DAY_MS) continue;
+        raw = await handle.readFile("utf-8");
+      } finally {
+        await handle?.close();
+      }
       const data = JSON.parse(raw);
       
       if (!data.content) continue;
@@ -157,7 +163,7 @@ async function main() {
       const newContent = injectLinks(data.content, mappings, tokenId);
       if (newContent !== data.content) {
         data.content = newContent;
-        await fs.writeFile(filePath, JSON.stringify(data, null, 2));
+        await writeFileAtomic(filePath, JSON.stringify(data, null, 2));
         updatedFiles++;
       }
     }

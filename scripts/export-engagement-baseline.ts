@@ -249,13 +249,16 @@ function waitForOAuthCode(redirectUri: string): Promise<string> {
         return;
       }
 
-      const error = requestUrl.searchParams.get("error");
+      const rawError = requestUrl.searchParams.get("error");
+      const safeError = rawError
+        ? rawError.replace(/[\r\n]+/g, " ").replace(/[^\x20-\x7e]/g, "").trim().slice(0, 200)
+        : "";
       const code = requestUrl.searchParams.get("code");
-      if (error || !code) {
+      if (rawError || !code) {
         response.writeHead(400, { "content-type": "text/plain" });
         response.end("Google authorization failed. You can close this tab.");
         server.close();
-        reject(new Error(error || "Google did not return an OAuth code."));
+        reject(new Error(safeError || "Google did not return an OAuth code."));
         return;
       }
 
@@ -552,7 +555,8 @@ async function main() {
 const isDirectExecution = Boolean(process.argv[1]) && import.meta.url === pathToFileURL(path.resolve(process.argv[1])).href;
 if (isDirectExecution) {
   main().catch((error) => {
-    console.error(error instanceof Error ? error.message : String(error));
+    const rawMessage = error instanceof Error ? error.message : String(error);
+    console.error(rawMessage.replace(/[\r\n]+/g, " "));
     process.exit(1);
   });
 }

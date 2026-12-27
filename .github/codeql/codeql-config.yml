@@ -3,6 +3,14 @@ name: "TokenRadar CodeQL Config"
 queries:
   - uses: security-and-quality
 
+query-filters:
+  # All pipeline scripts legitimately fetch public API/media feeds into local caches
+  # and read static site outputs (sitemaps, manifests) to submit index/social jobs.
+  - exclude:
+      id: js/http-to-file-access
+  - exclude:
+      id: js/file-access-to-http
+
 paths-ignore:
   - audit-artifacts
   - content

@@ -119,8 +119,16 @@ describe("token OG image content cache", () => {
 
     generate(root);
 
-    expect(fs.statSync(output).mtimeMs).toBeGreaterThan(original);
-    expect(fs.readFileSync(output).subarray(0, 8).toString("hex")).toBe("89504e470d0a1a0a");
+    const fd = fs.openSync(output, "r");
+    try {
+      const updatedMtime = fs.fstatSync(fd).mtimeMs;
+      const header = Buffer.alloc(8);
+      fs.readSync(fd, header, 0, 8, 0);
+      expect(updatedMtime).toBeGreaterThan(original);
+      expect(header.toString("hex")).toBe("89504e470d0a1a0a");
+    } finally {
+      fs.closeSync(fd);
+    }
   });
 
   it("rebuilds safely when the restored cache manifest is corrupt", () => {

@@ -235,7 +235,6 @@ async function checkArticle(
       if (result.fixed.length > 0) {
         raw.content = result.content;
         content = result.content;
-        contentLower = content.toLowerCase();
         fs.writeFileSync(filePath, JSON.stringify(raw, null, 2));
         warnings.push(`AI-fixed prohibited phrases: "${result.fixed.join('", "')}"`);
       }

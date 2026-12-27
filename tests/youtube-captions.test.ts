@@ -21,7 +21,7 @@ describe("YouTube caption tracks", () => {
 
     expect(track).toContain("Risk → context");
     expect(track).not.toContain("<b>");
-    expect((track.match(/-->/g) || [])).toHaveLength(1);
+    expect(track.split("-->")).toHaveLength(2);
   });
 
   it("carries rounded milliseconds into the next second", () => {

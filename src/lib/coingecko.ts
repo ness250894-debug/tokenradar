@@ -160,16 +160,20 @@ async function withCache<T>(
   // Check cache first
   if (cacheKey) {
     const cacheFile = path.join(CACHE_DIR, `${cacheKey}.json`);
+    let handle: fs.promises.FileHandle | undefined;
     try {
-      const stat = await fs.promises.stat(cacheFile);
+      handle = await fs.promises.open(cacheFile, "r");
+      const stat = await handle.stat();
       const age = Date.now() - stat.mtimeMs;
       if (age < cacheTtlMs) {
         console.info(`  [cache hit] ${cacheKey} (age: ${Math.round(age / 60000)}min)`);
-        const content = await fs.promises.readFile(cacheFile, "utf-8");
+        const content = await handle.readFile("utf-8");
         return JSON.parse(content) as T;
       }
     } catch {
       // cache miss or invalid file
+    } finally {
+      await handle?.close().catch(() => {});
     }
   }
 

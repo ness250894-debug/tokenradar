@@ -1,3 +1,4 @@
+import { decodeHtmlEntities, stripHtmlTags } from "./html-utils";
 import {
   buildProtectedSocialEntitiesForToken,
   findUnsafeSocialPhrases,
@@ -136,25 +137,7 @@ function normalizeForExactMatch(value: string): string {
 }
 
 function renderedSocialText(value: string): string {
-  return value
-    .replace(/<[^>]*>/g, "")
-    .replace(/&amp;/gi, "&")
-    .replace(/&lt;/gi, "<")
-    .replace(/&gt;/gi, ">")
-    .replace(/&quot;/gi, "\"")
-    .replace(/&#39;|&apos;/gi, "'")
-    .replace(/&#(\d+);/g, (_match, code: string) => {
-      const parsed = Number(code);
-      return Number.isSafeInteger(parsed) && parsed >= 0 && parsed <= 0x10ffff
-        ? String.fromCodePoint(parsed)
-        : "";
-    })
-    .replace(/&#x([0-9a-f]+);/gi, (_match, code: string) => {
-      const parsed = Number.parseInt(code, 16);
-      return Number.isSafeInteger(parsed) && parsed >= 0 && parsed <= 0x10ffff
-        ? String.fromCodePoint(parsed)
-        : "";
-    });
+  return decodeHtmlEntities(stripHtmlTags(value), { numeric: true });
 }
 
 function parseScaledNumber(raw: string): number {
@@ -325,20 +308,38 @@ function claimLine(text: string, claim: NumericClaim): string {
   return text.slice(lineStart, lineEnd);
 }
 
-function claimSubjectSegment(text: string, claim: NumericClaim): string {
+/**
+ * Mask multi-word or punctuated token names with equal-length placeholders
+ * before scanning for clause delimiters so embedded punctuation (for example,
+ * commas inside `"Not in Employment, Education, or Training"`) does not split
+ * the token's own name out of a claim segment.
+ */
+function maskTokenNameForBoundaries(value: string, facts: SocialContentFacts): string {
+  const trimmedName = facts.tokenName.trim();
+  if (!trimmedName || !/[,;:.!?]|\s/.test(trimmedName)) return value;
+  const pattern = new RegExp(`(^|[^A-Za-z0-9])(${escapeRegExp(trimmedName)})(?=$|[^A-Za-z0-9])`, "gi");
+  return value.replace(pattern, (_match, prefix: string, entity: string) => `${prefix}${"X".repeat(entity.length)}`);
+}
+
+function claimSubjectSegment(text: string, claim: NumericClaim, facts: SocialContentFacts): string {
   const line = claimLine(text, claim);
   const lineStart = text.lastIndexOf("\n", claim.start - 1) + 1;
   const relativeStart = Math.max(0, claim.start - lineStart);
   const beforeClaim = line.slice(0, relativeStart);
-  const segments = beforeClaim.split(/[,;:]|\b(?:while|whereas|but)\b/gi);
-  return segments[segments.length - 1] || beforeClaim;
+  const maskedBefore = maskTokenNameForBoundaries(beforeClaim, facts);
+  const delimiters = Array.from(maskedBefore.matchAll(/[,;:]|\b(?:while|whereas|but)\b/gi));
+  if (delimiters.length === 0) return beforeClaim;
+  const lastDelimiter = delimiters[delimiters.length - 1];
+  const tailStart = (lastDelimiter.index ?? 0) + lastDelimiter[0].length;
+  return beforeClaim.slice(tailStart) || beforeClaim;
 }
 
-function claimMetricSegment(text: string, claim: NumericClaim): string {
+function claimMetricSegment(text: string, claim: NumericClaim, facts: SocialContentFacts): string {
   const line = claimLine(text, claim);
   const lineStart = text.lastIndexOf("\n", claim.start - 1) + 1;
   const relativeStart = Math.max(0, claim.start - lineStart);
-  const boundaries = Array.from(line.matchAll(/[!?;]\s*|\.(?=\s|$)|,\s+(?=[A-Za-z])|\b(?:and|while|whereas|but)\b/gi));
+  const maskedLine = maskTokenNameForBoundaries(line, facts);
+  const boundaries = Array.from(maskedLine.matchAll(/[!?;]\s*|\.(?=\s|$)|,\s+(?=[A-Za-z])|\b(?:and|while|whereas|but)\b/gi));
   let segmentStart = 0;
   let segmentEnd = line.length;
   for (const boundary of boundaries) {
@@ -369,7 +370,7 @@ function normalizeMetricSubjectCandidate(candidate: string): string {
 }
 
 function claimNamesAnotherAsset(text: string, claim: NumericClaim, facts: SocialContentFacts): boolean {
-  const segment = claimMetricSegment(text, claim);
+  const segment = claimMetricSegment(text, claim, facts);
   const normalizedSegment = normalizeForExactMatch(segment);
   const normalizedName = normalizeForExactMatch(facts.tokenName);
   const normalizedSymbol = facts.symbol.toLowerCase();
@@ -479,7 +480,7 @@ function directedPercentValue(
     .sort((left, right) => right.length - left.length)
     .map(escapeRegExp)
     .join("|");
-  let subject = claimSubjectSegment(text, claim);
+  let subject = claimSubjectSegment(text, claim, facts);
   if (tokenIdentities) {
     const leadingIdentity = new RegExp(
       `^\\s*\\$?(?:${tokenIdentities})(?=\\s|[(:-]|$)`,
@@ -513,7 +514,7 @@ function directedPercentValue(
 
 function isSupportedNumericClaim(claim: NumericClaim, facts: SocialContentFacts, text: string): boolean {
   const clause = normalizeForExactMatch(claimClause(text, claim));
-  const metricSegment = normalizeForExactMatch(claimMetricSegment(text, claim));
+  const metricSegment = normalizeForExactMatch(claimMetricSegment(text, claim, facts));
   if (claimNamesAnotherAsset(text, claim, facts)) return false;
   switch (claim.kind) {
     case "percent": {
@@ -529,7 +530,7 @@ function isSupportedNumericClaim(claim: NumericClaim, facts: SocialContentFacts,
       // Use the whole line for entity binding because legitimate names such as
       // Pump.fun contain punctuation that also acts as a sentence delimiter.
       const line = normalizeForExactMatch(claimLine(text, claim));
-      const subject = normalizeForExactMatch(claimSubjectSegment(text, claim));
+      const subject = normalizeForExactMatch(claimSubjectSegment(text, claim, facts));
       const namedTarget = subject.includes(normalizeForExactMatch(facts.tokenName))
         || subject.includes(`$${facts.symbol.toLowerCase()}`)
         || new RegExp(`\\b${escapeRegExp(facts.symbol.toLowerCase())}\\b`).test(subject);

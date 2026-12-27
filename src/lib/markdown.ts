@@ -4,6 +4,12 @@ import { marked, Renderer, type Tokens } from "marked";
 import { formatPrice, formatCompact, getTokenIconCandidates } from "./formatters";
 import { getAllCategories, getAllTokens, getArticle, getTokenDetail, getTokenIds, getTokenIdsWithArticle } from "./content-loader";
 import { normalizeArticleMarkdown } from "./article-formatting";
+import {
+  escapeHtmlAttribute,
+  escapeHtmlText,
+  slugifyHeadingHtml,
+  stripDangerousHtmlBlocks,
+} from "./html-utils";
 import { getPilotTokenIds } from "./token-technical-data";
 import { isLinkableTokenName, shouldUnwrapAmbiguousTokenLink } from "./internal-link-policy";
 import {
@@ -64,25 +70,6 @@ let linkableTokensPromise: Promise<LinkableToken[]> | null = null;
 let indexableOverviewTokensPromise: Promise<LinkableToken[]> | null = null;
 let validInternalPathsPromise: Promise<Set<string>> | null = null;
 const RENDER_FALLBACK_DATE = new Date();
-
-function escapeHtmlText(value: string): string {
-  return value
-    .replace(/&/g, "&amp;")
-    .replace(/</g, "&lt;")
-    .replace(/>/g, "&gt;");
-}
-
-function escapeHtmlAttribute(value: string): string {
-  return escapeHtmlText(value)
-    .replace(/"/g, "&quot;")
-    .replace(/'/g, "&#39;");
-}
-
-function stripDangerousHtmlBlocks(md: string): string {
-  return md
-    .replace(/<\s*(script|style|iframe|object|embed|link|meta|base)[^>]*>[\s\S]*?<\s*\/\s*\1\s*>/gi, "")
-    .replace(/<\s*(script|style|iframe|object|embed|link|meta|base)[^>]*\/?\s*>/gi, "");
-}
 
 function isSafeFragment(value: string): boolean {
   return /^#[A-Za-z0-9_-]+$/.test(value);
@@ -405,7 +392,7 @@ export async function markdownToHtml(md: string, tokenData?: TokenMarketData): P
     
     const replacements: Record<string, string> = {
       "{{LIVE_PRICE}}": formatPrice(tokenData.price),
-      "{{LIVE_MARKET_CAP}}": tokenData.marketCap != null ? formatPrice(tokenData.marketCap).replace('$', '$ ') : "N/A", // Basic format, improved below
+      "{{LIVE_MARKET_CAP}}": tokenData.marketCap != null ? formatCompact(tokenData.marketCap) : "N/A",
       "{{LIVE_RANK}}": tokenData.marketCapRank != null ? `#${tokenData.marketCapRank}` : "N/A",
       "{{LIVE_DATE}}": dateStr,
       "{{LIVE_24H_CHANGE}}": tokenData.priceChange24h != null ? `${tokenData.priceChange24h > 0 ? '+' : ''}${tokenData.priceChange24h.toFixed(2)}%` : "N/A",
@@ -414,11 +401,6 @@ export async function markdownToHtml(md: string, tokenData?: TokenMarketData): P
       "{{BTC_DOM}}": "latest available BTC dominance data",
       "{{GLOBAL_BTC_DOMINANCE}}": "latest available BTC dominance data",
     };
-
-    // Use specific compact formatter for Market Cap if available
-    if (tokenData.marketCap != null) {
-      replacements["{{LIVE_MARKET_CAP}}"] = formatCompact(tokenData.marketCap);
-    }
 
     Object.entries(replacements).forEach(([tag, val]) => {
       processedMd = processedMd.replace(new RegExp(tag.replace(/[.*+?^${}()|[\]\\]/g, '\\$&'), "g"), val);
@@ -474,9 +456,7 @@ export async function markdownToHtml(md: string, tokenData?: TokenMarketData): P
   
   // Inject ID into h2 and h3 tags for the Table of Contents feature
   const htmlWithIds = rawHtml.replace(/<h([23])>(.*?)<\/h\1>/gi, (_match, level, innerHtml) => {
-    // Create a slug from text content (stripping tags if any)
-    const textContent = innerHtml.replace(/<[^>]*>?/gm, '');
-    const id = textContent.toLowerCase().replace(/[^\w]+/g, '-').replace(/^-+|-+$/g, '');
+    const id = slugifyHeadingHtml(innerHtml);
     return `<h${level} id="${id}">${innerHtml}</h${level}>`;
   });
 

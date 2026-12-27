@@ -597,5 +597,45 @@ describe("social content validator", () => {
     expect(result.ok).toBe(true);
     expect(result.issues).toEqual([]);
   });
+
+  it("preserves comma-containing token names when binding claims to subjects", () => {
+    const neetFacts: SocialContentFacts = {
+      tokenName: "Not in Employment, Education, or Training",
+      symbol: "neet",
+      price: 0.0218,
+      priceChange24h: 21.7903,
+      volume24h: 4_500_000,
+      marketCap: 22_000_000,
+      marketCapRank: 810,
+      riskScore: 6.8,
+      marketDataSource: "coingecko-live",
+      marketDataAsOf: "2026-12-27T08:00:00.000Z",
+    };
+    const attribution = "CoinGecko snapshot, 2026-12-27 08:00 UTC";
+
+    expect(validateSocialContent(
+      `Not in Employment, Education, or Training moved +21.8% in 24h on $4.5M volume. ${attribution}`,
+      neetFacts,
+    )).toEqual({ ok: true, issues: [] });
+
+    expect(validateSocialContent(
+      `Not in Employment, Education, or Training vs Bitcoin: Bitcoin moved +21.8%. ${attribution}`,
+      neetFacts,
+    ).issues).toContainEqual(expect.objectContaining({ code: "unsupported-number", value: "+21.8%" }));
+  });
+
+  it("strips nested tags before unsafe phrase checks without double-unescaping entities", () => {
+    const attribution = "CoinGecko snapshot, 2026-08-23 09:30 UTC";
+    const result = validateSocialContent(
+      `<scr<b>ipt>Pump.fun moved 17% with 100x guaranteed gains</script> ${attribution}`,
+      groundedFacts,
+    );
+
+    expect(result.issues).toContainEqual(expect.objectContaining({ code: "unsafe-language" }));
+    expect(validateSocialContent(
+      `&amp;lt;b&amp;gt; Pump.fun moved 17%. ${attribution}`,
+      groundedFacts,
+    )).toEqual({ ok: true, issues: [] });
+  });
 });
 

@@ -3,6 +3,7 @@ import * as https from "https";
 import type { Duplex } from "stream";
 import { Api, InlineKeyboard, InputFile } from "grammy";
 import type { RawApi, Transformer } from "grammy";
+import { decodeHtmlEntities, stripHtmlTags } from "./html-utils";
 import { sleep } from "./shared-utils";
 import { isAllowedPostUrl, sanitizeTelegramPostLinks } from "./social-link-policy";
 import { redactSensitiveText } from "./utils";
@@ -332,20 +333,7 @@ function decodeTelegramHtmlEntities(value: string): string {
   // few nested layers so the final sanitizer owns the one and only encoding
   // pass. The cap avoids pathological entity expansion from untrusted copy.
   for (let pass = 0; pass < 4; pass += 1) {
-    const next = decoded
-      .replace(/&amp;/g, "&")
-      .replace(/&lt;/g, "<")
-      .replace(/&gt;/g, ">")
-      .replace(/&quot;/g, "\"")
-      .replace(/&#39;/g, "'")
-      .replace(/&#(\d+);/g, (_match, code: string) => {
-        const parsed = Number(code);
-        return Number.isInteger(parsed) && parsed >= 0 && parsed <= 0x10ffff ? String.fromCodePoint(parsed) : "";
-      })
-      .replace(/&#x([0-9a-f]+);/gi, (_match, code: string) => {
-        const parsed = Number.parseInt(code, 16);
-        return Number.isInteger(parsed) && parsed >= 0 && parsed <= 0x10ffff ? String.fromCodePoint(parsed) : "";
-      });
+    const next = decodeHtmlEntities(decoded, { numeric: true });
     if (next === decoded) break;
     decoded = next;
   }
@@ -354,12 +342,8 @@ function decodeTelegramHtmlEntities(value: string): string {
 }
 
 function stripTelegramHtmlForLength(html: string): string {
-  return decodeTelegramHtmlEntities(
-    html
-      .replace(/<a\b[^>]*>([\s\S]*?)<\/a>/gi, "$1")
-      .replace(/<\/?(b|i|code|pre|tg-spoiler)(\s[^>]*)?\s*>/gi, "")
-      .replace(/<[^>]+>/g, ""),
-  );
+  const withAnchorText = html.replace(/<a\b[^>]*>([\s\S]*?)<\/a>/gi, "$1");
+  return decodeTelegramHtmlEntities(stripHtmlTags(withAnchorText));
 }
 
 export function getTelegramHtmlTextLength(html: string): number {
