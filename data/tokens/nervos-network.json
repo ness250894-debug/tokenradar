@@ -3,9 +3,10 @@
   "symbol": "ckb",
   "name": "Nervos Network",
   "imageUrl": "https://coin-images.coingecko.com/coins/images/9566/large/Nervos_White.png?1696509646",
-  "description": "Nervos is a layered crypto-economy network. Nervos separates the infrastructure of a crypto-economy into two layers: a verification layer (layer 1) that serves as a trust root and smart custodian, and a generation layer (layer 2) for high-performance transactions and privacy protection.\n\nThis document provides an overview of the Nervos Common Knowledge Base (CKB), a public permissionless blockchain and layer 1 of Nervos. CKB generates trust and extends this trust to upper layers, making Nervos a trust network. It's also the value store of the Nervos network, providing public, secure and censorship-resistant custody services for assets, identities and other common knowledge created in the network.\n\nThe Nervos Common Knowledge Base (Nervos CKB for short) is a preservation focused, \"Store of Assets\" blockchain. Architecturally, it's designed to best support on-chain state and off-chain computation; economically, it's designed to provide sustainable security and decentralization. Nervos CKB is the base layer of the overall Nervos Network.",
+  "description": "Nervos CKB is a Proof-of-Work Layer 1 blockchain that combines Bitcoin-inspired architecture with general-purpose smart contracts that run on a RISC-V virtual machine. It is designed for crypto-agility: the ability to introduce new signature schemes for securing assets without changing the underlying protocol. This lets developers and users adapt as cryptographic standards and security needs evolve, without waiting for forks.\n",
   "categories": [
     "Smart Contract Platform",
+    "Layer 1 (L1)",
     "Interoperability",
     "Layer 2 (L2)",
     "Rollup",
@@ -26,25 +27,25 @@
     "explorer": "https://explorer.nervos.org/"
   },
   "market": {
-    "price": 0.00127724,
-    "marketCap": 64070704,
+    "price": 0.00126409,
+    "marketCap": 63388778,
     "marketCapRank": 316,
-    "volume24h": 4787402,
-    "high24h": 0.00130991,
+    "volume24h": 4413031,
+    "high24h": 0.0013063,
     "low24h": 0.0012296,
-    "priceChange24h": -1.21777,
-    "priceChange7d": -10.2019,
-    "priceChange30d": 49.9924,
-    "priceChange1y": -47.5044,
+    "priceChange24h": 1.24417,
+    "priceChange7d": -9.70357,
+    "priceChange30d": 52.04002,
+    "priceChange1y": -47.78566,
     "ath": 0.04370633,
-    "athChangePercentage": -97.07767,
+    "athChangePercentage": -97.10775,
     "athDate": "2021-03-31T09:08:59.000Z",
     "atl": 0.00074436,
     "atlDate": "2026-11-25T03:04:30.000Z",
-    "circulatingSupply": 50163279781.325745,
-    "totalSupply": 51031238403.8641,
+    "circulatingSupply": 50165009809.41845,
+    "totalSupply": 51032992401.88533,
     "maxSupply": null,
-    "fdv": 65179298
+    "fdv": 64485566
   },
   "community": {
     "twitterFollowers": null,
@@ -55,6 +56,6 @@
     "githubForks": null,
     "commits4Weeks": null
   },
-  "fetchedAt": "2026-12-06T23:40:03.351Z",
-  "lastMarketUpdate": "2026-12-27T14:50:52.000Z"
+  "fetchedAt": "2026-12-27T21:38:17.482Z",
+  "lastMarketUpdate": "2026-12-27T21:37:56.000Z"
 }

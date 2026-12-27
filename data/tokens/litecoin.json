@@ -17,31 +17,31 @@
   ],
   "genesisDate": "2011-10-08",
   "links": {
-    "website": "http://litecoin.org",
+    "website": "https://litecoin.org",
     "github": "https://github.com/litecoin-project/litecoin",
     "reddit": "https://www.reddit.com/r/litecoin/",
     "explorer": "https://blockchair.com/litecoin"
   },
   "market": {
-    "price": 42.66,
-    "marketCap": 3326832763,
+    "price": 42.08,
+    "marketCap": 3281502738,
     "marketCapRank": 24,
-    "volume24h": 128318300,
+    "volume24h": 131403731,
     "high24h": 42.9,
     "low24h": 41.65,
-    "priceChange24h": 1.26131,
-    "priceChange7d": -0.6205,
-    "priceChange30d": -4.6243,
-    "priceChange1y": -45.4378,
+    "priceChange24h": 0.27264,
+    "priceChange7d": -4.1841,
+    "priceChange30d": -4.1546,
+    "priceChange1y": -46.6644,
     "ath": 410.26,
-    "athChangePercentage": -89.60093,
+    "athChangePercentage": -89.74273,
     "athDate": "2021-05-09T19:13:07.000Z",
     "atl": 1.15,
     "atlDate": "2015-01-13T16:00:00.000Z",
-    "circulatingSupply": 77978350.70047545,
-    "totalSupply": 77980963.20678218,
+    "circulatingSupply": 77979156.96202043,
+    "totalSupply": 77979356.96457908,
     "maxSupply": 84000000,
-    "fdv": 3326944222
+    "fdv": 3281511154
   },
   "community": {
     "twitterFollowers": null,
@@ -52,6 +52,6 @@
     "githubForks": null,
     "commits4Weeks": null
   },
-  "fetchedAt": "2026-12-05T23:31:35.387Z",
-  "lastMarketUpdate": "2026-12-27T14:50:52.000Z"
+  "fetchedAt": "2026-12-27T21:37:27.049Z",
+  "lastMarketUpdate": "2026-12-27T21:35:42.000Z"
 }
