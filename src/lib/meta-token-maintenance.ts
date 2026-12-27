@@ -411,9 +411,9 @@ async function discoverLinkedFacebookPage(
   accountId: string,
   fetchImpl: typeof fetch,
 ): Promise<FacebookPageDiscoveryResult> {
-  let nextUrl: URL | undefined = initialUrl;
+  let nextUrl: URL = initialUrl;
   let managedPageCount = 0;
-  for (let pageNumber = 0; nextUrl && pageNumber < 20; pageNumber += 1) {
+  for (let pageNumber = 0; pageNumber < 20; pageNumber += 1) {
     const payload: FacebookPagePayload = await fetchMetaJson<FacebookPagePayload>(
       nextUrl,
       "Facebook Page token discovery",
@@ -434,10 +434,7 @@ async function discoverLinkedFacebookPage(
     }
     nextUrl = parsedNext;
   }
-  if (nextUrl) {
-    throw new Error("Facebook Page discovery exceeded 20 pages; refusing an unbounded lookup.");
-  }
-  return { managedPageCount };
+  throw new Error("Facebook Page discovery exceeded 20 pages; refusing an unbounded lookup.");
 }
 
 async function convertFacebookUserTokenToPageToken(

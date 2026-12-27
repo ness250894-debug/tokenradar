@@ -61,6 +61,18 @@ function batchOptions(root: string) {
   };
 }
 
+function readOutputSnapshot(filePath: string): { mtimeMs: number; headerHex: string } {
+  const fd = fs.openSync(filePath, "r");
+  try {
+    const mtimeMs = fs.fstatSync(fd).mtimeMs;
+    const header = Buffer.alloc(8);
+    fs.readSync(fd, header, 0, 8, 0);
+    return { mtimeMs, headerHex: header.toString("hex") };
+  } finally {
+    fs.closeSync(fd);
+  }
+}
+
 describe("token OG image content cache", () => {
   it("reuses an image when only metadata and checkout timestamps change", () => {
     const { root, token, tokenPath, output } = fixture();
@@ -113,14 +125,15 @@ describe("token OG image content cache", () => {
   it("invalidates cached output when the resolved font bytes change", () => {
     const { root, output } = fixture();
     generate(root);
-    const original = fs.statSync(output).mtimeMs;
+    const original = readOutputSnapshot(output).mtimeMs;
     // Extra bytes are allowed after the font tables and change its content hash.
     fs.appendFileSync(path.join(root, "src/assets/fonts/og-inter.ttf"), Buffer.from([0]));
 
     generate(root);
 
-    expect(fs.statSync(output).mtimeMs).toBeGreaterThan(original);
-    expect(fs.readFileSync(output).subarray(0, 8).toString("hex")).toBe("89504e470d0a1a0a");
+    const updated = readOutputSnapshot(output);
+    expect(updated.mtimeMs).toBeGreaterThan(original);
+    expect(updated.headerHex).toBe("89504e470d0a1a0a");
   });
 
   it("rebuilds safely when the restored cache manifest is corrupt", () => {

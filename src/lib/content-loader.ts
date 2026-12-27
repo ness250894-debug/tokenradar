@@ -430,7 +430,7 @@ export async function getAllTokens(): Promise<TokenSummary[]> {
   }
   if (_registry) {
     _allTokensCache = _registry;
-    return _allTokensCache || [];
+    return _registry;
   }
 
   // Fallback to legacy directory scanning (Dev mode safety)

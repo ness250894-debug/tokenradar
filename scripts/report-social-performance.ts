@@ -214,8 +214,11 @@ function exposure(row: SocialPerformanceRow): number {
 export function isNonVideoPost(row: Pick<SocialPerformanceRow, "platform" | "contentKey" | "postDetails">): boolean {
   const { platform, contentKey, postDetails } = row;
   const videoLabel = /(?:^|[-_:])(?:video|reels?)(?:$|[-_:])/i;
+  const isVideoContentKey =
+    /^(?:\d{4}-\d{2}-\d{2}:)?(?:daily-video|shared-video|video|reels?):/i.test(contentKey)
+    || /:slot:[^:]+:[^:]+:video$/i.test(contentKey);
   return platform !== "youtube" && platform !== "tiktok"
-    && !/^(?:\d{4}-\d{2}-\d{2}:)?(?:daily-video|shared-video|video|reels?):|:slot:[^:]+:[^:]+:video$/i.test(contentKey)
+    && !isVideoContentKey
     && ![postDetails.variantSurface, postDetails.surface, postDetails.socialSlot]
       .some((label) => typeof label === "string" && videoLabel.test(label));
 }

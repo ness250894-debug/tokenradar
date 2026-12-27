@@ -286,7 +286,8 @@ export async function uploadToYouTubeShorts(
       console.info(`  ✓ YouTube upload complete! Video ID: ${videoId}`);
 
       if (captionTrack?.text.trim()) {
-        const captionPath = path.join(os.tmpdir(), `tokenradar-${videoId}-${Date.now()}.vtt`);
+        const captionDir = fs.mkdtempSync(path.join(os.tmpdir(), 'tokenradar-caption-'));
+        const captionPath = path.join(captionDir, 'caption.vtt');
         try {
           fs.writeFileSync(
             captionPath,
@@ -315,9 +316,9 @@ export async function uploadToYouTubeShorts(
           console.warn(`  ⚠ YouTube caption upload failed for ${videoId}: ${toGoogleApiError(captionError).message}`);
         } finally {
           try {
-            fs.rmSync(captionPath, { force: true });
+            fs.rmSync(captionDir, { recursive: true, force: true });
           } catch {
-            // Best-effort cleanup of a non-sensitive temporary caption file.
+            // Best-effort cleanup of a non-sensitive temporary caption directory.
           }
         }
       }

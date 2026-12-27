@@ -18,6 +18,7 @@
 
 import * as fs from "fs";
 import * as path from "path";
+import { decodeHtmlEntities, stripHtmlTags } from "../src/lib/html-utils";
 import { logError } from "../src/lib/reporter";
 import { sleep } from "../src/lib/shared-utils";
 
@@ -124,14 +125,7 @@ function extractTag(xml: string, tag: string): string | null {
 
 /** Strip HTML tags and decode basic entities. */
 function cleanHtml(html: string): string {
-  return html
-    .replace(/<[^>]*>/g, "")
-    .replace(/&amp;/g, "&")
-    .replace(/&lt;/g, "<")
-    .replace(/&gt;/g, ">")
-    .replace(/&quot;/g, '"')
-    .replace(/&#039;/g, "'")
-    .replace(/&apos;/g, "'")
+  return decodeHtmlEntities(stripHtmlTags(html))
     .replace(/\s+/g, " ")
     .trim();
 }

@@ -49,6 +49,7 @@ self.addEventListener("fetch", (event) => {
 });
 
 self.addEventListener("message", (event) => {
+  if (event.origin !== self.location.origin) return;
   if (event.data?.type !== "TOKENRADAR_CACHE_WATCHLIST") return;
   event.waitUntil(cacheSavedTokenResearch(event.data.tokenIds));
 });

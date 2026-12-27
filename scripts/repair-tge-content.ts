@@ -9,6 +9,7 @@ import * as fs from "fs";
 import * as path from "path";
 import { normalizeArticleMarkdown } from "../src/lib/article-formatting";
 import { getTgeStatusLabel, normalizeTge, type UpcomingTge } from "../src/lib/tge";
+import { writeFileAtomicSync } from "../src/lib/utils";
 
 const ROOT = process.cwd();
 const TGE_FILE = path.join(ROOT, "data/upcoming-tges.json");
@@ -61,16 +62,22 @@ function main() {
       if (!tge) continue;
 
       const previewPath = path.join(baseDir, tokenId, "tge-preview.json");
-      if (!fs.existsSync(previewPath)) continue;
+      let raw: string;
+      try {
+        raw = fs.readFileSync(previewPath, "utf-8");
+      } catch (error) {
+        if ((error as NodeJS.ErrnoException).code === "ENOENT") continue;
+        throw error;
+      }
 
-      const article = JSON.parse(fs.readFileSync(previewPath, "utf-8")) as ArticleFile;
+      const article = JSON.parse(raw) as ArticleFile;
       const original = JSON.stringify(article);
 
       article.title = replacePlaceholders(article.title || "", tge);
       article.content = normalizeArticleMarkdown(replacePlaceholders(article.content || "", tge));
 
       if (JSON.stringify(article) !== original) {
-        fs.writeFileSync(previewPath, `${JSON.stringify(article, null, 2)}\n`);
+        writeFileAtomicSync(previewPath, `${JSON.stringify(article, null, 2)}\n`);
         repaired++;
       }
     }

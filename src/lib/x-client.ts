@@ -19,6 +19,7 @@ import {
 import { sleep } from "./shared-utils";
 import { persistGitHubActionsSecret } from "./github-secret";
 import { formatErrorForLog, redactSensitiveText, writeFileAtomic } from "./utils";
+import { stripHtmlTags } from "./html-utils";
 import { sendTelegramAlert } from "./reporter";
 import { sanitizePostTextLinks } from "./social-link-policy";
 
@@ -383,7 +384,7 @@ export function stripHtmlForX(html: string): string {
   // Extract URLs from <a> tags: <a href="url">text</a>
   // If text is effectively the same as URL, just return the URL to avoid duplication.
   text = text.replace(/<a[^>]+href="([^"]+)"[^>]*>([\s\S]+?)<\/a>/gi, (_match, url, linkText) => {
-    const cleanText = linkText.trim().replace(/^https?:\/\//i, "").replace(/\/$/, "").replace(/<[^>]*>?/gm, "");
+    const cleanText = stripHtmlTags(linkText.trim()).replace(/^https?:\/\//i, "").replace(/\/$/, "");
     const cleanUrl = url.trim().replace(/^https?:\/\//i, "").replace(/\/$/, "");
 
     if (cleanText === cleanUrl) {
@@ -392,10 +393,14 @@ export function stripHtmlForX(html: string): string {
     return `${linkText}: ${url}`;
   });
 
-  // Strip remaining HTML tags
+  // Strip remaining HTML tags repeatedly so nested constructs cannot re-form a tag.
   // Only strip actual known HTML tags that we use (b, i, a, br, strong, em)
   // This prevents $BTC < 100k from being truncated
-  text = text.replace(/<\/?(b|i|a|br|strong|em|tg-spoiler|p|div|span)(\s[^>]*)?>/gi, "");
+  let previousText: string;
+  do {
+    previousText = text;
+    text = text.replace(/<\/?(b|i|a|br|strong|em|tg-spoiler|p|div|span)(\s[^>]*)?>/gi, "");
+  } while (text !== previousText);
   
   // Clean up excessive newlines
   text = text.replace(/\n{3,}/g, "\n\n");

@@ -2,6 +2,11 @@ import { promises as fs } from "fs";
 import { existsSync } from "fs";
 import { join } from "path";
 import { marked, Renderer, type Tokens } from "marked";
+import {
+  escapeHtmlAttribute,
+  slugifyHeadingHtml,
+  stripDangerousHtmlBlocks,
+} from "./html-utils";
 
 export interface LearnItem {
   slug: string;
@@ -459,25 +464,6 @@ function stripMarkdown(md: string): string {
     .replace(/[>#*_|\-]/g, " ");
 }
 
-function escapeHtmlText(value: string): string {
-  return value
-    .replace(/&/g, "&amp;")
-    .replace(/</g, "&lt;")
-    .replace(/>/g, "&gt;");
-}
-
-function escapeHtmlAttribute(value: string): string {
-  return escapeHtmlText(value)
-    .replace(/"/g, "&quot;")
-    .replace(/'/g, "&#39;");
-}
-
-function stripDangerousHtmlBlocks(markdown: string): string {
-  return markdown
-    .replace(/<\s*(script|style|iframe|object|embed|link|meta|base)[^>]*>[\s\S]*?<\s*\/\s*\1\s*>/gi, "")
-    .replace(/<\s*(script|style|iframe|object|embed|link|meta|base)[^>]*\/?\s*>/gi, "");
-}
-
 function sanitizeMarkdownHref(href: string): string | null {
   const trimmed = href.trim();
   if (!trimmed) return null;
@@ -539,8 +525,7 @@ export async function learnMarkdownToHtml(markdown: string): Promise<string> {
   });
 
   return rawHtml.replace(/<h([23])>(.*?)<\/h\1>/gi, (_match, level, innerHtml) => {
-    const textContent = innerHtml.replace(/<[^>]*>?/gm, "");
-    const id = textContent.toLowerCase().replace(/[^\w]+/g, "-").replace(/^-+|-+$/g, "");
+    const id = slugifyHeadingHtml(innerHtml);
     return `<h${level} id="${id}">${innerHtml}</h${level}>`;
   });
 }

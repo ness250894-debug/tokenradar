@@ -4,57 +4,50 @@ import * as fs from "fs";
 import * as path from "path";
 import * as os from "os";
 
-describe("safeReadJson", () => {
-  const tmpDir = os.tmpdir();
+function withTempFile(filename: string, contents: string, run: (filePath: string) => void): void {
+  const dir = fs.mkdtempSync(path.join(os.tmpdir(), "tokenradar-utils-test-"));
+  const filePath = path.join(dir, filename);
+  fs.writeFileSync(filePath, contents);
+  try {
+    run(filePath);
+  } finally {
+    fs.rmSync(dir, { recursive: true, force: true });
+  }
+}
 
+describe("safeReadJson", () => {
   it("returns fallback when file does not exist", () => {
     const result = safeReadJson("/nonexistent/path.json", { default: true });
     expect(result).toEqual({ default: true });
   });
 
   it("parses valid JSON correctly", () => {
-    const tmpFile = path.join(tmpDir, `test-valid-${Date.now()}.json`);
-    fs.writeFileSync(tmpFile, JSON.stringify({ key: "value", count: 42 }));
-    try {
+    withTempFile("valid.json", JSON.stringify({ key: "value", count: 42 }), (tmpFile) => {
       const result = safeReadJson<{ key: string; count: number }>(tmpFile, { key: "", count: 0 });
       expect(result.key).toBe("value");
       expect(result.count).toBe(42);
-    } finally {
-      fs.unlinkSync(tmpFile);
-    }
+    });
   });
 
   it("returns fallback for corrupted JSON", () => {
-    const tmpFile = path.join(tmpDir, `test-corrupt-${Date.now()}.json`);
-    fs.writeFileSync(tmpFile, "{ not valid json !!!");
-    try {
+    withTempFile("corrupt.json", "{ not valid json !!!", (tmpFile) => {
       const result = safeReadJson(tmpFile, []);
       expect(result).toEqual([]);
-    } finally {
-      fs.unlinkSync(tmpFile);
-    }
+    });
   });
 
   it("returns fallback for empty file", () => {
-    const tmpFile = path.join(tmpDir, `test-empty-${Date.now()}.json`);
-    fs.writeFileSync(tmpFile, "");
-    try {
+    withTempFile("empty.json", "", (tmpFile) => {
       const result = safeReadJson(tmpFile, null);
       expect(result).toBeNull();
-    } finally {
-      fs.unlinkSync(tmpFile);
-    }
+    });
   });
 
   it("returns fallback for whitespace-only file", () => {
-    const tmpFile = path.join(tmpDir, `test-ws-${Date.now()}.json`);
-    fs.writeFileSync(tmpFile, "   \n\n  ");
-    try {
+    withTempFile("ws.json", "   \n\n  ", (tmpFile) => {
       const result = safeReadJson(tmpFile, "default");
       expect(result).toBe("default");
-    } finally {
-      fs.unlinkSync(tmpFile);
-    }
+    });
   });
 });
 

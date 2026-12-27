@@ -1,5 +1,6 @@
 import { afterEach, describe, expect, it, vi } from "vitest";
 
+import { getDisplayIconUrl } from "../src/components/TokenIcon";
 import { getTokenIconCandidates } from "../src/lib/formatters";
 import { fetchTokenIconDataUrl } from "../src/lib/token-icon-data";
 
@@ -113,5 +114,21 @@ describe("token icon candidates", () => {
       symbol: "",
       imageUrl: "https://coin-images.coingecko.com/coins/images/5/large/icon.png",
     })).resolves.toBeUndefined();
+  });
+
+  it("only rewrites icon sizes for https://coin-images.coingecko.com", () => {
+    expect(
+      getDisplayIconUrl("https://coin-images.coingecko.com/coins/images/26375/large/sui.png", 24),
+    ).toBe("https://coin-images.coingecko.com/coins/images/26375/thumb/sui.png");
+
+    expect(
+      getDisplayIconUrl("https://coin-images.coingecko.com/coins/images/26375/large/sui.png", 40),
+    ).toBe("https://coin-images.coingecko.com/coins/images/26375/small/sui.png");
+
+    const spoofed = "https://evil.example/coin-images.coingecko.com/coins/images/1/large/icon.png";
+    expect(getDisplayIconUrl(spoofed, 24)).toBe(spoofed);
+
+    const insecure = "http://coin-images.coingecko.com/coins/images/1/large/icon.png";
+    expect(getDisplayIconUrl(insecure, 24)).toBe(insecure);
   });
 });

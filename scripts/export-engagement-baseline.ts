@@ -232,6 +232,24 @@ function shouldRunInteractiveOAuth(): boolean {
   return process.argv.includes("--auth") || process.env.GOOGLE_OAUTH_INTERACTIVE === "1";
 }
 
+const KNOWN_OAUTH_ERRORS: Record<string, string> = {
+  access_denied: "Google authorization was denied by the user.",
+  invalid_request: "Google OAuth reported an invalid request.",
+  unauthorized_client: "Google OAuth rejected this client configuration.",
+  unsupported_response_type: "Google OAuth rejected the response type.",
+  invalid_scope: "Google OAuth rejected one or more requested scopes.",
+  server_error: "Google OAuth encountered a temporary server error.",
+  temporarily_unavailable: "Google OAuth is temporarily unavailable.",
+};
+
+function describeOAuthCallbackError(rawError: string | null): string {
+  if (!rawError) return "Google did not return an OAuth code.";
+  if (Object.hasOwn(KNOWN_OAUTH_ERRORS, rawError)) {
+    return KNOWN_OAUTH_ERRORS[rawError];
+  }
+  return "Google authorization failed with an unrecognized OAuth error.";
+}
+
 function waitForOAuthCode(redirectUri: string): Promise<string> {
   const redirect = new URL(redirectUri);
   const port = Number(redirect.port || 80);
@@ -249,13 +267,13 @@ function waitForOAuthCode(redirectUri: string): Promise<string> {
         return;
       }
 
-      const error = requestUrl.searchParams.get("error");
+      const rawError = requestUrl.searchParams.get("error");
       const code = requestUrl.searchParams.get("code");
-      if (error || !code) {
+      if (rawError || !code) {
         response.writeHead(400, { "content-type": "text/plain" });
         response.end("Google authorization failed. You can close this tab.");
         server.close();
-        reject(new Error(error || "Google did not return an OAuth code."));
+        reject(new Error(describeOAuthCallbackError(rawError)));
         return;
       }
 
@@ -552,7 +570,8 @@ async function main() {
 const isDirectExecution = Boolean(process.argv[1]) && import.meta.url === pathToFileURL(path.resolve(process.argv[1])).href;
 if (isDirectExecution) {
   main().catch((error) => {
-    console.error(error instanceof Error ? error.message : String(error));
+    const rawMessage = error instanceof Error ? error.message : String(error);
+    console.error(rawMessage.replace(/\r|\n/g, " "));
     process.exit(1);
   });
 }

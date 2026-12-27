@@ -1,3 +1,5 @@
+import { stripHtmlTags } from "./html-utils";
+
 export interface VideoCaptionCue {
   index: number;
   startSeconds: number;
@@ -10,9 +12,8 @@ export const DEFAULT_VOICEOVER_SPEED = 1.05;
 export const INTER_CLAUSE_PAUSE_SECONDS = 0.22;
 
 export function sanitizeVideoCaptionText(value: string): string {
-  return value
-    .replace(/<[^>]+>/g, " ")
-    .replace(/-->/g, "→")
+  return stripHtmlTags(value.replace(/<[^>]+>/g, " "))
+    .replaceAll("-->", "→")
     .replace(/\.{2,}/g, ".")
     .replace(/\s+/g, " ")
     .replace(/\s+([,.!?])/g, "$1")

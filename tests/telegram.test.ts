@@ -351,4 +351,9 @@ describe("sanitizeHtmlForTelegram", () => {
     expect(caption).toContain("#RIVER #Crypto");
     expect(caption).not.toContain("...");
   });
+
+  it("strips nested markup when calculating Telegram HTML text length", () => {
+    expect(getTelegramHtmlTextLength("<b><scr<b>ipt>Hello</script></b>")).toBe(5);
+    expect(sanitizeHtmlForTelegram("<scr<script>ipt>Hello</script>")).not.toContain("<script");
+  });
 });

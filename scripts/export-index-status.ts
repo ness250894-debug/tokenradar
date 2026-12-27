@@ -177,7 +177,8 @@ async function run(): Promise<void> {
     releaseLock = acquireProcessLock(lockPath);
     await main();
   } catch (error) {
-    console.error(error instanceof Error ? error.message : String(error));
+    const rawMessage = error instanceof Error ? error.message : String(error);
+    console.error(rawMessage.replace(/\r|\n/g, " "));
     process.exitCode = 1;
   } finally {
     releaseLock?.();

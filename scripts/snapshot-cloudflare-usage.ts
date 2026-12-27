@@ -315,8 +315,8 @@ async function main(): Promise<void> {
   }
 
   await recordD1Snapshots();
-  let bucketStatus: SnapshotStatus = "skipped";
-  let accountStatus: SnapshotStatus = "disabled";
+  let bucketStatus: SnapshotStatus;
+  let accountStatus: SnapshotStatus;
   const componentFailures: string[] = [];
   try {
     bucketStatus = await recordR2BucketSnapshot();
