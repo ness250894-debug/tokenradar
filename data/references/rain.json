@@ -3,18 +3,18 @@
   "tokenName": "Rain",
   "articles": [
     {
+      "title": "How to talk to journalists: State of Crypto",
+      "link": "https://www.coindesk.com/policy/2026/12/27/how-to-talk-to-journalists-state-of-crypto",
+      "pubDate": "Sun, 27 Dec 2026 19:30:00 +0000",
+      "source": "CoinDesk",
+      "snippet": "Happy holidays! Let's do some media training."
+    },
+    {
       "title": "AI models built to catch bitcoin criminals look far better on paper than they are",
       "link": "https://www.coindesk.com/tech/2026/12/23/ai-models-built-to-catch-bitcoin-criminals-look-far-better-on-paper-than-they-are",
       "pubDate": "Sat, 26 Dec 2026 12:30:00 +0000",
       "source": "CoinDesk",
       "snippet": "A University of Amsterdam study found that a widely used training dataset lets models peek at the future. The top model's score fell from 0.846 to 0.291 once the leak was closed, low enough that a far simpler model beats it."
-    },
-    {
-      "title": "Experimental crypto projects are ditching decimals to let miners train AI",
-      "link": "https://www.coindesk.com/markets/2026/12/24/experimental-crypto-projects-are-ditching-decimals-to-let-miners-train-ai",
-      "pubDate": "Thu, 24 Dec 2026 06:12:18 +0000",
-      "source": "CoinDesk",
-      "snippet": "Experimental projects on Bitcointalk, Shbeeb Coin and NeuralBlock, are using pure whole-number math to turn AI training into proof-of-work mining."
     },
     {
       "title": "Butter Network urges users to revoke token approvals as exploit losses top $3 million",
@@ -38,5 +38,5 @@
       "snippet": "The probe follows a Guardian and SVT investigation, which found the casino appears to target markets where it isn't licensed."
     }
   ],
-  "fetchedAt": "2026-12-27T15:02:52.811Z"
+  "fetchedAt": "2026-12-27T21:49:18.412Z"
 }
