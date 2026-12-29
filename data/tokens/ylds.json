@@ -18,25 +18,25 @@
     "explorer": "https://explorer.provenance.io/asset/uylds.fcc"
   },
   "market": {
-    "price": 0.999154,
-    "marketCap": 303620445,
-    "marketCapRank": 116,
-    "volume24h": 13213917,
-    "high24h": 0.99951,
-    "low24h": 0.999075,
-    "priceChange24h": -0.02735,
-    "priceChange7d": -0.0286,
-    "priceChange30d": -0.0368,
+    "price": 1,
+    "marketCap": 293333637,
+    "marketCapRank": 118,
+    "volume24h": 11701329,
+    "high24h": 1,
+    "low24h": 0.999045,
+    "priceChange24h": 0.10662,
+    "priceChange7d": 0.0556,
+    "priceChange30d": 0.0866,
     "priceChange1y": -0.0797,
     "ath": 1.002,
-    "athChangePercentage": -0.26602,
+    "athChangePercentage": -0.15558,
     "athDate": "2026-02-05T02:00:00.000Z",
     "atl": 0.997673,
     "atlDate": "2026-12-03T09:55:00.000Z",
-    "circulatingSupply": 303877618.25,
-    "totalSupply": 303877618.25,
+    "circulatingSupply": 293257450.5,
+    "totalSupply": 293257450.5,
     "maxSupply": null,
-    "fdv": 303620445
+    "fdv": 293333637
   },
   "community": {
     "twitterFollowers": null,
@@ -48,5 +48,5 @@
     "commits4Weeks": null
   },
   "fetchedAt": "2026-12-16T08:11:44.527Z",
-  "lastMarketUpdate": "2026-12-29T01:15:56.000Z"
+  "lastMarketUpdate": "2026-12-29T22:51:56.000Z"
 }

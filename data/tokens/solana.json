@@ -30,25 +30,25 @@
     "explorer": "https://solscan.io/"
   },
   "market": {
-    "price": 59.94,
-    "marketCap": 35768470709,
+    "price": 59.32,
+    "marketCap": 35399841312,
     "marketCapRank": 7,
-    "volume24h": 1603610959,
-    "high24h": 60.15,
-    "low24h": 58.11,
-    "priceChange24h": 0.35253,
-    "priceChange7d": 3.0317,
-    "priceChange30d": -15.2134,
-    "priceChange1y": -52.266,
+    "volume24h": 1321309557,
+    "high24h": 60.37,
+    "low24h": 58.68,
+    "priceChange24h": -0.37772,
+    "priceChange7d": -0.7408,
+    "priceChange30d": -17.5425,
+    "priceChange1y": -51.8023,
     "ath": 293.31,
-    "athChangePercentage": -79.56443,
+    "athChangePercentage": -79.7761,
     "athDate": "2025-01-19T03:15:27.000Z",
     "atl": 0.500801,
     "atlDate": "2020-05-11T11:35:23.000Z",
-    "circulatingSupply": 596746240.9594451,
-    "totalSupply": 640037852.9601882,
+    "circulatingSupply": 596800901.283139,
+    "totalSupply": 640098031.4368699,
     "maxSupply": null,
-    "fdv": 38363335214
+    "fdv": 37968053815
   },
   "community": {
     "twitterFollowers": null,
@@ -60,5 +60,5 @@
     "commits4Weeks": null
   },
   "fetchedAt": "2026-12-11T08:43:01.345Z",
-  "lastMarketUpdate": "2026-12-29T01:15:56.000Z"
+  "lastMarketUpdate": "2026-12-29T22:51:56.000Z"
 }
