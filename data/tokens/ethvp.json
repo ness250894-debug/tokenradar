@@ -1,0 +1,50 @@
+{
+  "id": "ethvp",
+  "symbol": "ethvp",
+  "name": "ETHvp",
+  "market": {
+    "price": 1569.08,
+    "marketCap": 31538591,
+    "marketCapRank": 499,
+    "volume24h": 0,
+    "high24h": 0,
+    "low24h": 0,
+    "priceChange24h": 0,
+    "priceChange7d": 7.5093,
+    "priceChange30d": 0,
+    "priceChange1y": 0,
+    "ath": 1674.81,
+    "athChangePercentage": -6.31277,
+    "athDate": "2026-12-02T14:58:10.000Z",
+    "atl": 1361.03,
+    "atlDate": "2026-12-16T22:27:00.000Z",
+    "circulatingSupply": 20100.002998,
+    "totalSupply": 20100.002998,
+    "maxSupply": null,
+    "fdv": 31538591
+  },
+  "lastMarketUpdate": "2026-12-27T10:58:19.000Z",
+  "imageUrl": "https://coin-images.coingecko.com/coins/images/102180484/large/ETHvp-logo-200.png?1796021798",
+  "description": "ETHvp is an ETH-denominated vault product offered by Vishwa under the Naro product line on Pharos. The product is designed for market-neutral strategies, including funding, basis and relative-value opportunities with hedged exposure. Its operating framework assigns strategy coordination to Naro within Ciara's approved framework and pre-execution checks to Veta. The published product terms specify a minimum deposit of 10 ETH, a redemption period of 3-5 business days and a performance fee of 30% of profits. Returns depend on strategy performance and may be negative; target APY is not guaranteed.",
+  "categories": [
+    "Yield-Bearing Tokens",
+    "Pharos Ecosystem"
+  ],
+  "genesisDate": null,
+  "links": {
+    "website": "https://vault.vishwalab.com/ethvp",
+    "github": null,
+    "reddit": null,
+    "explorer": "https://pharosscan.xyz/token/0xde0ed48021050a4979068a1708f6bbfb3939f385"
+  },
+  "community": {
+    "twitterFollowers": null,
+    "redditSubscribers": null
+  },
+  "developer": {
+    "githubStars": null,
+    "githubForks": null,
+    "commits4Weeks": null
+  },
+  "fetchedAt": "2026-12-29T01:17:26.394Z"
+}
