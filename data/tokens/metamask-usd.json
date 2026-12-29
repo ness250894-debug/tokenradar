@@ -3,27 +3,27 @@
   "symbol": "musd",
   "name": "MetaMask USD",
   "market": {
-    "price": 0.999191,
-    "marketCap": 46394452,
-    "marketCapRank": 391,
-    "volume24h": 1160380,
-    "high24h": 0.999586,
-    "low24h": 0.999104,
-    "priceChange24h": -0.02759,
-    "priceChange7d": -0.0043,
-    "priceChange30d": -0.0245,
-    "priceChange1y": -0.0434,
+    "price": 0.999247,
+    "marketCap": 46597357,
+    "marketCapRank": 387,
+    "volume24h": 1468922,
+    "high24h": 0.999363,
+    "low24h": 0.99906,
+    "priceChange24h": 0.00141,
+    "priceChange7d": 0.01065,
+    "priceChange30d": -0.01725,
+    "priceChange1y": -0.1517,
     "ath": 107.24,
-    "athChangePercentage": -99.0683,
+    "athChangePercentage": -99.06825,
     "athDate": "2026-06-02T16:41:00.000Z",
     "atl": 0.502803,
     "atlDate": "2026-11-02T11:25:20.000Z",
-    "circulatingSupply": 46432003.311637,
-    "totalSupply": 46432003.311637,
+    "circulatingSupply": 46632483.615626,
+    "totalSupply": 46632483.615626,
     "maxSupply": null,
-    "fdv": 46394452
+    "fdv": 46597357
   },
-  "lastMarketUpdate": "2026-12-29T01:16:46.000Z",
+  "lastMarketUpdate": "2026-12-29T22:53:55.000Z",
   "imageUrl": "https://coin-images.coingecko.com/coins/images/68451/large/MetaMask-mUSD-Icon-200x200.png?1755878384",
   "description": "MetaMask USD (mUSD) is a stablecoin issued by MetaMask, designed to maintain a 1:1 peg with the US dollar. It is built for use within the MetaMask ecosystem, enabling seamless on- and off-ramping between crypto and fiat, as well as spending through MetaMask products, including the MetaMask Card. mUSD aims to provide low-friction transfers, instant settlement, and interoperability across supported blockchain networks.",
   "categories": [
@@ -50,5 +50,5 @@
     "githubForks": null,
     "commits4Weeks": null
   },
-  "fetchedAt": "2026-12-09T02:56:48.906Z"
+  "fetchedAt": "2026-12-29T22:54:53.532Z"
 }

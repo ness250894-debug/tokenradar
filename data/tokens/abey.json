@@ -3,27 +3,27 @@
   "symbol": "abey",
   "name": "Abey",
   "market": {
-    "price": 0.0335219,
-    "marketCap": 34923822,
-    "marketCapRank": 468,
-    "volume24h": 12890.45,
-    "high24h": 0.03377359,
-    "low24h": 0.02072225,
-    "priceChange24h": -0.38478,
-    "priceChange7d": -2.158,
-    "priceChange30d": 2.1404,
-    "priceChange1y": -12.1319,
+    "price": 0.03379327,
+    "marketCap": 35208569,
+    "marketCapRank": 464,
+    "volume24h": 4138.47,
+    "high24h": 0.03381298,
+    "low24h": 0.03324807,
+    "priceChange24h": 0.23764,
+    "priceChange7d": -1.01357,
+    "priceChange30d": 3.8531,
+    "priceChange1y": -10.15514,
     "ath": 1.31,
-    "athChangePercentage": -97.44449,
+    "athChangePercentage": -97.4238,
     "athDate": "2022-09-01T08:02:42.000Z",
     "atl": 0.00907321,
     "atlDate": "2026-03-09T17:15:47.000Z",
-    "circulatingSupply": 1041821225.723165,
-    "totalSupply": 1339112491.722186,
+    "circulatingSupply": 1041881146.3678474,
+    "totalSupply": 1339172412.3902416,
     "maxSupply": null,
-    "fdv": 44889589
+    "fdv": 45255012
   },
-  "lastMarketUpdate": "2026-12-29T01:16:46.000Z",
+  "lastMarketUpdate": "2026-12-29T22:53:55.000Z",
   "imageUrl": "https://coin-images.coingecko.com/coins/images/22146/large/Abey_Logo-2000x2000.png?1705684832",
   "description": "ABEYCHAIN is a fully functioning multi-layered, programmable blockchain for high-volume transactions. The blockchain provides a decentralized storage ecosystem that is second to none in the industry. While supporting high-volume transactions using sharding and the ABEY Virtual Machine (AVM). Simply put, ABEYCHAIN got there before Ethereum.\n\nMost blockchains use single consensual mechanisms like proof of work or proof of stake. ABEYCHAIN blockchain uses a double consensus mechanism by implementing a secure proof of work and delegated proof of stake hybrid consensus. This hybridization helps to solve an issue commonly known as the “Impossible Triangle.” The triangle consists of a high degree of decentralization, security, and efficiency.\n\nABEYCHAIN provides a solution to this for users of the blockchain. Creating an ecosystem where users can count on high-speed transactions, cross-chain interoperability, and a growing base of decentralized applications in a fast-expanding ecosystem. All of this in a developer-friendly environment. The ABEYCHAIN blockchain also possesses the ability to scale to 10,000 transactions per second (TPS). Providing fast and efficient transactions, and eliminating network congestion which leads to high network fees.",
   "categories": [
@@ -47,5 +47,5 @@
     "githubForks": null,
     "commits4Weeks": null
   },
-  "fetchedAt": "2026-12-09T02:57:01.473Z"
+  "fetchedAt": "2026-12-29T22:55:06.138Z"
 }
