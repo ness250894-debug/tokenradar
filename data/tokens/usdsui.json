@@ -18,25 +18,25 @@
     "explorer": "https://suiscan.xyz/mainnet/coin/0x44f838219cf67b058f3b37907b655f226153c18e33dfcd0da559a844fea9b1c1::usdsui::USDSUI/txs"
   },
   "market": {
-    "price": 0.999237,
-    "marketCap": 65839276,
-    "marketCapRank": 308,
-    "volume24h": 1174893,
-    "high24h": 1,
-    "low24h": 0.998315,
-    "priceChange24h": -0.04107,
-    "priceChange7d": -0.0122,
-    "priceChange30d": 0.0303,
+    "price": 1,
+    "marketCap": 64295574,
+    "marketCapRank": 310,
+    "volume24h": 666972,
+    "high24h": 1.001,
+    "low24h": 0.997847,
+    "priceChange24h": 0.04459,
+    "priceChange7d": -0.0403,
+    "priceChange30d": -0.1597,
     "priceChange1y": 0,
     "ath": 1.021,
-    "athChangePercentage": -2.10443,
+    "athChangePercentage": -2.02073,
     "athDate": "2026-04-20T14:19:00.000Z",
     "atl": 0.90477,
     "atlDate": "2026-12-06T22:49:10.000Z",
-    "circulatingSupply": 65889554.56,
-    "totalSupply": 65889554.56,
+    "circulatingSupply": 64289704.56,
+    "totalSupply": 64289704.56,
     "maxSupply": null,
-    "fdv": 65839276
+    "fdv": 64295574
   },
   "community": {
     "twitterFollowers": null,
@@ -48,5 +48,5 @@
     "commits4Weeks": null
   },
   "fetchedAt": "2026-12-17T21:33:36.284Z",
-  "lastMarketUpdate": "2026-12-27T21:35:42.000Z"
+  "lastMarketUpdate": "2026-12-29T01:16:46.000Z"
 }

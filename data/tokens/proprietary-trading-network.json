@@ -3,38 +3,41 @@
   "symbol": "vanta",
   "name": "Vanta Network",
   "market": {
-    "price": 6.87,
-    "marketCap": 40782193,
-    "marketCapRank": 423,
-    "volume24h": 158846,
-    "high24h": 7.02,
-    "low24h": 6.72,
-    "priceChange24h": -1.29499,
-    "priceChange7d": 8.5672,
-    "priceChange30d": -2.7531,
-    "priceChange1y": -26.9012,
+    "price": 6.55,
+    "marketCap": 38968299,
+    "marketCapRank": 430,
+    "volume24h": 114700,
+    "high24h": 6.73,
+    "low24h": 6.41,
+    "priceChange24h": -3.08535,
+    "priceChange7d": 2.73297,
+    "priceChange30d": -6.88756,
+    "priceChange1y": -32.40473,
     "ath": 25.24,
-    "athChangePercentage": -72.79143,
+    "athChangePercentage": -74.05275,
     "athDate": "2025-06-10T04:01:45.000Z",
     "atl": 0.078862,
     "atlDate": "2026-01-18T01:05:00.000Z",
-    "circulatingSupply": 5939466.032376326,
-    "totalSupply": 5939466.032376326,
+    "circulatingSupply": 5951175.432111699,
+    "totalSupply": 5951175.432111699,
     "maxSupply": 21000000,
-    "fdv": 40782193
+    "fdv": 38968299
   },
-  "lastMarketUpdate": "2026-12-27T21:35:42.000Z",
-  "imageUrl": "https://coin-images.coingecko.com/coins/images/66345/large/VantaPFP.png?1782772662",
-  "description": "Vanta Network is a decentralized ecosystem built to democratize access to advanced financial trading strategies through the integration of artificial intelligence and blockchain technology.\n\nThe network functions as a specialized subnet on the Bittensor platform, specifically identified as Subnet 8.\nIt incentivizes quantitative and machine learning models to provide high-performing trading signals across multiple asset classes including forex, equities, and cryptocurrencies.\n\nParticipants are evaluated and rewarded based on a competitive, risk-adjusted scoring system that prioritizes consistent returns and capital preservation.",
+  "lastMarketUpdate": "2026-12-29T01:17:54.000Z",
+  "imageUrl": "https://coin-images.coingecko.com/coins/images/66345/large/vanta-logo-200.png?1796777845",
+  "description": "Vanta Network (VANTA) is a decentralized, permissionless infrastructure for prop trading, built on Bittensor as Subnet 8. The network evaluates simulated trading accounts, applies risk rules and distributes rewards onchain. Every scoring rule and every change to it is published in the network's open-source repository.",
   "categories": [
     "Artificial Intelligence (AI)",
     "Base Ecosystem",
+    "AI Agents",
+    "AI Applications",
     "Bittensor Ecosystem",
+    "Trading Bots",
     "Bittensor Subnets"
   ],
   "genesisDate": null,
   "links": {
-    "website": "https://vantatrading.io",
+    "website": "https://www.vantanetwork.io/",
     "github": "https://github.com/taoshidev/vanta-network",
     "reddit": null,
     "explorer": "https://taostats.io/subnets/8/chart"
@@ -48,5 +51,5 @@
     "githubForks": null,
     "commits4Weeks": null
   },
-  "fetchedAt": "2026-12-06T23:41:50.330Z"
+  "fetchedAt": "2026-12-29T01:19:00.912Z"
 }

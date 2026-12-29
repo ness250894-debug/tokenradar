@@ -1,14 +1,18 @@
 {
   "tokenId": "palladium-network",
   "tokenName": "Palladium Network",
-  "symbol": "plld",
-  "riskScore": 8,
+  "symbol": "plldv3",
+  "riskScore": 10,
   "riskLevel": "high",
-  "growthPotentialIndex": 56,
+  "growthPotentialIndex": 79,
   "narrativeStrength": 30,
-  "valueVsAth": 14,
-  "volatilityIndex": 26,
+  "valueVsAth": 13,
+  "volatilityIndex": 100,
   "holderConcentrationEstimate": "unknown",
-  "summary": "Palladium Network is a high-risk, deeply discounted vs ATH token.",
-  "computedAt": "2026-08-22T18:08:21.426Z"
+  "summary": "Palladium Network is a high-risk, high recovery-room signal, deeply discounted vs ATH token.",
+  "marketDataAsOf": "2026-12-29T01:16:46.000Z",
+  "priceHistoryAsOf": "2026-12-29T01:16:20.000Z",
+  "categoryDataAsOf": "2026-12-27T14:50:52.000Z",
+  "inputDataAsOf": "2026-12-27T14:50:52.000Z",
+  "computedAt": "2026-12-29T01:30:38.040Z"
 }
