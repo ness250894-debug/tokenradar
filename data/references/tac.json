@@ -3,11 +3,32 @@
   "tokenName": "TAC",
   "articles": [
     {
-      "title": "Coinbase hacker began prepping 19 months before attack: BitOK",
-      "link": "https://cointelegraph.com/news/coinbase-hacker-probed-crypto-exchanges-for-19-months-before-attack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "pubDate": "Tue, 29 Dec 2026 04:57:30 +0000",
+      "title": "Coinbase says Solana deposit bug behind $87.5 million hack of corporate funds",
+      "link": "https://www.coindesk.com/business/2026/12/30/coinbase-says-solana-deposit-bug-behind-usd87-5-million-hack-of-corporate-funds",
+      "pubDate": "Wed, 30 Dec 2026 15:11:40 +0000",
+      "source": "CoinDesk",
+      "snippet": "The exchange said customer assets were untouched, and the attacker rehearsed the exploit for months."
+    },
+    {
+      "title": "Bittensor founder pledges to repay users after reported $36 million TAO hack",
+      "link": "https://www.coindesk.com/tech/2026/12/30/bittensor-founder-pledges-to-repay-users-after-reported-usd36-million-tao-hack",
+      "pubDate": "Wed, 30 Dec 2026 13:01:01 +0000",
+      "source": "CoinDesk",
+      "snippet": "Some 91,000 TAO has reportedly been recovered, while the attacker converted tokens moved across three blockchains into more than $12 million in ether."
+    },
+    {
+      "title": "Ethereum researcher claims AI advance that could weaken crypto wallet security",
+      "link": "https://cointelegraph.com/news/ethereum-foundation-researcher-claims-unverified-advance-in-elliptic-curve-cryptography?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "pubDate": "Wed, 30 Dec 2026 19:09:45 +0000",
       "source": "CoinTelegraph",
-      "snippet": "Blockchain analytics firm BitOK estimates the attacker stole $87.6 million from Coinbase using just $409,000 in stablecoins."
+      "snippet": "Researchers claim to have developed a faster method for attacking two elliptic curves using conventional computers, though Bitcoin and Ethereum face no immediate threat."
+    },
+    {
+      "title": "Coinbase Confirms Christmas Day Hack Cost It $87.5 Million, Blames It on Solana Deposit Bug in Its Software",
+      "link": "https://decrypt.co/385809/coinbase-hack-cost-87-5-million-solana-bug",
+      "pubDate": "Wed, 30 Dec 2026 16:36:58 +0000",
+      "source": "Decrypt",
+      "snippet": "An attacker exploited a bug in the company's Solana deposit software to withdraw the funds, Coinbase says."
     },
     {
       "title": "FBI Investigates Hack That Stole Code From Google’s Most Powerful AI Model",
@@ -17,5 +38,5 @@
       "snippet": "Google confirmed a hacker stole code from two Gemini models over Christmas but hasn't disclosed whether the attacker also obtained the weights that could allow someone to recreate them independently."
     }
   ],
-  "fetchedAt": "2026-12-29T23:05:46.987Z"
+  "fetchedAt": "2026-12-30T23:12:22.926Z"
 }

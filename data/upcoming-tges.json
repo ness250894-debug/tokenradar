@@ -7804,5 +7804,28 @@
       "matchedBy": "id",
       "verifiedAt": "2026-12-05T00:26:24.099Z"
     }
+  },
+  {
+    "id": "perpl",
+    "name": "Perpl",
+    "symbol": "PERPL",
+    "category": "DeFi",
+    "expectedTge": "watchlist",
+    "narrativeStrength": 75,
+    "confidence": 80,
+    "lifecycleStatus": "watchlist",
+    "dataSource": "https://airdropalert.com/blogs/what-is-perpl/",
+    "signals": [
+      {
+        "type": "dex_pool",
+        "sourceType": "community",
+        "url": "https://airdropalert.com/blogs/what-is-perpl/",
+        "title": "What Is Perpl? The On-Chain Perp DEX on Monad Explained",
+        "observedAt": "2026-01-01T00:00:00.000Z"
+      }
+    ],
+    "discoveredAt": "2026-12-30T23:02:10.206Z",
+    "status": "upcoming",
+    "lastVerifiedAt": "2026-12-30T23:02:10.206Z"
   }
 ]
