@@ -1,0 +1,35 @@
+{
+  "tokenId": "perpl",
+  "tokenName": "Perpl",
+  "type": "tge-preview",
+  "title": "Perpl (PERPL) TGE Watchlist and Launch Evidence",
+  "slug": "tge-preview",
+  "content": "As the decentralized finance sector continues to evolve, market participants frequently track emerging infrastructure designed to capture high-throughput trading activity. Perpl (PERPL) has recently entered the TokenRadar tracking pipeline as an upcoming protocol positioned within the decentralized finance vertical. Because the token is currently in a pre-launch phase and not yet actively trading on decentralized exchanges, market data such as pricing, liquidity pools, and fully diluted valuations are not available yet. This report examines the available launch evidence, project category context, and verification milestones required to assess its progression toward a token generation event.\n\n| Evidence | Current status |\n| :--- | :--- |\n| Status | upcoming |\n| Lifecycle Status | watchlist |\n| Verification Confidence | 80/100 |\n| Source Count | 1 |\n| Expected Launch Window | watchlist |\n| Category | DeFi |\n| Last Checked | 2026-12-30 |\n\n## Launch Status and Verification Confidence\n\nThe verification confidence score for Perpl currently stands at 80 out of 100, reflecting initial tracking signals while highlighting that the project remains in an early exploratory phase. According to the discovery pipeline, the lifecycle status is designated as a watchlist item.\n\nMarket participants should note that active trading has not commenced. Contract addresses, tokenomics allocations, and specific chain deployments remain unverified at this stage. Tracking systems have identified early signal mentions regarding its architecture, but formal deployment verification requires on-chain confirmation of smart contracts and official protocol repositories.\n\n## Evidence Timeline and Signal Analysis\n\nThe primary signal captured for Perpl originates from community and blog monitoring, specifically pointing toward its positioning as an on-chain perpetual decentralized exchange engineered for high-performance networks. While community interest provides an initial indicator of engagement, single-source signals require corroboration from independent data providers and official deployment announcements.\n\nThe evidence timeline indicates that initial discovery occurred in late December 2026. Since then, tracking metrics have maintained a steady watchlist status. In the absence of a confirmed token generation event date or audited smart contract deployments, analysts treat current information strictly as foundational intelligence rather than proof of a finalized launch schedule.\n\n## Category and Ecosystem Positioning\n\nPerpl operates within the decentralized finance sector, targeting the perpetual exchange sub-sector. Perpetual decentralized exchanges require robust execution environments, reliable oracles, and deep liquidity models to function effectively.\n\nMarket context indicates that interest in high-performance execution layers remains strong, particularly within emerging ecosystems such as [Monad](/monad), which has been associated with Perpl's architectural framing in community discussions. However, ecosystem alignment alone does not guarantee protocol success or token utility. Analysts monitor whether projects can successfully transition from testnet environments to secure, audited mainnet operations with sustained liquidity.\n\n## Narrative Strength Versus Verified Proof\n\nThe narrative strength metric for Perpl is currently recorded at 75 out of 100. This score captures the level of attention and speculative interest surrounding the project's conceptual design and target ecosystem.\n\nIt is vital to distinguish between narrative momentum and verifiable fundamental proof. High narrative strength often precedes formal token generation events, driven by community discussions, ecosystem anticipation, and early-stage marketing. However, attention does not replace the necessity for verified smart contracts, transparent vesting schedules, and audited codebases. Observers should look for tangible development milestones rather than relying solely on narrative engagement.\n\n## Milestones Required for Graduation\n\nTo move Perpl from a watchlist designation to a confirmed launch status within the TokenRadar tracking framework, several key verification criteria must be met:\n* **Smart Contract Deployment:** Publication and verification of audited token and exchange contracts on public block explorers.\n* **Official Tokenomics Release:** Verified documentation detailing total supply, initial circulating supply, and distribution schedules.\n* **Liquidity Event:** Creation of verified decentralized exchange liquidity pools with measurable depth.\n* **Ecosystem Confirmation:** Official mainnet deployment announcements supported by independent developer activity.\n\nUntil these criteria are satisfied, market participants should exercise caution and rely on verified on-chain data rather than speculative assumptions.\n\n## FAQ\n\n**Is Perpl (PERPL) currently trading on public exchanges?**\nNo. Perpl is currently in a watchlist phase. Market data, pricing, and liquidity metrics are not available yet as the token has not completed a verified token generation event.\n\n**What blockchain network is Perpl deployed on?**\nSpecific chain deployments are currently unverified and listed as unknown in the discovery pipeline, though community signals associate the protocol with high-throughput environments like Monad.\n\n**How is the verification confidence score determined?**\nThe confidence score is computed based on the presence, consistency, and reliability of tracking signals, official documentation, and on-chain verification markers captured by the TokenRadar discovery pipeline.\n\n**Where can I find official contracts and tokenomics?**\nOfficial contracts and tokenomics have not been formally verified yet. Users should consult official protocol documentation and verified block explorers once mainnet deployment occurs.\n\n---\n\n*Disclaimer: This article is for informational purposes only and does not constitute financial advice. Always do your own research (DYOR).*",
+  "wordCount": 803,
+  "generatedAt": "2026-12-31T14:08:00.785Z",
+  "model": "gemini-3.5-flash-lite",
+  "promptTokens": 1364,
+  "completionTokens": 1090,
+  "quality": {
+    "passed": true,
+    "issues": [],
+    "warnings": [
+      "Disclaimer does not match the exact standard wording"
+    ],
+    "stats": {
+      "wordCount": 803,
+      "hasFaq": true,
+      "hasDisclaimer": true,
+      "dataPointCount": 3,
+      "prohibitedPhrases": [],
+      "avgSentenceLength": 19,
+      "repeatedParagraphCount": 0,
+      "hasMalformedTable": false,
+      "hasContinuationLink": true,
+      "hasEarlySummaryTable": true,
+      "faqQuestionCount": 4,
+      "hasStandardDisclaimer": false
+    },
+    "checkedAt": "2026-12-31T14:08:02.554Z"
+  }
+}
