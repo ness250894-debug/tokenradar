@@ -26,14 +26,14 @@
   "market": {
     "price": 1.11,
     "marketCap": 174813689,
-    "marketCapRank": 155,
+    "marketCapRank": 154,
     "volume24h": 0,
     "high24h": 1.11,
     "low24h": 1.11,
-    "priceChange24h": 0.0139,
+    "priceChange24h": 0,
     "priceChange7d": 0.0801,
-    "priceChange30d": 0.3238,
-    "priceChange1y": 3.6103,
+    "priceChange30d": 0.3152,
+    "priceChange1y": 3.601,
     "ath": 1.11,
     "athChangePercentage": 0,
     "athDate": "2026-12-30T16:20:20.000Z",
@@ -54,5 +54,5 @@
     "commits4Weeks": null
   },
   "fetchedAt": "2026-12-12T08:58:11.870Z",
-  "lastMarketUpdate": "2026-12-30T22:57:55.000Z"
+  "lastMarketUpdate": "2026-12-31T22:50:52.000Z"
 }
