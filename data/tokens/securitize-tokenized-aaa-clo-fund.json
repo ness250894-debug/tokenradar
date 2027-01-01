@@ -6,8 +6,10 @@
   "description": "This Fund provides digital, tokenized exposure to a diversified portfolio of U.S. dollar-denominated Collateralized Loan Obligations (CLOs), with a focus on tranches rated AAA. The Fund seeks to deliver attractive, risk-adjusted returns through institutional-grade credit strategies.\nCollateralized Loan Obligations (CLOs) are securitized pools of senior secured loans. AAA-rated CLO tranches historically have:\nVery low default rates,\nAttractive yields compared to similarly rated corporate bonds,\nDiversification across industries and borrowers,\n\nThis fund provides simplified access to this asset class via tokenized shares, all with institutional-grade servicing and custody by BNY.\n\n",
   "categories": [
     "Tokenized Assets",
+    "Solana Ecosystem",
     "Ethereum Ecosystem",
     "Real World Assets (RWA)",
+    "Injective Ecosystem",
     "Securitize Ecosystem",
     "Tokenized Credit"
   ],
@@ -21,13 +23,13 @@
   "market": {
     "price": 1047.25,
     "marketCap": 107054961,
-    "marketCapRank": 214,
+    "marketCapRank": 213,
     "volume24h": 0,
-    "high24h": 1047.14,
-    "low24h": 1047.14,
-    "priceChange24h": 0.01083,
-    "priceChange7d": 0.1135,
-    "priceChange30d": 0.4384,
+    "high24h": 1047.25,
+    "low24h": 1047.25,
+    "priceChange24h": 0,
+    "priceChange7d": 0.1107,
+    "priceChange30d": 0.4269,
     "priceChange1y": 0,
     "ath": 1050.06,
     "athChangePercentage": -0.267,
@@ -48,6 +50,6 @@
     "githubForks": null,
     "commits4Weeks": null
   },
-  "fetchedAt": "2026-12-11T08:42:11.111Z",
-  "lastMarketUpdate": "2026-12-31T22:50:52.000Z"
+  "fetchedAt": "2027-01-01T22:55:11.000Z",
+  "lastMarketUpdate": "2027-01-01T22:53:51.000Z"
 }

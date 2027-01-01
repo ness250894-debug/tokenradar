@@ -46,24 +46,24 @@
   },
   "market": {
     "price": 1,
-    "marketCap": 88592873,
-    "marketCapRank": 248,
-    "volume24h": 5161770,
-    "high24h": 1.001,
-    "low24h": 0.999216,
-    "priceChange24h": 0.04242,
-    "priceChange7d": -0.0255,
-    "priceChange30d": 0.0218,
-    "priceChange1y": -0.0013,
+    "marketCap": 87816033,
+    "marketCapRank": 249,
+    "volume24h": 2374366,
+    "high24h": 1,
+    "low24h": 0.999618,
+    "priceChange24h": -0.00214,
+    "priceChange7d": -0.003,
+    "priceChange30d": 0.0116,
+    "priceChange1y": 0.3811,
     "ath": 1.088,
-    "athChangePercentage": -8.05952,
+    "athChangePercentage": -8.05746,
     "athDate": "2026-04-12T03:19:00.000Z",
     "atl": 0.97622,
     "atlDate": "2025-02-17T09:32:23.000Z",
-    "circulatingSupply": 88586396.06359097,
-    "totalSupply": 88586396.06359097,
+    "circulatingSupply": 87807645.86112326,
+    "totalSupply": 87808005.38850476,
     "maxSupply": null,
-    "fdv": 88592873
+    "fdv": 87816392
   },
   "community": {
     "twitterFollowers": null,
@@ -75,5 +75,5 @@
     "commits4Weeks": null
   },
   "fetchedAt": "2026-12-24T22:14:37.357Z",
-  "lastMarketUpdate": "2026-12-31T22:50:52.000Z"
+  "lastMarketUpdate": "2027-01-01T22:53:51.000Z"
 }
